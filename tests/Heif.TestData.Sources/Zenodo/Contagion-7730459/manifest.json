@@ -1,0 +1,68 @@
+[
+  {
+    "path": "Samples/iPhone-11-14.0.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11",
+    "software": "14.0.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "683eb9d26f6a32eecca47df846f57b84f972d50b7fc49dd670c04bdbcfe3c7ab",
+    "sha256": "af3f3db027e4b0e8fe2aab6607d0d4892bac47cb933163b6d8d8b8f92f85f057",
+    "bytes": 295988,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.7730459",
+      "title": "Chain of Contagion Task Videos and Pictures",
+      "authors": [
+        "Jakob Fink-Lamotte",
+        "Henrike Bieber",
+        "Hannah Jordan",
+        "Cornelia Exner"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "cct_pic_bread.HEIC",
+      "url": "https://zenodo.org/api/records/7730459/files/cct_pic_bread.HEIC/content",
+      "checksum": "md5:19db01c9b9375fb53750b1de2a1c5a50",
+      "sha256": "16e7f5a0b13b251a88c5733c20d6e2ebdd547d0f5a9356d633341e725c4e60ba",
+      "bytes": 296276
+    }
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "path": "Samples/iPhone-7-Plus-12.4.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 7 Plus",
+    "software": "12.4.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "291d979e2127b2dc4f5ab369520d0be8ee01f89e1b3db1f0910d1ad4ebc1eaeb",
+    "sha256": "9c7bb8bdb893b888c4a03929af881a8bb9ddfd2cfe7084e69d30996c2dd7c4a0",
+    "bytes": 1718526,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.5519493",
+      "title": "golf",
+      "authors": [
+        "Huang chin yu"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_6067.HEIC",
+      "url": "https://zenodo.org/api/records/5519493/files/IMG_6067.HEIC/content",
+      "checksum": "md5:ee22a2bddccecbca7f7838baaa01128d",
+      "sha256": "193d04906162dda3d792285a005bc5e006f7d2ed7c0551f62cac7813ac0e591a",
+      "bytes": 1718850
+    }
+  }
+]

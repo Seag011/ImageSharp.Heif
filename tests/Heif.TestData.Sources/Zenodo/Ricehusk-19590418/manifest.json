@@ -1,0 +1,64 @@
+[
+  {
+    "path": "Samples/SM-A127F.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 6000,
+    "height": 8000,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "samsung",
+    "model": "SM-A127F",
+    "software": "A127FXXSDDXJ1",
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": {
+      "num_columns": 12,
+      "num_rows": 16,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 6000,
+      "image_height": 8000
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "a897b1b9682ae679b9751bc80d98e52605b6f0949e4c6c3644dcc73164552910",
+    "sha256": "4217573ccb6c1707e841adef20d21bc68c286a30124266bc1c3b575e73cd1187",
+    "bytes": 18021631,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.19590418",
+      "title": "Ricehusk biochar",
+      "authors": [
+        "Danquah, William"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20260407_141731.heic",
+      "url": "https://zenodo.org/api/records/19590418/files/20260407_141731.heic/content",
+      "checksum": "md5:2a937d882f8def236bcd532275bb3df4",
+      "sha256": "4217573ccb6c1707e841adef20d21bc68c286a30124266bc1c3b575e73cd1187",
+      "bytes": 18021631
+    }
+  }
+]

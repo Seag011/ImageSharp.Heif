@@ -1,0 +1,134 @@
+[
+  {
+    "path": "Samples/iPhone-11-16.0.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11",
+    "software": "16.0",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "ec1b9ebcab6cd2b487eb4ce7c07b3d13d877d01982bd7c70ee67bdb5051e4b7a",
+    "sha256": "fc52ecaab6fa025821022ec60e9a5b068558efa98b4c6a0c9f7d224cc22d2190",
+    "bytes": 414449,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.21340299",
+      "title": "Original and Raw Images for \"A Review on Pulsed Laser-Based Synthesis of Carbon and Graphene Quantum Dots in Liquids: From Fundamentals, Chemistry to Bio Applications and Beyond\"",
+      "authors": [
+        "Cortes, Francis Rey",
+        "Falomir, Eva",
+        "Doñate-Buendía, Carlos",
+        "Mínguez-Vega, Gladys"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_2986.HEIC",
+      "url": "https://zenodo.org/api/records/21340299/files/IMG_2986.HEIC/content",
+      "checksum": "md5:abf4214a5139055d605f38857e99b377",
+      "sha256": "9d8ed371fb25b175e55d7acc318f81984cd3f08a5b916f46e0b845ab3da51228",
+      "bytes": 414733
+    }
+  },
+  {
+    "path": "Samples/iPhone-11-17.0.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11",
+    "software": "17.0",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "16583268292f606608d7c2ac2cb4123694eef8c7f6a35fc09cb427924483bf52",
+    "sha256": "3762eb9eb93017eadd279d6fcc6de15105183957e1063bf5f51ab2f99d9088b8",
+    "bytes": 1161272,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.21340299",
+      "title": "Original and Raw Images for \"A Review on Pulsed Laser-Based Synthesis of Carbon and Graphene Quantum Dots in Liquids: From Fundamentals, Chemistry to Bio Applications and Beyond\"",
+      "authors": [
+        "Cortes, Francis Rey",
+        "Falomir, Eva",
+        "Doñate-Buendía, Carlos",
+        "Mínguez-Vega, Gladys"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "CQDs_at_diff_solvents.HEIC",
+      "url": "https://zenodo.org/api/records/21340299/files/CQDs_at_diff_solvents.HEIC/content",
+      "checksum": "md5:2aa27e99f2aa6c1a8a0738570678fe01",
+      "sha256": "7bd781e547c7654f80c6099fe3366ab519dc8e19f92574409697798d7461b35c",
+      "bytes": 1161592
+    }
+  }
+]

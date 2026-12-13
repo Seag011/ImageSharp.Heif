@@ -1,0 +1,145 @@
+[
+  {
+    "path": "Samples/iPhone-17-Pro-Max-26.6.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 5712,
+    "height": 3213,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 17 Pro Max",
+    "software": "26.6.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 9,
+      "num_rows": 4,
+      "tile_width": 640,
+      "tile_height": 896,
+      "image_width": 5712,
+      "image_height": 3213
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "brand-tmap"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "6ed383fb1a9575182d39c1667b2b74ea646e682ec8971a09ac3e3379b7d3883f",
+    "sha256": "1cfd3e0128691376eba49264690109bf1ca93736b8eea0a5a0ac0b7f59cb7e59",
+    "bytes": 3233238,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.24722544",
+      "title": "Images of dwarf kale grown under crystalline silicon and colored CdTe photovoltaic modules with different transparency levels, October–November 2026",
+      "authors": [
+        "Quesada, Jessa"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "2026-10-23_13_CdTe_Red_50T_pots01-06.heic",
+      "url": "https://zenodo.org/api/records/24722544/files/2026-10-23_13_CdTe_Red_50T_pots01-06.heic/content",
+      "checksum": "md5:02817a547d2db011a89a7642655566be",
+      "sha256": "1cfd3e0128691376eba49264690109bf1ca93736b8eea0a5a0ac0b7f59cb7e59",
+      "bytes": 3233238
+    }
+  },
+  {
+    "path": "Samples/iPhone-17-Pro-Max-26.7.2.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 5712,
+    "height": 3213,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 17 Pro Max",
+    "software": "26.7.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 7,
+      "num_rows": 6,
+      "tile_width": 896,
+      "tile_height": 640,
+      "image_width": 5712,
+      "image_height": 3213
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "brand-tmap",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        61
+      ]
+    },
+    "primaryPixelsSha256": "cd46fa154daf6a48191687f86901cdc53c2295be9dd8af9f2303991e299f27e3",
+    "sha256": "c3dcaa7fe62354ec0c7616f45af0d54406e179eba62fbb6316c29d223a0ccc3b",
+    "bytes": 3217611,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:61": [
+        [
+          2856,
+          1607
+        ],
+        "L",
+        "74210b49900aaf69257e6a486bbd041a97592d4d84f9e648e02aee35971b53c1"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.24722544",
+      "title": "Images of dwarf kale grown under crystalline silicon and colored CdTe photovoltaic modules with different transparency levels, October–November 2026",
+      "authors": [
+        "Quesada, Jessa"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "2026-11-13_13_CdTe_Red_50T_pots01-06.heic",
+      "url": "https://zenodo.org/api/records/24722544/files/2026-11-13_13_CdTe_Red_50T_pots01-06.heic/content",
+      "checksum": "md5:aaa369292dc160b438e2310b51a1ca53",
+      "sha256": "c3dcaa7fe62354ec0c7616f45af0d54406e179eba62fbb6316c29d223a0ccc3b",
+      "bytes": 3217611
+    }
+  }
+]

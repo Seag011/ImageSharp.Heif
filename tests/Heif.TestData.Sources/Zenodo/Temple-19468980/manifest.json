@@ -1,0 +1,63 @@
+[
+  {
+    "path": "Samples/Galaxy-A16-5G.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3060,
+    "height": 4080,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "samsung",
+    "model": "Galaxy A16 5G",
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3060,
+      "image_height": 4080
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "21e49c362f82fce234e93e3ddbdea4c66b7061dde44455f1b38197e7ad85d159",
+    "sha256": "e3536c2bf78d7a73d1286a3e49c7c06f7b51b8303fffebd17312ad1a2c21fa6e",
+    "bytes": 672459,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.19468980",
+      "title": "Motifs and Freize reliefs of the Kulavilakkaman temple in Kalamangalam, Erode",
+      "authors": [
+        "Murugesan, Libish"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20260321_113922.heic",
+      "url": "https://zenodo.org/api/records/19468980/files/20260321_113922.heic/content",
+      "checksum": "md5:a40c05d285d2680a310053d62657b375",
+      "sha256": "e3536c2bf78d7a73d1286a3e49c7c06f7b51b8303fffebd17312ad1a2c21fa6e",
+      "bytes": 672459
+    }
+  }
+]

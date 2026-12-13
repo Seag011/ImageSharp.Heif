@@ -1,0 +1,7 @@
+Photo: 2025_papamoa_hills_iOS.heic
+Author: Zade Viggers
+Source: https://bugzilla.mozilla.org/show_bug.cgi?id=2007323#c0
+Attachment: https://bugzilla.mozilla.org/attachment.cgi?id=9534443
+
+The author explicitly states:
+"I dedicate this photo to the public domain by waiving all of my rights to it worldwide."

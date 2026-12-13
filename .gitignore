@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+artifacts/
+.vs/
+TestResults/
+sixlabors.lic
+__pycache__/
+*.pyc
+native/packages/
+**/runtimes/*/native/
+/heif/
+*.whl

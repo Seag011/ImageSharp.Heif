@@ -1,0 +1,79 @@
+[
+  {
+    "path": "Samples/iPhone-14-Pro-17.5.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14 Pro",
+    "software": "17.5.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "d3557cad779d3f915c94dfff45c37eeee3332448c3125e15170369c9a2c6c84c",
+    "sha256": "95966c80c8539a3335e66c6c02300d5f25fd5bfa85e150bdb08f24a4d879e213",
+    "bytes": 2953301,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "e8dc8ce8e60947f7c44d648f75f53ade4d1a9ba822b0b7a77ce791502f5ff044"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.14227327",
+      "title": "アカボシゴマダラの轢死体, 福島県南相馬市小高区本町2丁目, 浮舟橋南側. 31. July. 2024. 柳丈陽撮影.",
+      "authors": [
+        "YANAGI, Takeharu"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_2622.HEIC",
+      "url": "https://zenodo.org/api/records/14227327/files/IMG_2622.HEIC/content",
+      "checksum": "md5:7310df2a50edc4eefe5c9310c2788234",
+      "sha256": "95966c80c8539a3335e66c6c02300d5f25fd5bfa85e150bdb08f24a4d879e213",
+      "bytes": 2953301
+    }
+  }
+]

@@ -1,0 +1,87 @@
+<Project>
+  <!-- Only query references when this project has no choice of its own. Use the SDK's
+       configuration and target framework selection, including multi-targeted libraries. -->
+  <Target Name="_GetReferencedHeifSettings" DependsOnTargets="PrepareProjectReferences"
+          Condition="'$(HeifNativeDirectory)' == '' and '$(HeifAutoInstall)' == ''">
+    <MSBuild Projects="@(_MSBuildProjectReferenceExistent)" Targets="_GetHeifNativeSettings"
+             Condition="'@(_MSBuildProjectReferenceExistent)' != '' and '%(_MSBuildProjectReferenceExistent.ReferenceOutputAssembly)' != 'false' and
+                        '%(_MSBuildProjectReferenceExistent.Private)' != 'false'"
+             Properties="%(_MSBuildProjectReferenceExistent.SetConfiguration);%(_MSBuildProjectReferenceExistent.SetPlatform);%(_MSBuildProjectReferenceExistent.SetTargetFramework)"
+             RemoveProperties="%(_MSBuildProjectReferenceExistent.GlobalPropertiesToRemove);$(_GlobalPropertiesToRemoveFromProjectReferences)"
+             SkipNonexistentTargets="true" BuildInParallel="$(BuildInParallel)">
+      <Output TaskParameter="TargetOutputs" ItemName="_HeifReferencedSettings" />
+    </MSBuild>
+    <ItemGroup>
+      <_HeifSettings Include="@(_HeifReferencedSettings->Distinct())" />
+    </ItemGroup>
+  </Target>
+
+  <!-- Resolve paths at the declaring project. A diamond of ProjectReferences must
+       return the same owner once, regardless of how many paths lead to it. -->
+  <Target Name="_GetHeifNativeSettings" DependsOnTargets="_GetReferencedHeifSettings" Returns="@(_HeifSettings)">
+    <Error Code="HEIF002" Condition="'$(HeifNativeDirectory)' != '' and '$(HeifAutoInstall)' == 'true'"
+           Text="Choose either HeifNativeDirectory or HeifAutoInstall=true. Remove one of these settings." />
+    <PropertyGroup Condition="'$(HeifAutoInstall)' == 'true'">
+      <_HeifRoot Condition="'$(HeifNativeCache)' == ''">$(BaseIntermediateOutputPath)ImageSharp.Heif</_HeifRoot>
+      <_HeifRoot Condition="'$(HeifNativeCache)' != ''">$(HeifNativeCache)</_HeifRoot>
+    </PropertyGroup>
+    <ItemGroup>
+      <_HeifSettings Include="$(MSBuildProjectFullPath)" Condition="'$(HeifNativeDirectory)' != '' or '$(HeifAutoInstall)' == 'true'">
+        <NativeDirectory Condition="'$(HeifNativeDirectory)' != ''">$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', '$(HeifNativeDirectory)'))</NativeDirectory>
+        <CacheRoot Condition="'$(_HeifRoot)' != ''">$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', '$(_HeifRoot)'))</CacheRoot>
+        <Archive Condition="'$(HeifNativeArchive)' != ''">$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', '$(HeifNativeArchive)'))</Archive>
+        <Offline>$(HeifOffline)</Offline>
+      </_HeifSettings>
+    </ItemGroup>
+  </Target>
+
+  <!-- Select the final application's RID even if its references are platform-neutral. -->
+  <Target Name="PrepareHeifNativeRuntime" BeforeTargets="PrepareForBuild;AssignTargetPaths"
+          DependsOnTargets="_GetHeifNativeSettings"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(IsCrossTargetingBuild)' != 'true' and '$(TargetFramework)' != '' and
+                     ('$(OutputType)' == 'Exe' or '$(OutputType)' == 'WinExe' or '$(IsTestProject)' == 'true')">
+    <Error Code="HEIF001" Condition="'@(_HeifSettings)' == ''"
+           Text="Set HeifNativeDirectory or opt in with HeifAutoInstall=true in the project referencing the package or in this application. Automatic downloads are disabled by default." />
+    <Error Code="HEIF005" Condition="'@(_HeifSettings->Count())' != '1'"
+           Text="Multiple projects configure HEIF codecs: @(_HeifSettings, ', '). Set HeifNativeDirectory or HeifAutoInstall=true in this application to select one source." />
+
+    <PropertyGroup>
+      <_HeifRid>$(RuntimeIdentifier)</_HeifRid>
+      <_HeifRid Condition="'$(_HeifRid)' == ''">$(NETCoreSdkRuntimeIdentifier)</_HeifRid>
+      <_HeifDirectory>@(_HeifSettings->'%(NativeDirectory)')</_HeifDirectory>
+      <_HeifCacheRoot>@(_HeifSettings->'%(CacheRoot)')</_HeifCacheRoot>
+      <_HeifArchive>@(_HeifSettings->'%(Archive)')</_HeifArchive>
+      <_HeifOffline>@(_HeifSettings->'%(Offline)')</_HeifOffline>
+      <_HeifOffline Condition="'$(HeifOffline)' == 'true'">true</_HeifOffline>
+    </PropertyGroup>
+    <Error Code="HEIF003" Condition="('$(_HeifRid)' != 'win-x64' and '$(_HeifRid)' != 'linux-x64') or ('$(PlatformTarget)' != '' and '$(PlatformTarget)' != 'AnyCPU' and '$(PlatformTarget)' != 'x64')"
+           Text="Unsupported HEIF target '$(_HeifRid)' ($(PlatformTarget)). Use win-x64 or linux-x64." />
+
+    <!-- The input folder is read-only. Exclude unrelated data and never invoke the tool in this mode. -->
+    <Error Code="HEIF004" Condition="'$(_HeifDirectory)' != '' and '$(_HeifRid)' == 'win-x64' and !Exists('$(_HeifDirectory)/libheif.dll') and !Exists('$(_HeifDirectory)/heif.dll')"
+           Text="HeifNativeDirectory '$(_HeifDirectory)' must contain libheif.dll or heif.dll for win-x64." />
+    <Error Code="HEIF004" Condition="'$(_HeifDirectory)' != '' and '$(_HeifRid)' == 'linux-x64' and !Exists('$(_HeifDirectory)/libheif.so.1') and !Exists('$(_HeifDirectory)/libheif.so')"
+           Text="HeifNativeDirectory '$(_HeifDirectory)' must contain libheif.so.1 or libheif.so for linux-x64." />
+    <ItemGroup Condition="'$(_HeifDirectory)' != ''">
+      <_HeifRuntimeFile Include="$(_HeifDirectory)/*.dll" Condition="'$(_HeifRid)' == 'win-x64'" />
+      <_HeifRuntimeFile Include="$(_HeifDirectory)/*.so;$(_HeifDirectory)/*.so.*" Condition="'$(_HeifRid)' == 'linux-x64'" />
+      <_HeifRuntimeFile Include="$(_HeifDirectory)/LICENSE*;$(_HeifDirectory)/COPYING*;$(_HeifDirectory)/NOTICE*" />
+    </ItemGroup>
+
+    <PropertyGroup Condition="'$(_HeifCacheRoot)' != ''">
+      <_HeifCache>$([MSBuild]::NormalizePath('$(_HeifCacheRoot)', '1.9.0', '$(_HeifRid)'))</_HeifCache>
+    </PropertyGroup>
+    <Exec Condition="'$(_HeifCacheRoot)' != ''" Command="dotnet ImageSharp.Heif.Tools.dll prepare-build"
+          WorkingDirectory="$(MSBuildThisFileDirectory)../tools/heif"
+          EnvironmentVariables="HEIF_BUILD_RID=$(_HeifRid);HEIF_BUILD_CACHE=$(_HeifCache);HEIF_BUILD_ARCHIVE=$(_HeifArchive);HEIF_BUILD_OFFLINE=$(_HeifOffline)" />
+    <ReadLinesFromFile Condition="'$(_HeifCacheRoot)' != ''" File="$(_HeifCache)/.heif-files">
+      <Output TaskParameter="Lines" ItemName="_HeifFileName" />
+    </ReadLinesFromFile>
+    <ItemGroup>
+      <_HeifRuntimeFile Condition="'$(_HeifCacheRoot)' != ''" Include="@(_HeifFileName->'$(_HeifCache)/%(Identity)')" />
+      <Content Include="@(_HeifRuntimeFile)" Link="heif/$(_HeifRid)/%(Filename)%(Extension)"
+               CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"
+               ExcludeFromSingleFile="true" Visible="false" Pack="false" />
+    </ItemGroup>
+  </Target>
+</Project>

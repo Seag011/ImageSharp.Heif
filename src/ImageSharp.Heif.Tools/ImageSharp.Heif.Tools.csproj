@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>$(HeifToolsPackageId)</PackageId>
+    <Version>$(HeifToolsVersion)</Version>
+    <Title>ImageSharp.Heif Tools</Title>
+    <Description>Install and diagnose libheif and HEVC codecs for $(HeifImageSharpPackageId) on Windows x64 and Linux x64 with the heif command. The tool contains no native binaries. Optional downloads include GPL x265.</Description>
+    <PackageTags>imagesharp;heif;heic;hevc;libheif;dotnet-tool;codecs</PackageTags>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RollForward>Major</RollForward>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>heif</ToolCommandName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../Shared/HeifRuntime.cs" Link="HeifRuntime.cs" />
+    <Compile Include="../Shared/HeifCodecException.cs" Link="HeifCodecException.cs" />
+    <Compile Include="../Shared/Interop/NativeMethods.cs" Link="Interop/NativeMethods.cs" />
+    <Compile Include="../Shared/Interop/NativeTypes.cs" Link="Interop/NativeTypes.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="runtimes.json" LogicalName="Heif.Runtimes.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="README.nuget.md" Pack="true" PackagePath="$(PackageReadmeFile)" />
+    <None Include="../../THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="/" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="../../DISCLAIMER.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

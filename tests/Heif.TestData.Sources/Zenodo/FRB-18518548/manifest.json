@@ -1,0 +1,81 @@
+[
+  {
+    "path": "Samples/Galaxy-S24-Ultra.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1848,
+    "height": 4000,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "samsung",
+    "model": "Galaxy S24 Ultra",
+    "software": "S928BXXS4CYK8",
+    "iphoneMetadata": false,
+    "icc": "DCI-P3 D65 Gamut with sRGB Transfer",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 4,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 1848,
+      "image_height": 4000
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "brand-tmap",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:samsung:photo:2024:aux:hdrgainmap": [
+        37
+      ]
+    },
+    "primaryPixelsSha256": "db950d8ace785b8ec76a87f448ce1951ef7ecba58424ef9754846986718eb602",
+    "sha256": "df4524d59bbc59699bbc54baf1740c4886e88396c086198347600c25b2cfa84d",
+    "bytes": 1604675,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:samsung:photo:2024:aux:hdrgainmap:37": [
+        [
+          462,
+          1000
+        ],
+        "RGB",
+        "99a1707ea408fef5aacd7e907df83fcddead22a653031f03e906d6be960e2187"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.18518548",
+      "title": "Predictive Model for 8.77 ms Sub-pulse Jitter in FRB 20121102A based on Gautam Law of Resonance.",
+      "authors": [
+        "Gautam, Prasan"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20260111_154216.heic",
+      "url": "https://zenodo.org/api/records/18518548/files/20260111_154216.heic/content",
+      "checksum": "md5:c8962ccefca7f73454728201d11c2343",
+      "sha256": "df4524d59bbc59699bbc54baf1740c4886e88396c086198347600c25b2cfa84d",
+      "bytes": 1604675
+    }
+  }
+]

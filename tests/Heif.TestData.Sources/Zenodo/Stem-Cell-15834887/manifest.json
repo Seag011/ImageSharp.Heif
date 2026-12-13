@@ -1,0 +1,63 @@
+[
+  {
+    "path": "Samples/iPhone-SE-2nd-generation-14.4.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [],
+    "make": "Apple",
+    "model": "iPhone SE (2nd generation)",
+    "software": "14.4",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "ac2e248cf22e978823b7c259dbba69ad520af8476eb344f8b29bad94608517a2",
+    "sha256": "2276e1bcb90ebb6ac78a54035353cfb29b2c1db7ff91296678d0271f4cf862c6",
+    "bytes": 2533503,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.15834887",
+      "title": "Source data File for Injury-Induced Intestinal Stem Cell Renewal Requires Capillary Morphogenesis Gene 2",
+      "authors": [
+        "bracq, lucie"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "Fig2E_Macro images day3_02.heic",
+      "url": "https://zenodo.org/api/records/15834887/files/Fig2E_Macro%20images%20day3_02.heic/content",
+      "checksum": "md5:a04d2dea6ec21f806187646e0cb520da",
+      "sha256": "7de23991e4dc97b4ff85740cc74a89f48e1a3ba3efbe2fe2b7b7ca9c8f61d069",
+      "bytes": 2533765
+    }
+  }
+]

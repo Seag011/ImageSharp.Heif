@@ -1,0 +1,81 @@
+[
+  {
+    "path": "Samples/iPhone-13-Pro-Max-17.3.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 13 Pro Max",
+    "software": "17.3.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "4e7c9d7d20c6ea1de155804b53306b6fc1794267310a44b88877cb7257a4be47",
+    "sha256": "6a3b0b108a0bf7ba44d30710cc852e08c038df1bf1908f0cb4b9f3d5bdf5c697",
+    "bytes": 1083711,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "27f855b6bff3a7b3a828feb5fcfa6bd91a0bbbe2160905118d5a2b70a5e6edf5"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.13312836",
+      "title": "Macrocheles muscaedomesticae on Apis mellifera",
+      "authors": [
+        "Kyles, Stephanie",
+        "Fulton, James"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_2251.HEIC",
+      "url": "https://zenodo.org/api/records/13312836/files/IMG_2251.HEIC/content",
+      "checksum": "md5:1a360188bfd51c841224e8f1df7a585a",
+      "sha256": "bd761d7405c32845e04d19c66d94e245fc7f5e0820a5411e8745bfbd23e3874f",
+      "bytes": 1084029
+    }
+  }
+]

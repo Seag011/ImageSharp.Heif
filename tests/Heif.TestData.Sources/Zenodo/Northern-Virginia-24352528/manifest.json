@@ -1,0 +1,253 @@
+[
+  {
+    "path": "Samples/iPhone-18-Pro-Max-27.0.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4284,
+    "height": 5712,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 18 Pro Max",
+    "software": "27.0.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 5,
+      "num_rows": 9,
+      "tile_width": 896,
+      "tile_height": 640,
+      "image_width": 4284,
+      "image_height": 5712
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "apple-styles",
+      "semanticskymatte",
+      "semanticnosematte",
+      "semanticskinmattev2",
+      "semanticnonfaceskinmatte",
+      "semanticlipsmatte",
+      "semanticteethmattev2",
+      "semanticpersonmatte",
+      "semanticglassesmattev2",
+      "semanticeyebrowsmatte",
+      "semantictattoomatte",
+      "semantichandsmatte",
+      "semanticearsmatte",
+      "semanticfaceskinmatte",
+      "hdrgainmap",
+      "linearthumbnail",
+      "styledeltamap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:semanticskymatte": [
+        47
+      ],
+      "tag:apple.com,2026:photo:aux:semanticnosematte": [
+        49
+      ],
+      "tag:apple.com,2026:photo:aux:semanticskinmattev2": [
+        51
+      ],
+      "tag:apple.com,2026:photo:aux:semanticnonfaceskinmatte": [
+        53
+      ],
+      "tag:apple.com,2026:photo:aux:semanticlipsmatte": [
+        55
+      ],
+      "tag:apple.com,2026:photo:aux:semanticteethmattev2": [
+        57
+      ],
+      "tag:apple.com,2026:photo:aux:semanticpersonmatte": [
+        59
+      ],
+      "tag:apple.com,2026:photo:aux:semanticglassesmattev2": [
+        61
+      ],
+      "tag:apple.com,2026:photo:aux:semanticeyebrowsmatte": [
+        63
+      ],
+      "tag:apple.com,2026:photo:aux:semantictattoomatte": [
+        65
+      ],
+      "tag:apple.com,2026:photo:aux:semantichandsmatte": [
+        67
+      ],
+      "tag:apple.com,2026:photo:aux:semanticearsmatte": [
+        69
+      ],
+      "tag:apple.com,2026:photo:aux:semanticfaceskinmatte": [
+        71
+      ],
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        89
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail": [
+        90
+      ],
+      "tag:apple.com,2023:photo:aux:styledeltamap": [
+        139
+      ]
+    },
+    "primaryPixelsSha256": "6edf7c712823350805fdb24ca7aac789de5230560d159121ec8577bcf8a8d2e3",
+    "sha256": "ebea40a96499d0a9e6bab0d79347a9d790d88609690670ecf880ecd0e8a691a1",
+    "bytes": 4538739,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:semanticskymatte:47": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "cfaa7205a1a910ccc3a689cd2e476e119fda02acedfdbbd526ddee0e3755dcac"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticnosematte:49": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticskinmattev2:51": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticnonfaceskinmatte:53": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticlipsmatte:55": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticteethmattev2:57": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticpersonmatte:59": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticglassesmattev2:61": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticeyebrowsmatte:63": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semantictattoomatte:65": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semantichandsmatte:67": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticearsmatte:69": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticfaceskinmatte:71": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "urn:com:apple:photo:2020:aux:hdrgainmap:89": [
+        [
+          2142,
+          2856
+        ],
+        "L",
+        "c00c4c25feda6dab4dd8ae2e6f607759dfe1636b62b8a98eb890e774018d54b9"
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail:90": {
+        "planes": "0 768 1024 16\n1 384 512 16\n2 384 512 16",
+        "sha256": "5fb492a267cd69433b94d7946416bece21c4bdc03aa6c55d95abf9489baa54da"
+      },
+      "tag:apple.com,2023:photo:aux:styledeltamap:139": {
+        "planes": "0 3072 4096 16\n1 1536 2048 16\n2 1536 2048 16",
+        "sha256": "d813d35bcc0c9188e14418b32ad057d38c5711b30b6cce60fa287594e14cd7d5"
+      }
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.24352528",
+      "title": "Moving from Northern Virginia to New Jersey: 2027 Guide",
+      "authors": [
+        "Haul Bros Moving Co LLC"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_3974.HEIC",
+      "url": "https://zenodo.org/api/records/24352528/files/IMG_3974.HEIC/content",
+      "checksum": "md5:8dec77703a61951aeffb06c935b2ad01",
+      "sha256": "ebea40a96499d0a9e6bab0d79347a9d790d88609690670ecf880ecd0e8a691a1",
+      "bytes": 4538739
+    }
+  }
+]

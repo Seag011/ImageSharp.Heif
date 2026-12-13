@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ImageSharp.Heif.Tools/ImageSharp.Heif.Tools.csproj" />
+    <Project Path="src/ImageSharp.Heif.V3/ImageSharp.Heif.V3.csproj" />
+    <Project Path="src/ImageSharp.Heif.V4/ImageSharp.Heif.V4.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ImageSharp.Heif.V3.Tests/ImageSharp.Heif.V3.Tests.csproj" />
+    <Project Path="tests/ImageSharp.Heif.V4.Tests/ImageSharp.Heif.V4.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,15 @@
+<Project>
+  <!-- Share the test cache across both adapters and all TFMs. Only the xUnit native collection uses it. -->
+  <PropertyGroup Condition="'$(IsTestProject)' == 'true'">
+    <HeifAutoInstall Condition="'$(HeifAutoInstall)' == '' and '$(HeifNativeDirectory)' == ''">true</HeifAutoInstall>
+    <HeifNativeCache Condition="'$(HeifNativeCache)' == ''">$(MSBuildThisFileDirectory)../artifacts/test-codecs</HeifNativeCache>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(IsTestProject)' == 'true'">
+    <RuntimeHostConfigurationOption Include="HeifNativeDirectory" Value="$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', '$(HeifNativeDirectory)'))" Condition="'$(HeifNativeDirectory)' != ''" />
+    <RuntimeHostConfigurationOption Include="HeifNativeCache" Value="$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', '$(HeifNativeCache)'))" />
+    <RuntimeHostConfigurationOption Include="HeifAutoInstall" Value="$(HeifAutoInstall)" Condition="'$(HeifAutoInstall)' != ''" />
+    <RuntimeHostConfigurationOption Include="HeifOffline" Value="$(HeifOffline)" Condition="'$(HeifOffline)' != ''" />
+    <RuntimeHostConfigurationOption Include="HeifNativeArchive" Value="$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', '$(HeifNativeArchive)'))" Condition="'$(HeifNativeArchive)' != ''" />
+  </ItemGroup>
+</Project>

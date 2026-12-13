@@ -1,0 +1,67 @@
+[
+  {
+    "path": "Samples/iPhone-XR-16.2.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 2593,
+    "height": 2089,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone XR",
+    "software": "16.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 5,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 2593,
+      "image_height": 2089
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "00e949af7854fc1c03b63a9daa23df2af571e15059c04aa6e291e6c84b4afa00",
+    "sha256": "4de6a90d398d7d5d65f53f65053e5a98274f52305344d19781c28d3e7750abf4",
+    "bytes": 274256,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/SMUULI",
+      "title": "BrxC SDS-PAGE Gels",
+      "authors": [
+        "Kaiser, Alexander"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "Kaiser_2026-Figure_5A_Left.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/14052428",
+      "checksum": "md5:7b06b9624c580d53f7f84f0dc53a2c27",
+      "sha256": "4de6a90d398d7d5d65f53f65053e5a98274f52305344d19781c28d3e7750abf4",
+      "bytes": 274256
+    }
+  }
+]

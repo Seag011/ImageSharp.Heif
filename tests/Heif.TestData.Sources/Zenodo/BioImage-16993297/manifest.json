@@ -1,0 +1,68 @@
+[
+  {
+    "path": "Samples/iPhone-12-16.6.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [
+      "angle (ccw): 90"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12",
+    "software": "16.6.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "be0d56f2102f716ab360ed402895b272314396ad38f272df0c76d4c977784215",
+    "sha256": "0299e245d1da2084f5a516fad6e648b316194af2e52efa9c105bb0dd187563ef",
+    "bytes": 1904535,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.16993297",
+      "title": "NFDI4BIOIMAGE Calendar October 2025",
+      "authors": [
+        "Joisten-Rosenthal, Vivien"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "image_october.heic",
+      "url": "https://zenodo.org/api/records/16993297/files/image_october.heic/content",
+      "checksum": "md5:81c6b1f06f6d8097aafd192262530e7a",
+      "sha256": "0299e245d1da2084f5a516fad6e648b316194af2e52efa9c105bb0dd187563ef",
+      "bytes": 1904535,
+      "contributors": [
+        "Krooß, Ksenia (DataCurator)"
+      ]
+    }
+  }
+]

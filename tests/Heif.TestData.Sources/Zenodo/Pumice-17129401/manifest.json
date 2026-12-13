@@ -1,0 +1,81 @@
+[
+  {
+    "path": "Samples/iPhone-12-Pro-14.8.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 Pro",
+    "software": "14.8",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        52
+      ]
+    },
+    "primaryPixelsSha256": "a3924ac43793e0ed12e207be15d167ba8d6eac23b5b9fa1dd68dde286120d4b1",
+    "sha256": "107cf957bc08e9f0198f31e464ebca1297477efe50e0ad52d5fc5082e71c63aa",
+    "bytes": 3787915,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:52": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "036bccf521f8038082db4548755a123684ada3428fa26c0cdf06b72e288ef459"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.17129401",
+      "title": "10. 軽石記録写真コレクション (2021年8月)",
+      "authors": [
+        "Ikeda, Yoshi",
+        "Minami, Yusuke",
+        "Ikeda, Ryosuke"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "軽石が水面から厚さ40cmほどの層になって滞留する（寺崎漁港　2021年10月22日　Photo by Yoshi Ikeda）.heif",
+      "url": "https://zenodo.org/api/records/17129401/files/%E8%BB%BD%E7%9F%B3%E3%81%8B%E3%82%99%E6%B0%B4%E9%9D%A2%E3%81%8B%E3%82%89%E5%8E%9A%E3%81%9540cm%E3%81%BB%E3%81%A8%E3%82%99%E3%81%AE%E5%B1%A4%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E6%BB%9E%E7%95%99%E3%81%99%E3%82%8B%EF%BC%88%E5%AF%BA%E5%B4%8E%E6%BC%81%E6%B8%AF%E3%80%802021%E5%B9%B410%E6%9C%8822%E6%97%A5%E3%80%80Photo%20by%20Yoshi%20Ikeda%EF%BC%89.heif/content",
+      "checksum": "md5:5cdd52f6a86acff2a2e60d06e206a632",
+      "sha256": "107cf957bc08e9f0198f31e464ebca1297477efe50e0ad52d5fc5082e71c63aa",
+      "bytes": 3787915
+    }
+  }
+]

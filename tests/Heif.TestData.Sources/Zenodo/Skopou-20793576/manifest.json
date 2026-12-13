@@ -1,0 +1,79 @@
+[
+  {
+    "path": "Samples/iPhone-14-26.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14",
+    "software": "26.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "e68879e75e2af64fe1872802605eab1fa45b4484efbb42bfdbd8ebd7f0663062",
+    "sha256": "704272a0bacf8e92d606dae0bfb94da7b7778d57b9e6fc1a6ca57495f72360f1",
+    "bytes": 2465824,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "7170ca34037dd54dcc3eac0cae1060e0f8ce13a23418ab5518716f8b699f10e0"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.20793576",
+      "title": "ΤΟ ΣΩΜΑ ΤΟΥ ΣΚΟΠΟΥ",
+      "authors": [
+        "Blair, Anthony Jordan"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_9755 3.heic",
+      "url": "https://zenodo.org/api/records/20793576/files/IMG_9755%203.heic/content",
+      "checksum": "md5:c711938d6f5a11d0079232f52f41dc43",
+      "sha256": "c6520c412bc023a6360dfc91700daa47c6cc13997d4fc65f513f11fb71d6a8e9",
+      "bytes": 2466142
+    }
+  }
+]

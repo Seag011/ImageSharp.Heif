@@ -1,0 +1,179 @@
+[
+  {
+    "path": "Samples/iPhone-16-18.2.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 5712,
+    "height": 4284,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 16",
+    "software": "18.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 9,
+      "num_rows": 5,
+      "tile_width": 640,
+      "tile_height": 896,
+      "image_width": 5712,
+      "image_height": 4284
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "depth",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "apple-styles",
+      "hdrgainmap",
+      "linearthumbnail",
+      "semanticskymatte",
+      "styledeltamap",
+      "portraiteffectsmatte",
+      "semanticskinmatte",
+      "semantichairmatte",
+      "semanticteethmatte",
+      "semanticglassesmatte"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        62
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail": [
+        63
+      ],
+      "urn:com:apple:photo:2020:aux:semanticskymatte": [
+        64
+      ],
+      "tag:apple.com,2023:photo:aux:styledeltamap": [
+        115
+      ],
+      "urn:com:apple:photo:2018:aux:portraiteffectsmatte": [
+        118
+      ],
+      "urn:com:apple:photo:2019:aux:semanticskinmatte": [
+        120
+      ],
+      "urn:com:apple:photo:2019:aux:semantichairmatte": [
+        122
+      ],
+      "urn:com:apple:photo:2019:aux:semanticteethmatte": [
+        124
+      ],
+      "urn:com:apple:photo:2020:aux:semanticglassesmatte": [
+        126
+      ]
+    },
+    "primaryPixelsSha256": "73e956fe0ef0eb1fdd1a33d586cf817c8697d584a47f0d88508838a995d03bf8",
+    "sha256": "8398d5007fd7fb34266aae7132cd641e6a2f61733a9c39360df9f485bee895ea",
+    "bytes": 6011670,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:62": [
+        [
+          2856,
+          2142
+        ],
+        "L",
+        "56950a3a02c59bab0dd9e000e970fb6411c017431c9b1dade063d4f99f7057fb"
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail:63": {
+        "planes": "0 1024 768 16\n1 512 384 16\n2 512 384 16",
+        "sha256": "b44c46e407c530b2722d3b3616e848a55edce2c186ad51fc22adb63f99906aa5"
+      },
+      "urn:com:apple:photo:2020:aux:semanticskymatte:64": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "f05fb06a8a18833db449f7e72cd7d4510fd5a27c244e4aa5e1f8bc80d9815678"
+      ],
+      "tag:apple.com,2023:photo:aux:styledeltamap:115": {
+        "planes": "0 4096 3072 16\n1 2048 1536 16\n2 2048 1536 16",
+        "sha256": "65b7f03ab3d8d9897d446fbd6d12bf134f63553552535de3cd3be9458c67fcb3"
+      },
+      "urn:com:apple:photo:2018:aux:portraiteffectsmatte:118": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "a549249e5f57b15333ae5eed0d11f3b1eb81c3f7112296d66c08e6be3439c604"
+      ],
+      "urn:com:apple:photo:2019:aux:semanticskinmatte:120": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "e15966453706c51119cab3e002028043b2f0bb1d42e1f64675841ba94f71f46a"
+      ],
+      "urn:com:apple:photo:2019:aux:semantichairmatte:122": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "185027b7213092cfc4169c585401aacd6123a7e2b00ab1c42623ce71195c8259"
+      ],
+      "urn:com:apple:photo:2019:aux:semanticteethmatte:124": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "22489e8baf1512a8bee47ab6de5f0ff71cec70af79e624f3f25d81e1d0460d49"
+      ],
+      "urn:com:apple:photo:2020:aux:semanticglassesmatte:126": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "5919702e28f6cafac3a0a598521d77cba145aeac006dbca92e4548e118847ff6"
+      ],
+      "depth0": [
+        [
+          768,
+          576
+        ],
+        "L",
+        "7d9325e0fcbd445b28b25386edde64d036ed7064880bb108ff6a4208e3d65578"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.17114909",
+      "title": "OSU_Prosser_Field_Trials_2025",
+      "authors": [
+        "Strohbehn, Luke"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_8705.HEIC",
+      "url": "https://zenodo.org/api/records/17114909/files/IMG_8705.HEIC/content",
+      "checksum": "md5:04bd38b7b9be6bd7ae59c919fde806c6",
+      "sha256": "176a0186c1f13fb93bb9cd4481cc5a419bb3b11bf75526832570eb90bfa045ab",
+      "bytes": 6011988
+    }
+  }
+]

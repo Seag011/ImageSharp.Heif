@@ -1,0 +1,112 @@
+[
+  {
+    "path": "Samples/iPhone-17-Pro-Max-26.5.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 8064,
+    "height": 6048,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 17 Pro Max",
+    "software": "26.5.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 9,
+      "num_rows": 6,
+      "tile_width": 896,
+      "tile_height": 1024,
+      "image_width": 8064,
+      "image_height": 6048
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "apple-styles",
+      "semanticskymatte",
+      "linearthumbnail",
+      "styledeltamap",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:semanticskymatte": [
+        56
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail": [
+        58
+      ],
+      "tag:apple.com,2023:photo:aux:styledeltamap": [
+        105
+      ],
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        121
+      ]
+    },
+    "primaryPixelsSha256": "455f62c1dd1765a3489126a1412eec77f138c8a5023f9ecf22b013276c3f11ed",
+    "sha256": "6f659a8067e3b40d5794ac3643831c6a3590b1e2700bba6c12edb8d2531a5811",
+    "bytes": 3739160,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:semanticskymatte:56": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "c3d156b96cf0139e6ddd5bcae2ee0c50206dabb9a6bac3b631c45152e461b756"
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail:58": {
+        "planes": "0 1024 768 16\n1 512 384 16\n2 512 384 16",
+        "sha256": "f4bbc843b95969a90f3b60f571fd370243177bf570f448405a68db735f02e947"
+      },
+      "tag:apple.com,2023:photo:aux:styledeltamap:105": {
+        "planes": "0 5760 4320 16\n1 2880 2160 16\n2 2880 2160 16",
+        "sha256": "4781f5a8ab90503e45c55a2e3fac9cac8f15cc219bbd541a87ab518f73625abc"
+      },
+      "urn:com:apple:photo:2020:aux:hdrgainmap:121": [
+        [
+          4032,
+          3024
+        ],
+        "L",
+        "bd3280d24333ff19e407532d5c34a5acd420684605afb2ca66ce917938cd7913"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.23288215",
+      "title": "GOVERNANÇA DE PROJETOS COMPLEXOS E COLABORAÇÃO INTERORGANIZACIONAL EM ECOSSISTEMAS REGIONAIS DE INOVAÇÃO: LIÇÕES DE PORTUGAL PARA O CONTEXTO BRASILEIRO",
+      "authors": [
+        "Bergamini, Bruno",
+        "Soares Galvão Junior, Geovane",
+        "Geraidine, Ricardo Santos",
+        "Alves dos Santos, Sara Cristina",
+        "Funaro, Vinicius"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_0598.HEIC",
+      "url": "https://zenodo.org/api/records/23288215/files/IMG_0598.HEIC/content",
+      "checksum": "md5:0a0ea00a25918afbcfa44bd43fe01ac7",
+      "sha256": "1c6ddc486cce2159e52e565ba5ac7cc33c0f8f42e6ecf1e5152be0168bb2f578",
+      "bytes": 3739478
+    }
+  }
+]

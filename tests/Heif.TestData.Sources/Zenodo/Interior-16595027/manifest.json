@@ -1,0 +1,158 @@
+[
+  {
+    "path": "Samples/iPhone-14-Pro-Max-18.1.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14 Pro Max",
+    "software": "18.1.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "ed1203459c9d659c919a1a327a8cd1eb9e7a819f5af40da69aaf376f819ebbb8",
+    "sha256": "b3895f0a0054deb256dc8d1c08fdb1e2b44532ea5eec7b2fd77971a8660e4bbd",
+    "bytes": 2020339,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "b8f875c06ae7119c3a0f868cf91416b2a6711f7b8419f12606d619cc26db3702"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.16595027",
+      "title": "Interior Redesign of Mahajaya Culinary and Souvenirs Batu with the Concept of Sustainable Design and the Locality of Batu City",
+      "authors": [
+        "Supit, Khezia Angelina",
+        "Islam, Hilmi Dzakaaul"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_0258.HEIC",
+      "url": "https://zenodo.org/api/records/16595027/files/IMG_0258.HEIC/content",
+      "checksum": "md5:da1cb9965691959a831e16e57c7b9d82",
+      "sha256": "f5c3ae4123a67a2a8224286e931d05e5b54f0d238f3722c6dc3971b712462a5f",
+      "bytes": 2020657
+    }
+  },
+  {
+    "path": "Samples/iPhone-14-Pro-Max-18.2.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14 Pro Max",
+    "software": "18.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "c2e1177d66bdebd2efb1ca68194caff765eee1cdbb816f89d6a92da4097ef13b",
+    "sha256": "48a5ae5763c53abe391b922319f1a530e7cb3e097fc3ce150687e97031f8dceb",
+    "bytes": 1447833,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "e3dd7312d4c8b676922db4b4d55dade89b414928bbe59a218225efefd6f16414"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.16595027",
+      "title": "Interior Redesign of Mahajaya Culinary and Souvenirs Batu with the Concept of Sustainable Design and the Locality of Batu City",
+      "authors": [
+        "Supit, Khezia Angelina",
+        "Islam, Hilmi Dzakaaul"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_0488.HEIC",
+      "url": "https://zenodo.org/api/records/16595027/files/IMG_0488.HEIC/content",
+      "checksum": "md5:922dd859f39d96bc9d564b96783e0e37",
+      "sha256": "db342c75dd333217aceb43fbe32a4add77562e135a44bcb93f566cb0ce67e00f",
+      "bytes": 1448151
+    }
+  }
+]

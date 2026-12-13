@@ -1,0 +1,79 @@
+[
+  {
+    "path": "Samples/iPhone-12-mini-17.2.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 mini",
+    "software": "17.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "c34c4501cfa2e072c836e50ff20c3f4cc27580c0b379c539a3e77205e1a6ee63",
+    "sha256": "c7a67a64c89a468598b4b5e8785d6c48bb9ff2ae23e0ca78d6cc54c6a6846f1d",
+    "bytes": 2856646,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "17b1fcd589d5a42b6def8ea45207d194fb99f467bd77b7345fc1b87c82685a41"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.12050594",
+      "title": "Images of The Art of Ikat: A Cambodian Renaissance exhibition - TEX-KR project",
+      "authors": [
+        "Berthon, Magali-An"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "ArtofIkat-artistGoldenSilk_TEXKR-1.HEIC",
+      "url": "https://zenodo.org/api/records/12050594/files/ArtofIkat-artistGoldenSilk_TEXKR-1.HEIC/content",
+      "checksum": "md5:1b9933434479e52e462df3d854418320",
+      "sha256": "6b88415950bf3b217ca9788b9ab1f1cac49208bea0d15af5e72a486269cae22c",
+      "bytes": 2856964
+    }
+  }
+]

@@ -1,0 +1,36 @@
+<Project>
+  <!-- Package IDs are independent of assembly names. -->
+  <PropertyGroup>
+    <HeifImageSharpPackageId>Seag011.ImageSharp.Heif</HeifImageSharpPackageId>
+    <HeifToolsPackageId>Seag011.ImageSharp.Heif.Tools</HeifToolsPackageId>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <HeifImageSharp3Target>3.2.1</HeifImageSharp3Target>
+    <HeifImageSharp4Target>4.1.4</HeifImageSharp4Target>
+    <HeifBuildNumber>1</HeifBuildNumber>
+    <!-- Set the revision to 2 for X.Y.Z.2. Leave it empty for X.Y.Z. -->
+    <HeifPackageRevision></HeifPackageRevision>
+    <HeifPackageSuffix></HeifPackageSuffix>
+    <HeifToolsVersion>1.0.0</HeifToolsVersion>
+  </PropertyGroup>
+
+  <!-- Shared by Visual Studio, dotnet and the build scripts. -->
+  <PropertyGroup>
+    <_HeifRevision Condition="'$(HeifPackageRevision)' != ''">.$(HeifPackageRevision)</_HeifRevision>
+    <_HeifSuffix Condition="'$(HeifPackageSuffix)' != ''">-$(HeifPackageSuffix)</_HeifSuffix>
+    <HeifImageSharp3Version>$(HeifImageSharp3Target)$(_HeifRevision)$(_HeifSuffix)</HeifImageSharp3Version>
+    <HeifImageSharp4Version>$(HeifImageSharp4Target)$(_HeifRevision)$(_HeifSuffix)</HeifImageSharp4Version>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Authors>Seag011</Authors>
+    <Product>ImageSharp.Heif</Product>
+    <PackageLicenseExpression>Unlicense</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/Seag011/ImageSharp.Heif</PackageProjectUrl>
+    <RepositoryUrl>$(PackageProjectUrl).git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryCommit Condition="'$(GITHUB_SHA)' != ''">$(GITHUB_SHA)</RepositoryCommit>
+  </PropertyGroup>
+</Project>

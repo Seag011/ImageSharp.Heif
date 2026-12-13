@@ -1,0 +1,132 @@
+[
+  {
+    "path": "Samples/HEVC-10bit-420.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heix",
+    "primaryDecoded": true,
+    "width": 1608,
+    "height": 1064,
+    "bits": 10,
+    "chroma": 420,
+    "mode": "RGB;16",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 4,
+      "num_rows": 3,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 1608,
+      "image_height": 1064
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "88ada3d33e0c771f169a4347ca08c44fa841dcdda678f271e471be4a392f8fc1",
+    "sha256": "89e0c1983aa24989b47c67f47868ba8148494ed51c9ac141eb0ff0af9e516e4e",
+    "bytes": 925671,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.19495918",
+      "title": "Sudario de Oviedo",
+      "authors": [
+        "Peinado Rocamora, Pedro",
+        "Garcia Cortés, Silverio",
+        "Juan Manuel Miñarro López",
+        "Fernando, S,achez Las Heras"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "Captura de pantalla 2025-12-06 a las 19.41.25.heic",
+      "url": "https://zenodo.org/api/records/19495918/files/Captura%20de%20pantalla%202025-12-06%20a%20las%2019.41.25.heic/content",
+      "checksum": "md5:faa49d7b61a403a366f344fe452b4d27",
+      "sha256": "89e0c1983aa24989b47c67f47868ba8148494ed51c9ac141eb0ff0af9e516e4e",
+      "bytes": 925671
+    }
+  },
+  {
+    "path": "Samples/HEVC-10bit-444.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heix",
+    "primaryDecoded": true,
+    "width": 1614,
+    "height": 1076,
+    "bits": 10,
+    "chroma": 444,
+    "mode": "RGB;16",
+    "orientation": null,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 4,
+      "num_rows": 3,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 1614,
+      "image_height": 1076
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "de2d2d5af03f7edec1f2a9807e743e28360938bbf326e3b410bc664385c846f8",
+    "sha256": "969e104d0bf461d21cce81da96e547f4be306d26357ec1ef5cde7833c54c1701",
+    "bytes": 618278,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.19495918",
+      "title": "Sudario de Oviedo",
+      "authors": [
+        "Peinado Rocamora, Pedro",
+        "Garcia Cortés, Silverio",
+        "Juan Manuel Miñarro López",
+        "Fernando, S,achez Las Heras"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "Captura de pantalla 2025-12-06 a las 19.43.10.heic",
+      "url": "https://zenodo.org/api/records/19495918/files/Captura%20de%20pantalla%202025-12-06%20a%20las%2019.43.10.heic/content",
+      "checksum": "md5:ca71890434d438cd96dfa832f0dd193c",
+      "sha256": "969e104d0bf461d21cce81da96e547f4be306d26357ec1ef5cde7833c54c1701",
+      "bytes": 618278
+    }
+  }
+]

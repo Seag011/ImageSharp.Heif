@@ -1,0 +1,67 @@
+[
+  {
+    "path": "Samples/iPhone-11-14.6.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3063,
+    "height": 2588,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11",
+    "software": "14.6",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3063,
+      "image_height": 2588
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "5de9bce9cba5f8f3341e4b97e632573335214b8960b373eaf1277fbb73b12c6f",
+    "sha256": "5662945cf2a2e7a3355012efb5ae93aed8352bac948c418b3c4f42c4a0a41a81",
+    "bytes": 817530,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/CSJQLR",
+      "title": "Lousiana sugarcane field days",
+      "authors": [
+        "Ulrich, Katie"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "sugar_282cropped.heic",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10784973",
+      "checksum": "md5:a08709aa8d62a787e1ec077266517622",
+      "sha256": "3f37aed96e3a3871f06d1982cf0e3c090ce62d48167ca921e791afd6db55e11f",
+      "bytes": 817790
+    }
+  }
+]

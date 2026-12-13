@@ -1,0 +1,79 @@
+[
+  {
+    "path": "Samples/iPhone-12-Pro-14.3.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 Pro",
+    "software": "14.3",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "5a046bec25301f1491c908536dc3ca8f8d02ebb7cc5c6ed713386ebafca4f758",
+    "sha256": "48c352e63fbd9af60cd05516c46e1f839191d415401ccb71de279cc289aba06e",
+    "bytes": 3267060,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "ef3687de0af7ecd57ba4a6f329af88079b5a152cb03c57406a32177b9057151c"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.4323494",
+      "title": "DATS 6401 - Final Project - Jesse Liu",
+      "authors": [
+        "Jesse, Liu"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_0083.HEIC",
+      "url": "https://zenodo.org/api/records/4323494/files/IMG_0083.HEIC/content",
+      "checksum": "md5:6c3c1d09d6b0b0ecb53176dc4b81c9c6",
+      "sha256": "48c352e63fbd9af60cd05516c46e1f839191d415401ccb71de279cc289aba06e",
+      "bytes": 3267060
+    }
+  }
+]

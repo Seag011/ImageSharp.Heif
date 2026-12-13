@@ -1,0 +1,65 @@
+[
+  {
+    "path": "Samples/iPad-Pro-13-inch-M5-26.3.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPad Pro 13-inch (M5)",
+    "software": "26.3.1",
+    "iphoneMetadata": false,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "d8922737ce5707a4287d410ac748d497540fabc7858058fbacf80d55fb9b8973",
+    "sha256": "bb38ed4cd0fc614dd7566e79fe7f7de53348e7e226b458fd886ca7a1dbae5bf9",
+    "bytes": 756739,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.20145756",
+      "title": "Images of a laser embossed stainless steel micro fluidics laser settings and",
+      "authors": [
+        "Andy Lee"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_0564.HEIC",
+      "url": "https://zenodo.org/api/records/20145756/files/IMG_0564.HEIC/content",
+      "checksum": "md5:35e1f1475e766a8bf9beacbe61bbbdad",
+      "sha256": "bb38ed4cd0fc614dd7566e79fe7f7de53348e7e226b458fd886ca7a1dbae5bf9",
+      "bytes": 756739
+    }
+  }
+]

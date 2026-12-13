@@ -1,0 +1,81 @@
+[
+  {
+    "path": "Samples/iPhone-14-Pro-16.5.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14 Pro",
+    "software": "16.5",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "24de655e77c8e960207657355cf7eafa584f993d1697c487334a2afd24441b85",
+    "sha256": "dd3800766bcbb282961931b403bbadd3e2cb15c622b51a62214078e900be110e",
+    "bytes": 1595459,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "530583b663583237008a3583de785f7bc394a6a7ef7b7fc4a6c6fa90269eaf83"
+      ]
+    },
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/U5YLH5",
+      "title": "Biochar Amendment on a Coastal Ecosystem: Effectiveness of Biochar on Stormwater Infiltration in Upland and Nutrient Removal in Living Shoreline",
+      "authors": [
+        "Azad, Simanta"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "CT1 plant 1 root eggs.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10056572",
+      "checksum": "md5:f22245bc8fc4f68f84c0a2469ad3000a",
+      "sha256": "4c12a8a54c5d5dbf235089283c76652f008b6eddec9cdae815dd83d27df81b32",
+      "bytes": 1595743
+    }
+  }
+]

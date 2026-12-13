@@ -1,0 +1,80 @@
+[
+  {
+    "path": "Samples/iPhone-14-Pro-Max-18.2.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 2059,
+    "height": 430,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14 Pro Max",
+    "software": "18.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 5,
+      "num_rows": 1,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 2059,
+      "image_height": 430
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        12
+      ]
+    },
+    "primaryPixelsSha256": "a42fa0c51cc3959ccf7606d42c17e723d2c2a959a7dee4f1879a72a52af6aab5",
+    "sha256": "0049e9b86e37cccdaf237cffb8629a54d21bbc878fc03baca1f9194c1c74bf80",
+    "bytes": 89813,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:12": [
+        [
+          1030,
+          215
+        ],
+        "L",
+        "70201c577bcb5ebe78918b252dac6a8ad65bda1c1d1e6d98e213409b37f1da85"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.15191509",
+      "title": "Early Documentation of the History of Jupiter's South Equatorial Belt Disturbance",
+      "authors": [
+        "Hockey, Thomas"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_E9174.HEIC",
+      "url": "https://zenodo.org/api/records/15191509/files/IMG_E9174.HEIC/content",
+      "checksum": "md5:c9c43c56a77d0cbec6c27f64c4189d14",
+      "sha256": "44fa4244ed3343812000d15af0ec0c92d8e0b7c8085874371e3e03cc85bc884b",
+      "bytes": 90131
+    }
+  }
+]

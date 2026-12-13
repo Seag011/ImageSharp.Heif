@@ -1,0 +1,80 @@
+[
+  {
+    "path": "Samples/iPhone-12-Pro-17.5.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 Pro",
+    "software": "17.5.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "0f8686d75c2e683212b80c6dfebaf62bdf6c670e480e1656a57d66f658f1092c",
+    "sha256": "78ad592f85c592bf873e0b1856e2a2bebbc34c28ffbd3132cf327460ea62eef6",
+    "bytes": 1398104,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "ef74aa15fb07127a29ec37e35b6382e59660ded7d22305552042f5021c40accd"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.21940871",
+      "title": "Anthropogenic particle contamination database",
+      "authors": [
+        "Jenson, Rhys"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "2024-07-17_AC.HEIC",
+      "url": "https://zenodo.org/api/records/21940871/files/2024-07-17_AC.HEIC/content",
+      "checksum": "md5:ad9234149ea9b67f9c363193847655c8",
+      "sha256": "7baa39e57ff13b9f971f9ae594a1343e2c6c0b79db1092a506b15129558dc453",
+      "bytes": 1398422
+    }
+  }
+]

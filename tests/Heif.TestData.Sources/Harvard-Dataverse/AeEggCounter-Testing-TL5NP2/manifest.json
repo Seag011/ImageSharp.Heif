@@ -1,0 +1,77 @@
+[
+  {
+    "path": "Samples/iPhone-16-Pro-Max-18.5.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 8347,
+    "height": 2091,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 16 Pro Max",
+    "software": "18.5",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 9,
+      "num_rows": 3,
+      "tile_width": 1024,
+      "tile_height": 960,
+      "image_width": 8347,
+      "image_height": 2091
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "6f2f37ac08d389f023ce22b580ddbf07bbcdfc29108f20fd7f9b78cdb658a755",
+    "sha256": "a59200a15c0fb66c9b27af11e8af0a985a49d1731551879261e7f48086c9056f",
+    "bytes": 2064290,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/TL5NP2",
+      "title": "AeEggCounter development:Unmarked and marked images from the testing dataset",
+      "authors": [
+        "Costa-da-Silva AL",
+        "Zhou, Jun",
+        "Palacios, Roberto Carlos",
+        "Fernandez, Claudia Ramirez",
+        "Gonzalez, Melissa",
+        "Pravia, Dylan",
+        "Miao, Lawrence",
+        "Adam Frederiksen",
+        "Gunter, Sarah",
+        "DeGennaro, Matthew",
+        "Nolan, Melissa"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "IMG_0633-4 eggs marked.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/12511183",
+      "checksum": "md5:d0346e9573a7d3b1deff7904e54ba0f7",
+      "sha256": "a59200a15c0fb66c9b27af11e8af0a985a49d1731551879261e7f48086c9056f",
+      "bytes": 2064290
+    }
+  }
+]

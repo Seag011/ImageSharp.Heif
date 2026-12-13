@@ -1,0 +1,68 @@
+[
+  {
+    "path": "Samples/iPhone-8-Plus-16.7.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 8 Plus",
+    "software": "16.7",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "4e1b0e67948e8069c79255ff3e38a7287b2204290c542435b61ed529942541ff",
+    "sha256": "70daf672b3bc2d564dbec7cbabac4b461753db5323f1be1e740d824898d84798",
+    "bytes": 2339901,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.10731089",
+      "title": "048 - NHMA_part050",
+      "authors": [
+        "Zabulis, Xenophon",
+        "PARTARAKIS, NIKOLAOS",
+        "Manikaki, Vasiliki",
+        "Terzaki – Pallikari, Varvara"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "KAFENEION_OF_THE_MOUNTAINS_Lithines_2023_5.HEIC",
+      "url": "https://zenodo.org/api/records/10731089/files/KAFENEION_OF_THE_MOUNTAINS_Lithines_2023_5.HEIC/content",
+      "checksum": "md5:59c87bc755b0994705d599041bde443b",
+      "sha256": "1424c1fc51c9942eedc4aef16a8c8b720b2e94082d5181249bfed83efcf2a8f9",
+      "bytes": 2340185
+    }
+  }
+]

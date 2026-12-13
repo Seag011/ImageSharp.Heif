@@ -1,0 +1,82 @@
+[
+  {
+    "path": "Samples/iPhone-15-18.6.2.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4284,
+    "height": 5712,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 15",
+    "software": "18.6.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 5,
+      "num_rows": 9,
+      "tile_width": 896,
+      "tile_height": 640,
+      "image_width": 4284,
+      "image_height": 5712
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "brand-tmap",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "c559580f83e040e76c788c9f9653bb9f1b16fb4543f35320b209e8451478afd9",
+    "sha256": "e086dee35d3caa96304847d68140969787a285d7a2cae013ed47c924e49c9d92",
+    "bytes": 4271403,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          2142,
+          2856
+        ],
+        "L",
+        "94ad73f7c5c742cd69fa697228d277c26da36be88004d6f559af70ee9a21a1e0"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.23219291",
+      "title": "Materiales fotográficos y vectores de las Figuras 1-6 — El bosque que se desnuda: el bosque tropical caducifolio de México",
+      "authors": [
+        "Ricardo, Betancourt-Sánchez",
+        "Gustavo, Medina-Valdivia"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "Portada vertical. Betancourt-Sanchez.HEIC",
+      "url": "https://zenodo.org/api/records/23219291/files/Portada%20vertical.%20Betancourt-Sanchez.HEIC/content",
+      "checksum": "md5:4ad3082e4d715a54e6e11979884f0c6c",
+      "sha256": "a183361390d96f179d5f6840b935efc59afde918979eb501b22392fbaf885835",
+      "bytes": 4271721
+    }
+  }
+]

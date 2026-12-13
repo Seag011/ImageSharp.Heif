@@ -1,0 +1,131 @@
+[
+  {
+    "path": "Samples/iPad-mini-5th-generation-17.3.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3119,
+    "height": 712,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPad mini (5th generation)",
+    "software": "17.3.1",
+    "iphoneMetadata": false,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 7,
+      "num_rows": 2,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3119,
+      "image_height": 712
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "514a35052fc1f400f559760514ea35c0120b4b21b0df080fb0e31cd3829df1ef",
+    "sha256": "c02a1d523a3b7b236dcd7df94963d7377bbf3c2088a2e53a074ff82816713b93",
+    "bytes": 569887,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.11075267",
+      "title": "W0TBR April 2024 Eclipse WWV Doppler Shift",
+      "authors": [
+        "Aardsma, Allen",
+        "W0TBR"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "W0TBR_04082024_07.heic",
+      "url": "https://zenodo.org/api/records/11075267/files/W0TBR_04082024_07.heic/content",
+      "checksum": "md5:5e1bace6c17c531e8d0e8c5dab3f6c0f",
+      "sha256": "c02a1d523a3b7b236dcd7df94963d7377bbf3c2088a2e53a074ff82816713b93",
+      "bytes": 569887
+    }
+  },
+  {
+    "path": "Samples/iPhone-SE-3rd-generation-17.2.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1992,
+    "height": 1237,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone SE (3rd generation)",
+    "software": "17.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 4,
+      "num_rows": 3,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 1992,
+      "image_height": 1237
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "6dce9cd0497b29a26fa441a16b5232a2d26c48644ecf0a94e66aec4064305c23",
+    "sha256": "d27d24990921156fcd90181e0ca7a450d7e972c0cfe3688cb16a9d1c5bb370b7",
+    "bytes": 456647,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.11075267",
+      "title": "W0TBR April 2024 Eclipse WWV Doppler Shift",
+      "authors": [
+        "Aardsma, Allen",
+        "W0TBR"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "W0TBR_04082024_02.heic",
+      "url": "https://zenodo.org/api/records/11075267/files/W0TBR_04082024_02.heic/content",
+      "checksum": "md5:686a6bc84c99be2c6152979de3541972",
+      "sha256": "12058c0d49ac9bc199eee448b63e3012bdfbbfd867ab54b37afaec3ce87499c2",
+      "bytes": 456965
+    }
+  }
+]

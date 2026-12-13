@@ -1,0 +1,65 @@
+[
+  {
+    "path": "Samples/iPhone-11-16.6.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11",
+    "software": "16.6.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "42206a2426ddba74edd3b29952cac46e982798a96f5052d42e5de8ebabfd91fd",
+    "sha256": "b653f87e7aee698e975765cd0c14bac90c197f8a7c7fa944b9a13d1a087889c1",
+    "bytes": 2133725,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.14541699",
+      "title": "Unraveling carbonate fault dynamics, from friction to decarbonation, through the 1959 Mw 7.2 earthquake in Montana",
+      "authors": [
+        "Ferre, Eric"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_1038 copy.HEIC",
+      "url": "https://zenodo.org/api/records/14541699/files/IMG_1038%20copy.HEIC/content",
+      "checksum": "md5:20228795e01a4b149c44d5c6c801cf9c",
+      "sha256": "e17965ae100de842ea72159902a4bf00910c2c32a7ee3403691382809b4ad566",
+      "bytes": 2134009
+    }
+  }
+]

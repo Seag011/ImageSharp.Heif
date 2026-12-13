@@ -1,0 +1,58 @@
+[
+  {
+    "path": "Samples/crop-odd-height.heic",
+    "profiles": [
+      "full",
+      "cc0"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 320,
+    "height": 427,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [
+      "crop: left=0 top=0 right=0 bottom=1"
+    ],
+    "make": "SONY",
+    "model": "DSLR-A550",
+    "software": "GIMP 2.8.14",
+    "iphoneMetadata": false,
+    "icc": "sRGB IEC61966-2.1",
+    "nclx": null,
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "xmp",
+      "icc",
+      "clap"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "9304c64143f62b633f28bbcedeb6e77dfbebfed97074da0b93b77f9dd45f15b6",
+    "sha256": "55af20f9ecd8a110cc6c028c1765bbb451b0aec722578ea89a75a15f7c1b6428",
+    "bytes": 95592,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "HEIC.Best",
+      "dataset": "https://heic.best/heic-samples",
+      "title": "HEIC.Best samples",
+      "authors": [
+        "HEIC.Best"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "still-tiny.heic",
+      "url": "https://heic.best/samples/heic/still-tiny.heic",
+      "checksum": "sha256:55af20f9ecd8a110cc6c028c1765bbb451b0aec722578ea89a75a15f7c1b6428",
+      "sha256": "55af20f9ecd8a110cc6c028c1765bbb451b0aec722578ea89a75a15f7c1b6428",
+      "bytes": 95592
+    }
+  }
+]

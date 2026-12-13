@@ -1,0 +1,133 @@
+[
+  {
+    "path": "Samples/iPhone-7-Plus-15.7.9.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 7 Plus",
+    "software": "15.7.9",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "f00b4d5eab5c39d0e8a7ac5d4c5767d11f10891ecb4f91e305558da3b6082e0b",
+    "sha256": "e3e8bf941f3fb799fbee0b2915013ca64bee6d362c06e770d3de04571b56cac7",
+    "bytes": 899044,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Mendeley Data",
+      "dataset": "https://doi.org/10.17632/4dyy62bvfp.1",
+      "title": "Kurdistan Watermelon Disease Classification Image Dataset (Halabja, Penjwin, and Sharazur)",
+      "authors": [
+        "Hiwa Omer Hassan",
+        "Rawaz Mansur Salih",
+        "Kaziwa Hawre Mohammed",
+        "Aram Omer Mohammed"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "2025_07_10_10_07_IMG_7439.HEIC",
+      "url": "https://data.mendeley.com/public-files/datasets/4dyy62bvfp/files/847b3021-b309-44fa-b3be-9b691c8a06e3/file_downloaded",
+      "checksum": "sha256:8943aafb93e5079c691f046d1b41ada78c006c33b85bd362156c390e7fd72937",
+      "sha256": "8943aafb93e5079c691f046d1b41ada78c006c33b85bd362156c390e7fd72937",
+      "bytes": 899330
+    }
+  },
+  {
+    "path": "Samples/iPhone-8-Plus-16.7.11.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [],
+    "make": "Apple",
+    "model": "iPhone 8 Plus",
+    "software": "16.7.11",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "4df86bb6de0d7711b8d9117ff013fbd55e87c89ca0b48256e215cfb51d829a30",
+    "sha256": "95a3df928133fdec1fd91244b0071cb37b3ba7b5ecaa06f4d313f7885504cec3",
+    "bytes": 1644318,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Mendeley Data",
+      "dataset": "https://doi.org/10.17632/4dyy62bvfp.1",
+      "title": "Kurdistan Watermelon Disease Classification Image Dataset (Halabja, Penjwin, and Sharazur)",
+      "authors": [
+        "Hiwa Omer Hassan",
+        "Rawaz Mansur Salih",
+        "Kaziwa Hawre Mohammed",
+        "Aram Omer Mohammed"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "2025_07_09_18_51_IMG_7435.HEIC",
+      "url": "https://data.mendeley.com/public-files/datasets/4dyy62bvfp/files/ff832240-087c-493c-9ecc-cc2f6ca2164f/file_downloaded",
+      "checksum": "sha256:ac5a29ac26980f02a19e604e6663c51f1ca5e31b11707bf077e5f9f02a05f80e",
+      "sha256": "ac5a29ac26980f02a19e604e6663c51f1ca5e31b11707bf077e5f9f02a05f80e",
+      "bytes": 1644580
+    }
+  }
+]

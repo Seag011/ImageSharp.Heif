@@ -1,0 +1,157 @@
+[
+  {
+    "path": "Samples/iPhone-13-Pro-15.0.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 13 Pro",
+    "software": "15.0",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "dd0e476a97376236fbd07e8848a7e324fad98bd17a5638948d9a544097bf1a08",
+    "sha256": "fa455f471bd0338c3361ac6dfeb47a6b2e9ef23c87a97d526e0b08e2fff1cf2f",
+    "bytes": 1651357,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "031baec992eb8343f2f67d3e333b1d83b9d3e844a54599072130937f66e32c09"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.21402392",
+      "title": "Matlab files for simulate elderly vision",
+      "authors": [
+        "Moncho Santonja, María"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_5939.HEIC",
+      "url": "https://zenodo.org/api/records/21402392/files/IMG_5939.HEIC/content",
+      "checksum": "md5:a067ea54f3595b24def57e1648c18a28",
+      "sha256": "fa455f471bd0338c3361ac6dfeb47a6b2e9ef23c87a97d526e0b08e2fff1cf2f",
+      "bytes": 1651357
+    }
+  },
+  {
+    "path": "Samples/iPhone-13-Pro-15.5.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 13 Pro",
+    "software": "15.5",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "178789430d89d758fd58cd2357dcfff0ca17fa71873ceeae6745d194ebf0de90",
+    "sha256": "fac26326609fd36dd05300f647341adffe12bf665b36b7ec0a62b949ca333a02",
+    "bytes": 3316177,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "9c274a2d1dcf61917ede187c1ab631ddb00111d02740c140ee023581cef3abcb"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.21402392",
+      "title": "Matlab files for simulate elderly vision",
+      "authors": [
+        "Moncho Santonja, María"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_6585.HEIC",
+      "url": "https://zenodo.org/api/records/21402392/files/IMG_6585.HEIC/content",
+      "checksum": "md5:2c5487b5c6a209aa9757c8fbd53e0449",
+      "sha256": "259ef0142eb01a0bc7edb416819a1744134d50cbc5a4644d2836b3858a805da8",
+      "bytes": 3316463
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "path": "Samples/SM-E236B.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3060,
+    "height": 4080,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "samsung",
+    "model": "SM-E236B",
+    "software": "E236BXXU5DWL2",
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3060,
+      "image_height": 4080
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "eb95044b73b3d6bb96babe099451f1961e96b42f958414cd54afb4fca4fabeda",
+    "sha256": "3fc08cd4beedd5879d1c0ea2dd9825203ded789348f0f66364bf0c8577253b4d",
+    "bytes": 3234858,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.12191078",
+      "title": "Farmer's Shield (K2F3)",
+      "authors": [
+        "Sannoriyo, Sanyal",
+        "Aditya, Saha",
+        "Tanmay, Sanyal"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20240124_230012.heic",
+      "url": "https://zenodo.org/api/records/12191078/files/20240124_230012.heic/content",
+      "checksum": "md5:4c4129099206254834cda4167558af61",
+      "sha256": "3fc08cd4beedd5879d1c0ea2dd9825203ded789348f0f66364bf0c8577253b4d",
+      "bytes": 3234858
+    }
+  }
+]

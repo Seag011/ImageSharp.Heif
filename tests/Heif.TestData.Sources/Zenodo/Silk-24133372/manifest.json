@@ -1,0 +1,87 @@
+[
+  {
+    "path": "Samples/iPhone-14-26.6.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1744,
+    "height": 1433,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14",
+    "software": "26.6",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 4,
+      "num_rows": 3,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 1744,
+      "image_height": 1433
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        16
+      ]
+    },
+    "primaryPixelsSha256": "23618064ed62a4c5c90559286176da0a57ffb030309f781fa6e1b6b7a7c6f94e",
+    "sha256": "4ed06977040d47ed28cb8e2c713b717352b76beda339e309ef7f01616892c557",
+    "bytes": 415600,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:16": [
+        [
+          872,
+          717
+        ],
+        "L",
+        "a2e6130303a5c06b0743e2ebfd71047c05912f376a2140d01b254b0a139c106d"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.24133372",
+      "title": "Silk manufacture and application using laboratory sericulture of the Bombyx mori Escarlata strain",
+      "authors": [
+        "Brady, Daniel Joseph",
+        "Wing Si Lai, Franziska",
+        "Kirubakaran, Srinithi",
+        "Urban, Maximilian",
+        "Fischer, Manuel",
+        "Steiniger, Frank",
+        "Thamm, Jana",
+        "Seib, Philipp"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "Silk nanoparticle suspensions Siblings #1 and #2.HEIC",
+      "url": "https://zenodo.org/api/records/24133372/files/Silk%20nanoparticle%20suspensions%20Siblings%20%231%20and%20%232.HEIC/content",
+      "checksum": "md5:173d270cdf9ac3f6315117fc73b13ac1",
+      "sha256": "8058b562e1e0471574c96950f064578e80b68d1bdcb83d9637c25364a2837b08",
+      "bytes": 415918
+    }
+  }
+]

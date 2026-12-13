@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <HeifImageSharpMajor>3</HeifImageSharpMajor>
+    <HeifImageSharpTarget>$(HeifImageSharp3Target)</HeifImageSharpTarget>
+    <PackageId>$(HeifImageSharpPackageId)</PackageId>
+    <Version>$(HeifImageSharp3Version)</Version>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <AssemblyName>ImageSharp.Heif.V3</AssemblyName>
+    <RootNamespace>ImageSharp.Heif</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DefineConstants>$(DefineConstants);IMAGESHARP3</DefineConstants>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SixLabors.ImageSharp" Version="[$(HeifImageSharpTarget),4.0.0)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="../Shared/**/*.cs" Link="%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="ImageSharp.Heif.V3.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../../THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="/" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="../../DISCLAIMER.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+  <Import Project="../Heif.Package.targets" />
+</Project>

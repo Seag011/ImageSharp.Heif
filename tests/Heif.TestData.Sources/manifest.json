@@ -1,0 +1,6708 @@
+[
+  {
+    "path": "Harvard-Dataverse/AeEggCounter-Testing-TL5NP2/Samples/iPhone-16-Pro-Max-18.5.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 8347,
+    "height": 2091,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 16 Pro Max",
+    "software": "18.5",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 9,
+      "num_rows": 3,
+      "tile_width": 1024,
+      "tile_height": 960,
+      "image_width": 8347,
+      "image_height": 2091
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "6f2f37ac08d389f023ce22b580ddbf07bbcdfc29108f20fd7f9b78cdb658a755",
+    "sha256": "a59200a15c0fb66c9b27af11e8af0a985a49d1731551879261e7f48086c9056f",
+    "bytes": 2064290,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/TL5NP2",
+      "title": "AeEggCounter development:Unmarked and marked images from the testing dataset",
+      "authors": [
+        "Costa-da-Silva AL",
+        "Zhou, Jun",
+        "Palacios, Roberto Carlos",
+        "Fernandez, Claudia Ramirez",
+        "Gonzalez, Melissa",
+        "Pravia, Dylan",
+        "Miao, Lawrence",
+        "Adam Frederiksen",
+        "Gunter, Sarah",
+        "DeGennaro, Matthew",
+        "Nolan, Melissa"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "IMG_0633-4 eggs marked.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/12511183",
+      "checksum": "md5:d0346e9573a7d3b1deff7904e54ba0f7",
+      "sha256": "a59200a15c0fb66c9b27af11e8af0a985a49d1731551879261e7f48086c9056f",
+      "bytes": 2064290
+    },
+    "project": "Harvard-Dataverse/AeEggCounter-Testing-TL5NP2"
+  },
+  {
+    "path": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C/Samples/Limits/item-count-1026.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "starter"
+    ],
+    "kind": "security-limit",
+    "brand": "heic",
+    "primaryDecoded": false,
+    "width": null,
+    "height": null,
+    "bits": null,
+    "chroma": null,
+    "mode": null,
+    "orientation": 1,
+    "transforms": [],
+    "make": "Apple",
+    "model": "iPhone 12 Pro Max",
+    "software": "16.0.2",
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": null,
+    "topLevelImages": null,
+    "primaryIndex": null,
+    "frames": null,
+    "features": [
+      "security-limit"
+    ],
+    "aux": null,
+    "primaryPixelsSha256": null,
+    "sha256": "f7dd39918760a3cc6fa8d9227589d1179f7c51061e6afd2f59b2ff8c70e61938",
+    "bytes": 2657837,
+    "gpsRemoved": false,
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/9CWR4C",
+      "title": "AeEggCounter development: Training sample image dataset - Unmarked and marked images",
+      "authors": [
+        "Costa-da-Silva Andre Luis",
+        "Zhou, Jun",
+        "Palacios, Roberto Carlos",
+        "Fernandez, Claudia Ramirez",
+        "Gonzalez, Melissa",
+        "Pravia, Dylan",
+        "Miao, Lawrence",
+        "Adam Frederiksen",
+        "Gunter, Sarah",
+        "DeGennaro, Matthew",
+        "Nolan, Melissa"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "field_2023_141_week 27_4eggs_Marked.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/12128791",
+      "checksum": "md5:c01d6edf04d5cbb19beb673a6f44350e",
+      "sha256": "f7dd39918760a3cc6fa8d9227589d1179f7c51061e6afd2f59b2ff8c70e61938",
+      "bytes": 2657837
+    },
+    "project": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C"
+  },
+  {
+    "path": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C/Samples/iPhone-12-Pro-Max-16.0.2-alpha.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 9314,
+    "height": 3914,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGBA",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 Pro Max",
+    "software": "16.0.2",
+    "iphoneMetadata": true,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 2,
+      "transfer_characteristics": 2,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.0,
+      "color_primary_red_y": 0.0,
+      "color_primary_green_x": 0.0,
+      "color_primary_green_y": 0.0,
+      "color_primary_blue_x": 0.0,
+      "color_primary_blue_y": 0.0,
+      "color_primary_white_x": 0.0,
+      "color_primary_white_y": 0.0
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "alpha",
+      "exif",
+      "xmp",
+      "nclx",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "d8aff102413c92a9610eda5c53fb4ddbe0fa74b6065cc3c2ce747d4e0696ed78",
+    "sha256": "2977c31215d95e3b7994267ee809b9924bc6f7ed6614f945115b99aeb0441fef",
+    "bytes": 2348356,
+    "gpsRemoved": false,
+    "extra": {},
+    "alphaRange": [
+      0,
+      255
+    ],
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/9CWR4C",
+      "title": "AeEggCounter development: Training sample image dataset - Unmarked and marked images",
+      "authors": [
+        "Costa-da-Silva Andre Luis",
+        "Zhou, Jun",
+        "Palacios, Roberto Carlos",
+        "Fernandez, Claudia Ramirez",
+        "Gonzalez, Melissa",
+        "Pravia, Dylan",
+        "Miao, Lawrence",
+        "Adam Frederiksen",
+        "Gunter, Sarah",
+        "DeGennaro, Matthew",
+        "Nolan, Melissa"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "field_2023_160_week 36_37eggs_Marked.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/12128811",
+      "checksum": "md5:69a51197d2267a213b3976f5e2acd0ea",
+      "sha256": "2977c31215d95e3b7994267ee809b9924bc6f7ed6614f945115b99aeb0441fef",
+      "bytes": 2348356
+    },
+    "project": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C"
+  },
+  {
+    "path": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C/Samples/iPhone-12-Pro-Max-16.0.2.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 6286,
+    "height": 1674,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 Pro Max",
+    "software": "16.0.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 25,
+      "num_rows": 14,
+      "tile_width": 256,
+      "tile_height": 128,
+      "image_width": 6286,
+      "image_height": 1674
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "bc369b363ae953087583df70746df02dae640db098162f696298d49f7c885af5",
+    "sha256": "7a3e317e6fd4968398817a5efa37f91837dfa8311afd7f821544ef6c5c79a474",
+    "bytes": 905719,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/9CWR4C",
+      "title": "AeEggCounter development: Training sample image dataset - Unmarked and marked images",
+      "authors": [
+        "Costa-da-Silva Andre Luis",
+        "Zhou, Jun",
+        "Palacios, Roberto Carlos",
+        "Fernandez, Claudia Ramirez",
+        "Gonzalez, Melissa",
+        "Pravia, Dylan",
+        "Miao, Lawrence",
+        "Adam Frederiksen",
+        "Gunter, Sarah",
+        "DeGennaro, Matthew",
+        "Nolan, Melissa"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "field_2023_103_week 32_3eggs_Marked.heic",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/12129075",
+      "checksum": "md5:c670748a52865ffb52656e984de3d92b",
+      "sha256": "7a3e317e6fd4968398817a5efa37f91837dfa8311afd7f821544ef6c5c79a474",
+      "bytes": 905719
+    },
+    "project": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C"
+  },
+  {
+    "path": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C/Samples/iPhone-15-Pro-Max-17.0.3.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 7460,
+    "height": 2172,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 15 Pro Max",
+    "software": "17.0.3",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 30,
+      "num_rows": 17,
+      "tile_width": 256,
+      "tile_height": 128,
+      "image_width": 7460,
+      "image_height": 2172
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "37979d950f8e9ef489a7534ff6f5260afc8e5cb8d6726132cabdd29181fd88d7",
+    "sha256": "1d62e3449e600ed2a725161ce61fe50cab380c366e0dc9cc324ec18acbd31c43",
+    "bytes": 2145220,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/9CWR4C",
+      "title": "AeEggCounter development: Training sample image dataset - Unmarked and marked images",
+      "authors": [
+        "Costa-da-Silva Andre Luis",
+        "Zhou, Jun",
+        "Palacios, Roberto Carlos",
+        "Fernandez, Claudia Ramirez",
+        "Gonzalez, Melissa",
+        "Pravia, Dylan",
+        "Miao, Lawrence",
+        "Adam Frederiksen",
+        "Gunter, Sarah",
+        "DeGennaro, Matthew",
+        "Nolan, Melissa"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "field_2023_157_week 41.heic",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/12128997",
+      "checksum": "md5:baf2073aba47d9313fa53372e293c162",
+      "sha256": "1d62e3449e600ed2a725161ce61fe50cab380c366e0dc9cc324ec18acbd31c43",
+      "bytes": 2145220
+    },
+    "project": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C"
+  },
+  {
+    "path": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C/Samples/iPhone-15-Pro-Max-17.1.1.heic",
+    "profiles": [
+      "full",
+      "cc0"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 12154,
+    "height": 3836,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 15 Pro Max",
+    "software": "17.1.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 12,
+      "num_rows": 30,
+      "tile_width": 1024,
+      "tile_height": 128,
+      "image_width": 12154,
+      "image_height": 3836
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "5e77d8bd0dc26315cfce94814ed7d6bcaefe8da9359d6446634e3555c6285493",
+    "sha256": "060ebf7dcc711403e1bcf24f2209fc383dc13284382f2a5bee4f5c74ae49d0be",
+    "bytes": 5091049,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/9CWR4C",
+      "title": "AeEggCounter development: Training sample image dataset - Unmarked and marked images",
+      "authors": [
+        "Costa-da-Silva Andre Luis",
+        "Zhou, Jun",
+        "Palacios, Roberto Carlos",
+        "Fernandez, Claudia Ramirez",
+        "Gonzalez, Melissa",
+        "Pravia, Dylan",
+        "Miao, Lawrence",
+        "Adam Frederiksen",
+        "Gunter, Sarah",
+        "DeGennaro, Matthew",
+        "Nolan, Melissa"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "field_2023_159_week 47_2eggs_Marked.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/12128901",
+      "checksum": "md5:7e7011895c76d1d341162970a8009096",
+      "sha256": "060ebf7dcc711403e1bcf24f2209fc383dc13284382f2a5bee4f5c74ae49d0be",
+      "bytes": 5091049
+    },
+    "project": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C"
+  },
+  {
+    "path": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C/Samples/iPhone-15-Pro-Max-17.2.1.heic",
+    "profiles": [
+      "full",
+      "cc0"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 11694,
+    "height": 3890,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 15 Pro Max",
+    "software": "17.2.1",
+    "iphoneMetadata": true,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 2,
+      "transfer_characteristics": 2,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.0,
+      "color_primary_red_y": 0.0,
+      "color_primary_green_x": 0.0,
+      "color_primary_green_y": 0.0,
+      "color_primary_blue_x": 0.0,
+      "color_primary_blue_y": 0.0,
+      "color_primary_white_x": 0.0,
+      "color_primary_white_y": 0.0
+    },
+    "tiling": {
+      "num_columns": 12,
+      "num_rows": 31,
+      "tile_width": 1024,
+      "tile_height": 128,
+      "image_width": 11694,
+      "image_height": 3890
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "nclx",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "03d8ee17aec6325565199c35e2fb78f1b83c357384ecbc240c269c9351257646",
+    "sha256": "c9ec32d6a802b986d8a086dce230ffceb65589bbfe3d48d6f085d194c3082805",
+    "bytes": 3309269,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/9CWR4C",
+      "title": "AeEggCounter development: Training sample image dataset - Unmarked and marked images",
+      "authors": [
+        "Costa-da-Silva Andre Luis",
+        "Zhou, Jun",
+        "Palacios, Roberto Carlos",
+        "Fernandez, Claudia Ramirez",
+        "Gonzalez, Melissa",
+        "Pravia, Dylan",
+        "Miao, Lawrence",
+        "Adam Frederiksen",
+        "Gunter, Sarah",
+        "DeGennaro, Matthew",
+        "Nolan, Melissa"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "field_2024_111_week 3_36 eggs_Marked.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/12129041",
+      "checksum": "md5:9befc1bec00b77031e576028f0355613",
+      "sha256": "c9ec32d6a802b986d8a086dce230ffceb65589bbfe3d48d6f085d194c3082805",
+      "bytes": 3309269
+    },
+    "project": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C"
+  },
+  {
+    "path": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C/Samples/iPhone-15-Pro-Max-17.4.1.heic",
+    "profiles": [
+      "full",
+      "cc0"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 12968,
+    "height": 3894,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 15 Pro Max",
+    "software": "17.4.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 13,
+      "num_rows": 31,
+      "tile_width": 1024,
+      "tile_height": 128,
+      "image_width": 12968,
+      "image_height": 3894
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "55b6b82380a3e6d517f5c0ad9c2dc2fb7119a62b09ad57e3450a7f0ec1e3a633",
+    "sha256": "b6ee1780f9d9abbea5f21a52eb1d0db2fc47938c2877d32022acaa9f592fd023",
+    "bytes": 3576961,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/9CWR4C",
+      "title": "AeEggCounter development: Training sample image dataset - Unmarked and marked images",
+      "authors": [
+        "Costa-da-Silva Andre Luis",
+        "Zhou, Jun",
+        "Palacios, Roberto Carlos",
+        "Fernandez, Claudia Ramirez",
+        "Gonzalez, Melissa",
+        "Pravia, Dylan",
+        "Miao, Lawrence",
+        "Adam Frederiksen",
+        "Gunter, Sarah",
+        "DeGennaro, Matthew",
+        "Nolan, Melissa"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "field_2024_154_week 18_1 egg_Marked.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/12129071",
+      "checksum": "md5:64123e12f4ee6e61715155d2f7916a5b",
+      "sha256": "b6ee1780f9d9abbea5f21a52eb1d0db2fc47938c2877d32022acaa9f592fd023",
+      "bytes": 3576961
+    },
+    "project": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C"
+  },
+  {
+    "path": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C/Samples/iPhone-15-Pro-Max-17.5.heic",
+    "profiles": [
+      "full",
+      "cc0"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 13940,
+    "height": 3872,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 15 Pro Max",
+    "software": "17.5",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 14,
+      "num_rows": 31,
+      "tile_width": 1024,
+      "tile_height": 128,
+      "image_width": 13940,
+      "image_height": 3872
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "b2ec5555090cb375ee330732232da94c70199a3c137c6dc8221ae8012c165e65",
+    "sha256": "f36f551264278adb35151dbd4d7b01b03a43e8674617e4dd2eeccff2479a9a03",
+    "bytes": 4285387,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/9CWR4C",
+      "title": "AeEggCounter development: Training sample image dataset - Unmarked and marked images",
+      "authors": [
+        "Costa-da-Silva Andre Luis",
+        "Zhou, Jun",
+        "Palacios, Roberto Carlos",
+        "Fernandez, Claudia Ramirez",
+        "Gonzalez, Melissa",
+        "Pravia, Dylan",
+        "Miao, Lawrence",
+        "Adam Frederiksen",
+        "Gunter, Sarah",
+        "DeGennaro, Matthew",
+        "Nolan, Melissa"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "field_2024_140_week 21_33 eggs_Marked.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/12128776",
+      "checksum": "md5:4f1eb1fcede2d702b1d9752e59973de8",
+      "sha256": "f36f551264278adb35151dbd4d7b01b03a43e8674617e4dd2eeccff2479a9a03",
+      "bytes": 4285387
+    },
+    "project": "Harvard-Dataverse/AeEggCounter-Training-9CWR4C"
+  },
+  {
+    "path": "Harvard-Dataverse/Biochar-U5YLH5/Samples/iPhone-14-Pro-16.5.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14 Pro",
+    "software": "16.5",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "24de655e77c8e960207657355cf7eafa584f993d1697c487334a2afd24441b85",
+    "sha256": "dd3800766bcbb282961931b403bbadd3e2cb15c622b51a62214078e900be110e",
+    "bytes": 1595459,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "530583b663583237008a3583de785f7bc394a6a7ef7b7fc4a6c6fa90269eaf83"
+      ]
+    },
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/U5YLH5",
+      "title": "Biochar Amendment on a Coastal Ecosystem: Effectiveness of Biochar on Stormwater Infiltration in Upland and Nutrient Removal in Living Shoreline",
+      "authors": [
+        "Azad, Simanta"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "CT1 plant 1 root eggs.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10056572",
+      "checksum": "md5:f22245bc8fc4f68f84c0a2469ad3000a",
+      "sha256": "4c12a8a54c5d5dbf235089283c76652f008b6eddec9cdae815dd83d27df81b32",
+      "bytes": 1595743
+    },
+    "project": "Harvard-Dataverse/Biochar-U5YLH5"
+  },
+  {
+    "path": "Harvard-Dataverse/BrxC-Gels-SMUULI/Samples/iPhone-XR-16.2.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 2593,
+    "height": 2089,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone XR",
+    "software": "16.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 5,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 2593,
+      "image_height": 2089
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "00e949af7854fc1c03b63a9daa23df2af571e15059c04aa6e291e6c84b4afa00",
+    "sha256": "4de6a90d398d7d5d65f53f65053e5a98274f52305344d19781c28d3e7750abf4",
+    "bytes": 274256,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/SMUULI",
+      "title": "BrxC SDS-PAGE Gels",
+      "authors": [
+        "Kaiser, Alexander"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "Kaiser_2026-Figure_5A_Left.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/14052428",
+      "checksum": "md5:7b06b9624c580d53f7f84f0dc53a2c27",
+      "sha256": "4de6a90d398d7d5d65f53f65053e5a98274f52305344d19781c28d3e7750abf4",
+      "bytes": 274256
+    },
+    "project": "Harvard-Dataverse/BrxC-Gels-SMUULI"
+  },
+  {
+    "path": "Harvard-Dataverse/Grain-Properties-31KT36/Samples/iPhone-X-15.2.1.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone X",
+    "software": "15.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "a454f624e0d206fb45ae811e3755166d2b3fe54c55b8bd7e3b8061aa8885340e",
+    "sha256": "52549f7d92d7fdd6d24ba1398ec2f2131b297786e742a52d7546b673741aaa05",
+    "bytes": 1438475,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/31KT36",
+      "title": "Grain properties",
+      "authors": [
+        "Deal, Eric"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "michaels_gravel.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/6576491",
+      "checksum": "md5:8ee35bae743671593ad97963697f8c9d",
+      "sha256": "8690d681324cf3b2fab5e404aaf4d875a060943a0b4aa741dbed6b7fb692aef4",
+      "bytes": 1438761
+    },
+    "project": "Harvard-Dataverse/Grain-Properties-31KT36"
+  },
+  {
+    "path": "Harvard-Dataverse/Sugarcane-CSJQLR/Samples/iPhone-11-14.6.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3063,
+    "height": 2588,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11",
+    "software": "14.6",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3063,
+      "image_height": 2588
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "5de9bce9cba5f8f3341e4b97e632573335214b8960b373eaf1277fbb73b12c6f",
+    "sha256": "5662945cf2a2e7a3355012efb5ae93aed8352bac948c418b3c4f42c4a0a41a81",
+    "bytes": 817530,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/CSJQLR",
+      "title": "Lousiana sugarcane field days",
+      "authors": [
+        "Ulrich, Katie"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "sugar_282cropped.heic",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10784973",
+      "checksum": "md5:a08709aa8d62a787e1ec077266517622",
+      "sha256": "3f37aed96e3a3871f06d1982cf0e3c090ce62d48167ca921e791afd6db55e11f",
+      "bytes": 817790
+    },
+    "project": "Harvard-Dataverse/Sugarcane-CSJQLR"
+  },
+  {
+    "path": "Mendeley-Data/Samples/iPhone-7-Plus-15.7.9.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 7 Plus",
+    "software": "15.7.9",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "f00b4d5eab5c39d0e8a7ac5d4c5767d11f10891ecb4f91e305558da3b6082e0b",
+    "sha256": "e3e8bf941f3fb799fbee0b2915013ca64bee6d362c06e770d3de04571b56cac7",
+    "bytes": 899044,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Mendeley Data",
+      "dataset": "https://doi.org/10.17632/4dyy62bvfp.1",
+      "title": "Kurdistan Watermelon Disease Classification Image Dataset (Halabja, Penjwin, and Sharazur)",
+      "authors": [
+        "Hiwa Omer Hassan",
+        "Rawaz Mansur Salih",
+        "Kaziwa Hawre Mohammed",
+        "Aram Omer Mohammed"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "2025_07_10_10_07_IMG_7439.HEIC",
+      "url": "https://data.mendeley.com/public-files/datasets/4dyy62bvfp/files/847b3021-b309-44fa-b3be-9b691c8a06e3/file_downloaded",
+      "checksum": "sha256:8943aafb93e5079c691f046d1b41ada78c006c33b85bd362156c390e7fd72937",
+      "sha256": "8943aafb93e5079c691f046d1b41ada78c006c33b85bd362156c390e7fd72937",
+      "bytes": 899330
+    },
+    "project": "Mendeley-Data"
+  },
+  {
+    "path": "Mendeley-Data/Samples/iPhone-8-Plus-16.7.11.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [],
+    "make": "Apple",
+    "model": "iPhone 8 Plus",
+    "software": "16.7.11",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "4df86bb6de0d7711b8d9117ff013fbd55e87c89ca0b48256e215cfb51d829a30",
+    "sha256": "95a3df928133fdec1fd91244b0071cb37b3ba7b5ecaa06f4d313f7885504cec3",
+    "bytes": 1644318,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Mendeley Data",
+      "dataset": "https://doi.org/10.17632/4dyy62bvfp.1",
+      "title": "Kurdistan Watermelon Disease Classification Image Dataset (Halabja, Penjwin, and Sharazur)",
+      "authors": [
+        "Hiwa Omer Hassan",
+        "Rawaz Mansur Salih",
+        "Kaziwa Hawre Mohammed",
+        "Aram Omer Mohammed"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "2025_07_09_18_51_IMG_7435.HEIC",
+      "url": "https://data.mendeley.com/public-files/datasets/4dyy62bvfp/files/ff832240-087c-493c-9ecc-cc2f6ca2164f/file_downloaded",
+      "checksum": "sha256:ac5a29ac26980f02a19e604e6663c51f1ca5e31b11707bf077e5f9f02a05f80e",
+      "sha256": "ac5a29ac26980f02a19e604e6663c51f1ca5e31b11707bf077e5f9f02a05f80e",
+      "bytes": 1644580
+    },
+    "project": "Mendeley-Data"
+  },
+  {
+    "path": "Zenodo/BioImage-16993297/Samples/iPhone-12-16.6.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [
+      "angle (ccw): 90"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12",
+    "software": "16.6.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "be0d56f2102f716ab360ed402895b272314396ad38f272df0c76d4c977784215",
+    "sha256": "0299e245d1da2084f5a516fad6e648b316194af2e52efa9c105bb0dd187563ef",
+    "bytes": 1904535,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.16993297",
+      "title": "NFDI4BIOIMAGE Calendar October 2025",
+      "authors": [
+        "Joisten-Rosenthal, Vivien"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "image_october.heic",
+      "url": "https://zenodo.org/api/records/16993297/files/image_october.heic/content",
+      "checksum": "md5:81c6b1f06f6d8097aafd192262530e7a",
+      "sha256": "0299e245d1da2084f5a516fad6e648b316194af2e52efa9c105bb0dd187563ef",
+      "bytes": 1904535,
+      "contributors": [
+        "Krooß, Ksenia (DataCurator)"
+      ]
+    },
+    "project": "Zenodo/BioImage-16993297"
+  },
+  {
+    "path": "Zenodo/Bivalves-17195716/Samples/iPhone-11-Pro-18.5.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11 Pro",
+    "software": "18.5",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "729d6f834489d4b850662a1600b81bd85cbc0016fa9e54b25e92eb414cb4d8bc",
+    "sha256": "edf5b6ff0c4782e06554293e96f7051e7efe8b6935ff8598a6bbdfda0e4b0212",
+    "bytes": 881744,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.17195716",
+      "title": "Dataset on the four dominant marine bivalve species from the Western Algerian coast (Mostaganem to Tlemcen)",
+      "authors": [
+        "Boukli Hacene, Mohammed Salah Eddine",
+        "DAMERDJI, Amina"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_010.HEIC",
+      "url": "https://zenodo.org/api/records/17195716/files/IMG_010.HEIC/content",
+      "checksum": "md5:712b4ccc2a4aeb6844f859ccf30c8b30",
+      "sha256": "edf5b6ff0c4782e06554293e96f7051e7efe8b6935ff8598a6bbdfda0e4b0212",
+      "bytes": 881744
+    },
+    "project": "Zenodo/Bivalves-17195716"
+  },
+  {
+    "path": "Zenodo/Butterfly-14227327/Samples/iPhone-14-Pro-17.5.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14 Pro",
+    "software": "17.5.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "d3557cad779d3f915c94dfff45c37eeee3332448c3125e15170369c9a2c6c84c",
+    "sha256": "95966c80c8539a3335e66c6c02300d5f25fd5bfa85e150bdb08f24a4d879e213",
+    "bytes": 2953301,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "e8dc8ce8e60947f7c44d648f75f53ade4d1a9ba822b0b7a77ce791502f5ff044"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.14227327",
+      "title": "アカボシゴマダラの轢死体, 福島県南相馬市小高区本町2丁目, 浮舟橋南側. 31. July. 2024. 柳丈陽撮影.",
+      "authors": [
+        "YANAGI, Takeharu"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_2622.HEIC",
+      "url": "https://zenodo.org/api/records/14227327/files/IMG_2622.HEIC/content",
+      "checksum": "md5:7310df2a50edc4eefe5c9310c2788234",
+      "sha256": "95966c80c8539a3335e66c6c02300d5f25fd5bfa85e150bdb08f24a4d879e213",
+      "bytes": 2953301
+    },
+    "project": "Zenodo/Butterfly-14227327"
+  },
+  {
+    "path": "Zenodo/Carbonate-14541699/Samples/iPhone-11-16.6.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11",
+    "software": "16.6.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "42206a2426ddba74edd3b29952cac46e982798a96f5052d42e5de8ebabfd91fd",
+    "sha256": "b653f87e7aee698e975765cd0c14bac90c197f8a7c7fa944b9a13d1a087889c1",
+    "bytes": 2133725,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.14541699",
+      "title": "Unraveling carbonate fault dynamics, from friction to decarbonation, through the 1959 Mw 7.2 earthquake in Montana",
+      "authors": [
+        "Ferre, Eric"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_1038 copy.HEIC",
+      "url": "https://zenodo.org/api/records/14541699/files/IMG_1038%20copy.HEIC/content",
+      "checksum": "md5:20228795e01a4b149c44d5c6c801cf9c",
+      "sha256": "e17965ae100de842ea72159902a4bf00910c2c32a7ee3403691382809b4ad566",
+      "bytes": 2134009
+    },
+    "project": "Zenodo/Carbonate-14541699"
+  },
+  {
+    "path": "Zenodo/Contagion-7730459/Samples/iPhone-11-14.0.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11",
+    "software": "14.0.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "683eb9d26f6a32eecca47df846f57b84f972d50b7fc49dd670c04bdbcfe3c7ab",
+    "sha256": "af3f3db027e4b0e8fe2aab6607d0d4892bac47cb933163b6d8d8b8f92f85f057",
+    "bytes": 295988,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.7730459",
+      "title": "Chain of Contagion Task Videos and Pictures",
+      "authors": [
+        "Jakob Fink-Lamotte",
+        "Henrike Bieber",
+        "Hannah Jordan",
+        "Cornelia Exner"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "cct_pic_bread.HEIC",
+      "url": "https://zenodo.org/api/records/7730459/files/cct_pic_bread.HEIC/content",
+      "checksum": "md5:19db01c9b9375fb53750b1de2a1c5a50",
+      "sha256": "16e7f5a0b13b251a88c5733c20d6e2ebdd547d0f5a9356d633341e725c4e60ba",
+      "bytes": 296276
+    },
+    "project": "Zenodo/Contagion-7730459"
+  },
+  {
+    "path": "Zenodo/DATS-4323494/Samples/iPhone-12-Pro-14.3.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 Pro",
+    "software": "14.3",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "5a046bec25301f1491c908536dc3ca8f8d02ebb7cc5c6ed713386ebafca4f758",
+    "sha256": "48c352e63fbd9af60cd05516c46e1f839191d415401ccb71de279cc289aba06e",
+    "bytes": 3267060,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "ef3687de0af7ecd57ba4a6f329af88079b5a152cb03c57406a32177b9057151c"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.4323494",
+      "title": "DATS 6401 - Final Project - Jesse Liu",
+      "authors": [
+        "Jesse, Liu"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_0083.HEIC",
+      "url": "https://zenodo.org/api/records/4323494/files/IMG_0083.HEIC/content",
+      "checksum": "md5:6c3c1d09d6b0b0ecb53176dc4b81c9c6",
+      "sha256": "48c352e63fbd9af60cd05516c46e1f839191d415401ccb71de279cc289aba06e",
+      "bytes": 3267060
+    },
+    "project": "Zenodo/DATS-4323494"
+  },
+  {
+    "path": "Zenodo/Diatoms-22284596/Samples/iPhone-12-17.6.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12",
+    "software": "17.6.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "61ac45e7b1b7b002fcd4bd11dfd4fa37533de2403353abd88380a6fc892d6a4c",
+    "sha256": "85ddd7a5b78130f53e99c044c5bd61019b0226dc9230247dfa1a4ab2156d95be",
+    "bytes": 2867109,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "b7107202d17fb8d39d5e9dd3a4305c3a82eaa1cf946e1dcf200429e058678b66"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.22284596",
+      "title": "Images of bloom-forming diatoms and their aggregates for morphological analysis",
+      "authors": [
+        "Prichard, Alyssa Louise"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_Supp1Ca.HEIC",
+      "url": "https://zenodo.org/api/records/22284596/files/IMG_Supp1Ca.HEIC/content",
+      "checksum": "md5:bf3bf371c20a6fc0fde96b643b1fedf2",
+      "sha256": "ecc1da2ea15ba451ac4a726ee0149aa1c0684fea78f709d63f9b1d1b6c3579be",
+      "bytes": 2867427
+    },
+    "project": "Zenodo/Diatoms-22284596"
+  },
+  {
+    "path": "Zenodo/Eclipse-11075267/Samples/iPad-mini-5th-generation-17.3.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3119,
+    "height": 712,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPad mini (5th generation)",
+    "software": "17.3.1",
+    "iphoneMetadata": false,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 7,
+      "num_rows": 2,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3119,
+      "image_height": 712
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "514a35052fc1f400f559760514ea35c0120b4b21b0df080fb0e31cd3829df1ef",
+    "sha256": "c02a1d523a3b7b236dcd7df94963d7377bbf3c2088a2e53a074ff82816713b93",
+    "bytes": 569887,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.11075267",
+      "title": "W0TBR April 2024 Eclipse WWV Doppler Shift",
+      "authors": [
+        "Aardsma, Allen",
+        "W0TBR"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "W0TBR_04082024_07.heic",
+      "url": "https://zenodo.org/api/records/11075267/files/W0TBR_04082024_07.heic/content",
+      "checksum": "md5:5e1bace6c17c531e8d0e8c5dab3f6c0f",
+      "sha256": "c02a1d523a3b7b236dcd7df94963d7377bbf3c2088a2e53a074ff82816713b93",
+      "bytes": 569887
+    },
+    "project": "Zenodo/Eclipse-11075267"
+  },
+  {
+    "path": "Zenodo/Eclipse-11075267/Samples/iPhone-SE-3rd-generation-17.2.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1992,
+    "height": 1237,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone SE (3rd generation)",
+    "software": "17.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 4,
+      "num_rows": 3,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 1992,
+      "image_height": 1237
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "6dce9cd0497b29a26fa441a16b5232a2d26c48644ecf0a94e66aec4064305c23",
+    "sha256": "d27d24990921156fcd90181e0ca7a450d7e972c0cfe3688cb16a9d1c5bb370b7",
+    "bytes": 456647,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.11075267",
+      "title": "W0TBR April 2024 Eclipse WWV Doppler Shift",
+      "authors": [
+        "Aardsma, Allen",
+        "W0TBR"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "W0TBR_04082024_02.heic",
+      "url": "https://zenodo.org/api/records/11075267/files/W0TBR_04082024_02.heic/content",
+      "checksum": "md5:686a6bc84c99be2c6152979de3541972",
+      "sha256": "12058c0d49ac9bc199eee448b63e3012bdfbbfd867ab54b37afaec3ce87499c2",
+      "bytes": 456965
+    },
+    "project": "Zenodo/Eclipse-11075267"
+  },
+  {
+    "path": "Zenodo/Elastomers-19217336/Samples/iPhone-12-mini-17.5.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 mini",
+    "software": "17.5.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "12d6f0bb551be26f792e7c3352c5f19065e7dca261c86b1f653877660b9f75da",
+    "sha256": "c4f93630c73b0eeb9e6e6f87b10b16fa74b9a04798de304c693c8d7a3f683be1",
+    "bytes": 709408,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "ea0b5fd42c13b8f5da9d0a6fdbdb4bf01209d9b300dbc89c51b14345c7b5f90e"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.19217336",
+      "title": "Dataset for \"Elastomers Combining Damping Efficiency With Rapid Recovery\"",
+      "authors": [
+        "Amstad, Esther",
+        "Molleyres, Alain",
+        "Baur, Eva"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_filledhoneycomb_comp_xaxis.HEIC",
+      "url": "https://zenodo.org/api/records/19217336/files/IMG_filledhoneycomb_comp_xaxis.HEIC/content",
+      "checksum": "md5:5b4d58706653dca257694743f4c65b6c",
+      "sha256": "c4f93630c73b0eeb9e6e6f87b10b16fa74b9a04798de304c693c8d7a3f683be1",
+      "bytes": 709408
+    },
+    "project": "Zenodo/Elastomers-19217336"
+  },
+  {
+    "path": "Zenodo/Elderly-Vision-21402392/Samples/iPhone-13-Pro-15.0.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 13 Pro",
+    "software": "15.0",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "dd0e476a97376236fbd07e8848a7e324fad98bd17a5638948d9a544097bf1a08",
+    "sha256": "fa455f471bd0338c3361ac6dfeb47a6b2e9ef23c87a97d526e0b08e2fff1cf2f",
+    "bytes": 1651357,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "031baec992eb8343f2f67d3e333b1d83b9d3e844a54599072130937f66e32c09"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.21402392",
+      "title": "Matlab files for simulate elderly vision",
+      "authors": [
+        "Moncho Santonja, María"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_5939.HEIC",
+      "url": "https://zenodo.org/api/records/21402392/files/IMG_5939.HEIC/content",
+      "checksum": "md5:a067ea54f3595b24def57e1648c18a28",
+      "sha256": "fa455f471bd0338c3361ac6dfeb47a6b2e9ef23c87a97d526e0b08e2fff1cf2f",
+      "bytes": 1651357
+    },
+    "project": "Zenodo/Elderly-Vision-21402392"
+  },
+  {
+    "path": "Zenodo/Elderly-Vision-21402392/Samples/iPhone-13-Pro-15.5.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 13 Pro",
+    "software": "15.5",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "178789430d89d758fd58cd2357dcfff0ca17fa71873ceeae6745d194ebf0de90",
+    "sha256": "fac26326609fd36dd05300f647341adffe12bf665b36b7ec0a62b949ca333a02",
+    "bytes": 3316177,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "9c274a2d1dcf61917ede187c1ab631ddb00111d02740c140ee023581cef3abcb"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.21402392",
+      "title": "Matlab files for simulate elderly vision",
+      "authors": [
+        "Moncho Santonja, María"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_6585.HEIC",
+      "url": "https://zenodo.org/api/records/21402392/files/IMG_6585.HEIC/content",
+      "checksum": "md5:2c5487b5c6a209aa9757c8fbd53e0449",
+      "sha256": "259ef0142eb01a0bc7edb416819a1744134d50cbc5a4644d2836b3858a805da8",
+      "bytes": 3316463
+    },
+    "project": "Zenodo/Elderly-Vision-21402392"
+  },
+  {
+    "path": "Zenodo/FRB-18518548/Samples/Galaxy-S24-Ultra.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1848,
+    "height": 4000,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "samsung",
+    "model": "Galaxy S24 Ultra",
+    "software": "S928BXXS4CYK8",
+    "iphoneMetadata": false,
+    "icc": "DCI-P3 D65 Gamut with sRGB Transfer",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 4,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 1848,
+      "image_height": 4000
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "brand-tmap",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:samsung:photo:2024:aux:hdrgainmap": [
+        37
+      ]
+    },
+    "primaryPixelsSha256": "db950d8ace785b8ec76a87f448ce1951ef7ecba58424ef9754846986718eb602",
+    "sha256": "df4524d59bbc59699bbc54baf1740c4886e88396c086198347600c25b2cfa84d",
+    "bytes": 1604675,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:samsung:photo:2024:aux:hdrgainmap:37": [
+        [
+          462,
+          1000
+        ],
+        "RGB",
+        "99a1707ea408fef5aacd7e907df83fcddead22a653031f03e906d6be960e2187"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.18518548",
+      "title": "Predictive Model for 8.77 ms Sub-pulse Jitter in FRB 20121102A based on Gautam Law of Resonance.",
+      "authors": [
+        "Gautam, Prasan"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20260111_154216.heic",
+      "url": "https://zenodo.org/api/records/18518548/files/20260111_154216.heic/content",
+      "checksum": "md5:c8962ccefca7f73454728201d11c2343",
+      "sha256": "df4524d59bbc59699bbc54baf1740c4886e88396c086198347600c25b2cfa84d",
+      "bytes": 1604675
+    },
+    "project": "Zenodo/FRB-18518548"
+  },
+  {
+    "path": "Zenodo/Farmers-Shield-12191078/Samples/SM-E236B.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3060,
+    "height": 4080,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "samsung",
+    "model": "SM-E236B",
+    "software": "E236BXXU5DWL2",
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3060,
+      "image_height": 4080
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "eb95044b73b3d6bb96babe099451f1961e96b42f958414cd54afb4fca4fabeda",
+    "sha256": "3fc08cd4beedd5879d1c0ea2dd9825203ded789348f0f66364bf0c8577253b4d",
+    "bytes": 3234858,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.12191078",
+      "title": "Farmer's Shield (K2F3)",
+      "authors": [
+        "Sannoriyo, Sanyal",
+        "Aditya, Saha",
+        "Tanmay, Sanyal"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20240124_230012.heic",
+      "url": "https://zenodo.org/api/records/12191078/files/20240124_230012.heic/content",
+      "checksum": "md5:4c4129099206254834cda4167558af61",
+      "sha256": "3fc08cd4beedd5879d1c0ea2dd9825203ded789348f0f66364bf0c8577253b4d",
+      "bytes": 3234858
+    },
+    "project": "Zenodo/Farmers-Shield-12191078"
+  },
+  {
+    "path": "Zenodo/Fieldnotes-17765342/Samples/iPhone-13-Pro-Max-17.2.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 13 Pro Max",
+    "software": "17.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "89c32e8d13e0826e81b51571cc0ba365072797d26bc8052d590e4aa11fa84b11",
+    "sha256": "37e3fd3de652a6f2f0454b51f6586ff2ee3eb9e3f9a912f40ef963ec1e3ade94",
+    "bytes": 2516778,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "5d7f5cbfb5d54d4722efa5a9febc7c2279068b3abc10cdebdb6fe493360043f5"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.17765342",
+      "title": "A collection of fieldnotes on Rma/Qiang by Jonathan Evans",
+      "authors": [
+        "Sims, Nathaniel A.",
+        "Evans, Jonathan"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_4064.HEIC",
+      "url": "https://zenodo.org/api/records/17765342/files/IMG_4064.HEIC/content",
+      "checksum": "md5:aa8d8636e18f7d4fa7cf9f1d19d6e644",
+      "sha256": "d6676ed181f47be5b2323eb35b30b6247b4040bd8927bc7e148382b7839ef018",
+      "bytes": 2517096
+    },
+    "project": "Zenodo/Fieldnotes-17765342"
+  },
+  {
+    "path": "Zenodo/Forest-23219291/Samples/iPhone-15-18.6.2.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4284,
+    "height": 5712,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 15",
+    "software": "18.6.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 5,
+      "num_rows": 9,
+      "tile_width": 896,
+      "tile_height": 640,
+      "image_width": 4284,
+      "image_height": 5712
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "brand-tmap",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "c559580f83e040e76c788c9f9653bb9f1b16fb4543f35320b209e8451478afd9",
+    "sha256": "e086dee35d3caa96304847d68140969787a285d7a2cae013ed47c924e49c9d92",
+    "bytes": 4271403,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          2142,
+          2856
+        ],
+        "L",
+        "94ad73f7c5c742cd69fa697228d277c26da36be88004d6f559af70ee9a21a1e0"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.23219291",
+      "title": "Materiales fotográficos y vectores de las Figuras 1-6 — El bosque que se desnuda: el bosque tropical caducifolio de México",
+      "authors": [
+        "Ricardo, Betancourt-Sánchez",
+        "Gustavo, Medina-Valdivia"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "Portada vertical. Betancourt-Sanchez.HEIC",
+      "url": "https://zenodo.org/api/records/23219291/files/Portada%20vertical.%20Betancourt-Sanchez.HEIC/content",
+      "checksum": "md5:4ad3082e4d715a54e6e11979884f0c6c",
+      "sha256": "a183361390d96f179d5f6840b935efc59afde918979eb501b22392fbaf885835",
+      "bytes": 4271721
+    },
+    "project": "Zenodo/Forest-23219291"
+  },
+  {
+    "path": "Zenodo/Golf-5519493/Samples/iPhone-7-Plus-12.4.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 7 Plus",
+    "software": "12.4.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "291d979e2127b2dc4f5ab369520d0be8ee01f89e1b3db1f0910d1ad4ebc1eaeb",
+    "sha256": "9c7bb8bdb893b888c4a03929af881a8bb9ddfd2cfe7084e69d30996c2dd7c4a0",
+    "bytes": 1718526,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.5519493",
+      "title": "golf",
+      "authors": [
+        "Huang chin yu"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_6067.HEIC",
+      "url": "https://zenodo.org/api/records/5519493/files/IMG_6067.HEIC/content",
+      "checksum": "md5:ee22a2bddccecbca7f7838baaa01128d",
+      "sha256": "193d04906162dda3d792285a005bc5e006f7d2ed7c0551f62cac7813ac0e591a",
+      "bytes": 1718850
+    },
+    "project": "Zenodo/Golf-5519493"
+  },
+  {
+    "path": "Zenodo/Governance-23288215/Samples/iPhone-17-Pro-Max-26.5.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 8064,
+    "height": 6048,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 17 Pro Max",
+    "software": "26.5.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 9,
+      "num_rows": 6,
+      "tile_width": 896,
+      "tile_height": 1024,
+      "image_width": 8064,
+      "image_height": 6048
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "apple-styles",
+      "semanticskymatte",
+      "linearthumbnail",
+      "styledeltamap",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:semanticskymatte": [
+        56
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail": [
+        58
+      ],
+      "tag:apple.com,2023:photo:aux:styledeltamap": [
+        105
+      ],
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        121
+      ]
+    },
+    "primaryPixelsSha256": "455f62c1dd1765a3489126a1412eec77f138c8a5023f9ecf22b013276c3f11ed",
+    "sha256": "6f659a8067e3b40d5794ac3643831c6a3590b1e2700bba6c12edb8d2531a5811",
+    "bytes": 3739160,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:semanticskymatte:56": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "c3d156b96cf0139e6ddd5bcae2ee0c50206dabb9a6bac3b631c45152e461b756"
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail:58": {
+        "planes": "0 1024 768 16\n1 512 384 16\n2 512 384 16",
+        "sha256": "f4bbc843b95969a90f3b60f571fd370243177bf570f448405a68db735f02e947"
+      },
+      "tag:apple.com,2023:photo:aux:styledeltamap:105": {
+        "planes": "0 5760 4320 16\n1 2880 2160 16\n2 2880 2160 16",
+        "sha256": "4781f5a8ab90503e45c55a2e3fac9cac8f15cc219bbd541a87ab518f73625abc"
+      },
+      "urn:com:apple:photo:2020:aux:hdrgainmap:121": [
+        [
+          4032,
+          3024
+        ],
+        "L",
+        "bd3280d24333ff19e407532d5c34a5acd420684605afb2ca66ce917938cd7913"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.23288215",
+      "title": "GOVERNANÇA DE PROJETOS COMPLEXOS E COLABORAÇÃO INTERORGANIZACIONAL EM ECOSSISTEMAS REGIONAIS DE INOVAÇÃO: LIÇÕES DE PORTUGAL PARA O CONTEXTO BRASILEIRO",
+      "authors": [
+        "Bergamini, Bruno",
+        "Soares Galvão Junior, Geovane",
+        "Geraidine, Ricardo Santos",
+        "Alves dos Santos, Sara Cristina",
+        "Funaro, Vinicius"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_0598.HEIC",
+      "url": "https://zenodo.org/api/records/23288215/files/IMG_0598.HEIC/content",
+      "checksum": "md5:0a0ea00a25918afbcfa44bd43fe01ac7",
+      "sha256": "1c6ddc486cce2159e52e565ba5ac7cc33c0f8f42e6ecf1e5152be0168bb2f578",
+      "bytes": 3739478
+    },
+    "project": "Zenodo/Governance-23288215"
+  },
+  {
+    "path": "Zenodo/Ikat-12050594/Samples/iPhone-12-mini-17.2.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 mini",
+    "software": "17.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "c34c4501cfa2e072c836e50ff20c3f4cc27580c0b379c539a3e77205e1a6ee63",
+    "sha256": "c7a67a64c89a468598b4b5e8785d6c48bb9ff2ae23e0ca78d6cc54c6a6846f1d",
+    "bytes": 2856646,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "17b1fcd589d5a42b6def8ea45207d194fb99f467bd77b7345fc1b87c82685a41"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.12050594",
+      "title": "Images of The Art of Ikat: A Cambodian Renaissance exhibition - TEX-KR project",
+      "authors": [
+        "Berthon, Magali-An"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "ArtofIkat-artistGoldenSilk_TEXKR-1.HEIC",
+      "url": "https://zenodo.org/api/records/12050594/files/ArtofIkat-artistGoldenSilk_TEXKR-1.HEIC/content",
+      "checksum": "md5:1b9933434479e52e462df3d854418320",
+      "sha256": "6b88415950bf3b217ca9788b9ab1f1cac49208bea0d15af5e72a486269cae22c",
+      "bytes": 2856964
+    },
+    "project": "Zenodo/Ikat-12050594"
+  },
+  {
+    "path": "Zenodo/Interior-16595027/Samples/iPhone-14-Pro-Max-18.1.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14 Pro Max",
+    "software": "18.1.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "ed1203459c9d659c919a1a327a8cd1eb9e7a819f5af40da69aaf376f819ebbb8",
+    "sha256": "b3895f0a0054deb256dc8d1c08fdb1e2b44532ea5eec7b2fd77971a8660e4bbd",
+    "bytes": 2020339,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "b8f875c06ae7119c3a0f868cf91416b2a6711f7b8419f12606d619cc26db3702"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.16595027",
+      "title": "Interior Redesign of Mahajaya Culinary and Souvenirs Batu with the Concept of Sustainable Design and the Locality of Batu City",
+      "authors": [
+        "Supit, Khezia Angelina",
+        "Islam, Hilmi Dzakaaul"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_0258.HEIC",
+      "url": "https://zenodo.org/api/records/16595027/files/IMG_0258.HEIC/content",
+      "checksum": "md5:da1cb9965691959a831e16e57c7b9d82",
+      "sha256": "f5c3ae4123a67a2a8224286e931d05e5b54f0d238f3722c6dc3971b712462a5f",
+      "bytes": 2020657
+    },
+    "project": "Zenodo/Interior-16595027"
+  },
+  {
+    "path": "Zenodo/Interior-16595027/Samples/iPhone-14-Pro-Max-18.2.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14 Pro Max",
+    "software": "18.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "c2e1177d66bdebd2efb1ca68194caff765eee1cdbb816f89d6a92da4097ef13b",
+    "sha256": "48a5ae5763c53abe391b922319f1a530e7cb3e097fc3ce150687e97031f8dceb",
+    "bytes": 1447833,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "e3dd7312d4c8b676922db4b4d55dade89b414928bbe59a218225efefd6f16414"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.16595027",
+      "title": "Interior Redesign of Mahajaya Culinary and Souvenirs Batu with the Concept of Sustainable Design and the Locality of Batu City",
+      "authors": [
+        "Supit, Khezia Angelina",
+        "Islam, Hilmi Dzakaaul"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_0488.HEIC",
+      "url": "https://zenodo.org/api/records/16595027/files/IMG_0488.HEIC/content",
+      "checksum": "md5:922dd859f39d96bc9d564b96783e0e37",
+      "sha256": "db342c75dd333217aceb43fbe32a4add77562e135a44bcb93f566cb0ce67e00f",
+      "bytes": 1448151
+    },
+    "project": "Zenodo/Interior-16595027"
+  },
+  {
+    "path": "Zenodo/Jupiter-15191509/Samples/iPhone-14-Pro-Max-18.2.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 2059,
+    "height": 430,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14 Pro Max",
+    "software": "18.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 5,
+      "num_rows": 1,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 2059,
+      "image_height": 430
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        12
+      ]
+    },
+    "primaryPixelsSha256": "a42fa0c51cc3959ccf7606d42c17e723d2c2a959a7dee4f1879a72a52af6aab5",
+    "sha256": "0049e9b86e37cccdaf237cffb8629a54d21bbc878fc03baca1f9194c1c74bf80",
+    "bytes": 89813,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:12": [
+        [
+          1030,
+          215
+        ],
+        "L",
+        "70201c577bcb5ebe78918b252dac6a8ad65bda1c1d1e6d98e213409b37f1da85"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.15191509",
+      "title": "Early Documentation of the History of Jupiter's South Equatorial Belt Disturbance",
+      "authors": [
+        "Hockey, Thomas"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_E9174.HEIC",
+      "url": "https://zenodo.org/api/records/15191509/files/IMG_E9174.HEIC/content",
+      "checksum": "md5:c9c43c56a77d0cbec6c27f64c4189d14",
+      "sha256": "44fa4244ed3343812000d15af0ec0c92d8e0b7c8085874371e3e03cc85bc884b",
+      "bytes": 90131
+    },
+    "project": "Zenodo/Jupiter-15191509"
+  },
+  {
+    "path": "Zenodo/Kale-24722544/Samples/iPhone-17-Pro-Max-26.6.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 5712,
+    "height": 3213,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 17 Pro Max",
+    "software": "26.6.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 9,
+      "num_rows": 4,
+      "tile_width": 640,
+      "tile_height": 896,
+      "image_width": 5712,
+      "image_height": 3213
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "brand-tmap"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "6ed383fb1a9575182d39c1667b2b74ea646e682ec8971a09ac3e3379b7d3883f",
+    "sha256": "1cfd3e0128691376eba49264690109bf1ca93736b8eea0a5a0ac0b7f59cb7e59",
+    "bytes": 3233238,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.24722544",
+      "title": "Images of dwarf kale grown under crystalline silicon and colored CdTe photovoltaic modules with different transparency levels, October–November 2026",
+      "authors": [
+        "Quesada, Jessa"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "2026-10-23_13_CdTe_Red_50T_pots01-06.heic",
+      "url": "https://zenodo.org/api/records/24722544/files/2026-10-23_13_CdTe_Red_50T_pots01-06.heic/content",
+      "checksum": "md5:02817a547d2db011a89a7642655566be",
+      "sha256": "1cfd3e0128691376eba49264690109bf1ca93736b8eea0a5a0ac0b7f59cb7e59",
+      "bytes": 3233238
+    },
+    "project": "Zenodo/Kale-24722544"
+  },
+  {
+    "path": "Zenodo/Kale-24722544/Samples/iPhone-17-Pro-Max-26.7.2.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 5712,
+    "height": 3213,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 17 Pro Max",
+    "software": "26.7.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 7,
+      "num_rows": 6,
+      "tile_width": 896,
+      "tile_height": 640,
+      "image_width": 5712,
+      "image_height": 3213
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "brand-tmap",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        61
+      ]
+    },
+    "primaryPixelsSha256": "cd46fa154daf6a48191687f86901cdc53c2295be9dd8af9f2303991e299f27e3",
+    "sha256": "c3dcaa7fe62354ec0c7616f45af0d54406e179eba62fbb6316c29d223a0ccc3b",
+    "bytes": 3217611,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:61": [
+        [
+          2856,
+          1607
+        ],
+        "L",
+        "74210b49900aaf69257e6a486bbd041a97592d4d84f9e648e02aee35971b53c1"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.24722544",
+      "title": "Images of dwarf kale grown under crystalline silicon and colored CdTe photovoltaic modules with different transparency levels, October–November 2026",
+      "authors": [
+        "Quesada, Jessa"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "2026-11-13_13_CdTe_Red_50T_pots01-06.heic",
+      "url": "https://zenodo.org/api/records/24722544/files/2026-11-13_13_CdTe_Red_50T_pots01-06.heic/content",
+      "checksum": "md5:aaa369292dc160b438e2310b51a1ca53",
+      "sha256": "c3dcaa7fe62354ec0c7616f45af0d54406e179eba62fbb6316c29d223a0ccc3b",
+      "bytes": 3217611
+    },
+    "project": "Zenodo/Kale-24722544"
+  },
+  {
+    "path": "Zenodo/Laser-Synthesis-21340299/Samples/iPhone-11-16.0.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11",
+    "software": "16.0",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "ec1b9ebcab6cd2b487eb4ce7c07b3d13d877d01982bd7c70ee67bdb5051e4b7a",
+    "sha256": "fc52ecaab6fa025821022ec60e9a5b068558efa98b4c6a0c9f7d224cc22d2190",
+    "bytes": 414449,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.21340299",
+      "title": "Original and Raw Images for \"A Review on Pulsed Laser-Based Synthesis of Carbon and Graphene Quantum Dots in Liquids: From Fundamentals, Chemistry to Bio Applications and Beyond\"",
+      "authors": [
+        "Cortes, Francis Rey",
+        "Falomir, Eva",
+        "Doñate-Buendía, Carlos",
+        "Mínguez-Vega, Gladys"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_2986.HEIC",
+      "url": "https://zenodo.org/api/records/21340299/files/IMG_2986.HEIC/content",
+      "checksum": "md5:abf4214a5139055d605f38857e99b377",
+      "sha256": "9d8ed371fb25b175e55d7acc318f81984cd3f08a5b916f46e0b845ab3da51228",
+      "bytes": 414733
+    },
+    "project": "Zenodo/Laser-Synthesis-21340299"
+  },
+  {
+    "path": "Zenodo/Laser-Synthesis-21340299/Samples/iPhone-11-17.0.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 11",
+    "software": "17.0",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "16583268292f606608d7c2ac2cb4123694eef8c7f6a35fc09cb427924483bf52",
+    "sha256": "3762eb9eb93017eadd279d6fcc6de15105183957e1063bf5f51ab2f99d9088b8",
+    "bytes": 1161272,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.21340299",
+      "title": "Original and Raw Images for \"A Review on Pulsed Laser-Based Synthesis of Carbon and Graphene Quantum Dots in Liquids: From Fundamentals, Chemistry to Bio Applications and Beyond\"",
+      "authors": [
+        "Cortes, Francis Rey",
+        "Falomir, Eva",
+        "Doñate-Buendía, Carlos",
+        "Mínguez-Vega, Gladys"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "CQDs_at_diff_solvents.HEIC",
+      "url": "https://zenodo.org/api/records/21340299/files/CQDs_at_diff_solvents.HEIC/content",
+      "checksum": "md5:2aa27e99f2aa6c1a8a0738570678fe01",
+      "sha256": "7bd781e547c7654f80c6099fe3366ab519dc8e19f92574409697798d7461b35c",
+      "bytes": 1161592
+    },
+    "project": "Zenodo/Laser-Synthesis-21340299"
+  },
+  {
+    "path": "Zenodo/Leishmaniasis-22234772/Samples/SM-A536E.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4624,
+    "height": 3468,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [],
+    "make": "samsung",
+    "model": "SM-A536E",
+    "software": "A536EXXSMGZE1",
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 592,
+      "tile_height": 592,
+      "image_width": 4624,
+      "image_height": 3468
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "41448ed83decc3cc12ec0009f1b3ba872f1a7ab16818c231bf2f319a0e79e52a",
+    "sha256": "d89966747c91a59d367a6efad0ec1b07b45f589a96143b77fd6150cf3497ec7b",
+    "bytes": 2177295,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.22234772",
+      "title": "Material usado em Educação em saúde sobre controle e combate à Leishmaniose",
+      "authors": [
+        "Raquel Ribeiro de Moraes",
+        "Camily da Conceição Bernardo"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20260825_091001.heic",
+      "url": "https://zenodo.org/api/records/22234772/files/20260825_091001.heic/content",
+      "checksum": "md5:f2dc5e39091b297f2cbc2d01b823e21e",
+      "sha256": "d89966747c91a59d367a6efad0ec1b07b45f589a96143b77fd6150cf3497ec7b",
+      "bytes": 2177295,
+      "contributors": [
+        "Maritza Consuelo Ortiz Sanches (ProjectLeader)",
+        "Miriam Marinho Chrizostimo (ProjectLeader)",
+        "Ana Laura Biral Cortes (ProjectLeader)",
+        "Lohayne de Araújo Martinusso (RelatedPerson)"
+      ]
+    },
+    "project": "Zenodo/Leishmaniasis-22234772"
+  },
+  {
+    "path": "Zenodo/Macrocheles-13312836/Samples/iPhone-13-Pro-Max-17.3.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 13 Pro Max",
+    "software": "17.3.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "4e7c9d7d20c6ea1de155804b53306b6fc1794267310a44b88877cb7257a4be47",
+    "sha256": "6a3b0b108a0bf7ba44d30710cc852e08c038df1bf1908f0cb4b9f3d5bdf5c697",
+    "bytes": 1083711,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "27f855b6bff3a7b3a828feb5fcfa6bd91a0bbbe2160905118d5a2b70a5e6edf5"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.13312836",
+      "title": "Macrocheles muscaedomesticae on Apis mellifera",
+      "authors": [
+        "Kyles, Stephanie",
+        "Fulton, James"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_2251.HEIC",
+      "url": "https://zenodo.org/api/records/13312836/files/IMG_2251.HEIC/content",
+      "checksum": "md5:1a360188bfd51c841224e8f1df7a585a",
+      "sha256": "bd761d7405c32845e04d19c66d94e245fc7f5e0820a5411e8745bfbd23e3874f",
+      "bytes": 1084029
+    },
+    "project": "Zenodo/Macrocheles-13312836"
+  },
+  {
+    "path": "Zenodo/Mens-Health-17727958/Samples/iPhone-13-18.6.2.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 13",
+    "software": "18.6.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "f9a8b5a7e6d4bf7013f0419571b5ecd094cbdc327536148f7c4b2bf20edb2aa1",
+    "sha256": "e2aced8b8d63c0e1b31df1a98728d69d2399ea3688e1cffc01aad316292ef697",
+    "bytes": 2996165,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "991a3d26a500b06fb04bb2c176dec79fa37d8ae65d6313e3834e14b685c775dc"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.17727958",
+      "title": "Saúde do Homem: Prevenção do Câncer de Próstata",
+      "authors": [
+        "Malheiro Barcellos, Sylvia",
+        "Soares da Silva Costa, Cecília",
+        "de Araújo Martinusso, Lohayne",
+        "Pacheco Rocha, Maria Eduarda",
+        "Machado da Silva, Mariah",
+        "Ortiz Sanchez, Maritza Consuelo",
+        "Marinho, Míriam"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_7865.HEIC",
+      "url": "https://zenodo.org/api/records/17727958/files/IMG_7865.HEIC/content",
+      "checksum": "md5:a6c7e3479eb754a5b68beef644774b66",
+      "sha256": "6cbf75ba6440fcaf25b7dc62a01e6ceb7ef3fdd66cfa4cca7641802c1ce32e32",
+      "bytes": 2996483
+    },
+    "project": "Zenodo/Mens-Health-17727958"
+  },
+  {
+    "path": "Zenodo/Microfluidics-20145756/Samples/iPad-Pro-13-inch-M5-26.3.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPad Pro 13-inch (M5)",
+    "software": "26.3.1",
+    "iphoneMetadata": false,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "d8922737ce5707a4287d410ac748d497540fabc7858058fbacf80d55fb9b8973",
+    "sha256": "bb38ed4cd0fc614dd7566e79fe7f7de53348e7e226b458fd886ca7a1dbae5bf9",
+    "bytes": 756739,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.20145756",
+      "title": "Images of a laser embossed stainless steel micro fluidics laser settings and",
+      "authors": [
+        "Andy Lee"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_0564.HEIC",
+      "url": "https://zenodo.org/api/records/20145756/files/IMG_0564.HEIC/content",
+      "checksum": "md5:35e1f1475e766a8bf9beacbe61bbbdad",
+      "sha256": "bb38ed4cd0fc614dd7566e79fe7f7de53348e7e226b458fd886ca7a1dbae5bf9",
+      "bytes": 756739
+    },
+    "project": "Zenodo/Microfluidics-20145756"
+  },
+  {
+    "path": "Zenodo/NHMA-10731089/Samples/iPhone-8-Plus-16.7.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 8 Plus",
+    "software": "16.7",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "4e1b0e67948e8069c79255ff3e38a7287b2204290c542435b61ed529942541ff",
+    "sha256": "70daf672b3bc2d564dbec7cbabac4b461753db5323f1be1e740d824898d84798",
+    "bytes": 2339901,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.10731089",
+      "title": "048 - NHMA_part050",
+      "authors": [
+        "Zabulis, Xenophon",
+        "PARTARAKIS, NIKOLAOS",
+        "Manikaki, Vasiliki",
+        "Terzaki – Pallikari, Varvara"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "KAFENEION_OF_THE_MOUNTAINS_Lithines_2023_5.HEIC",
+      "url": "https://zenodo.org/api/records/10731089/files/KAFENEION_OF_THE_MOUNTAINS_Lithines_2023_5.HEIC/content",
+      "checksum": "md5:59c87bc755b0994705d599041bde443b",
+      "sha256": "1424c1fc51c9942eedc4aef16a8c8b720b2e94082d5181249bfed83efcf2a8f9",
+      "bytes": 2340185
+    },
+    "project": "Zenodo/NHMA-10731089"
+  },
+  {
+    "path": "Zenodo/Northern-Virginia-24352528/Samples/iPhone-18-Pro-Max-27.0.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4284,
+    "height": 5712,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 18 Pro Max",
+    "software": "27.0.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 5,
+      "num_rows": 9,
+      "tile_width": 896,
+      "tile_height": 640,
+      "image_width": 4284,
+      "image_height": 5712
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "apple-styles",
+      "semanticskymatte",
+      "semanticnosematte",
+      "semanticskinmattev2",
+      "semanticnonfaceskinmatte",
+      "semanticlipsmatte",
+      "semanticteethmattev2",
+      "semanticpersonmatte",
+      "semanticglassesmattev2",
+      "semanticeyebrowsmatte",
+      "semantictattoomatte",
+      "semantichandsmatte",
+      "semanticearsmatte",
+      "semanticfaceskinmatte",
+      "hdrgainmap",
+      "linearthumbnail",
+      "styledeltamap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:semanticskymatte": [
+        47
+      ],
+      "tag:apple.com,2026:photo:aux:semanticnosematte": [
+        49
+      ],
+      "tag:apple.com,2026:photo:aux:semanticskinmattev2": [
+        51
+      ],
+      "tag:apple.com,2026:photo:aux:semanticnonfaceskinmatte": [
+        53
+      ],
+      "tag:apple.com,2026:photo:aux:semanticlipsmatte": [
+        55
+      ],
+      "tag:apple.com,2026:photo:aux:semanticteethmattev2": [
+        57
+      ],
+      "tag:apple.com,2026:photo:aux:semanticpersonmatte": [
+        59
+      ],
+      "tag:apple.com,2026:photo:aux:semanticglassesmattev2": [
+        61
+      ],
+      "tag:apple.com,2026:photo:aux:semanticeyebrowsmatte": [
+        63
+      ],
+      "tag:apple.com,2026:photo:aux:semantictattoomatte": [
+        65
+      ],
+      "tag:apple.com,2026:photo:aux:semantichandsmatte": [
+        67
+      ],
+      "tag:apple.com,2026:photo:aux:semanticearsmatte": [
+        69
+      ],
+      "tag:apple.com,2026:photo:aux:semanticfaceskinmatte": [
+        71
+      ],
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        89
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail": [
+        90
+      ],
+      "tag:apple.com,2023:photo:aux:styledeltamap": [
+        139
+      ]
+    },
+    "primaryPixelsSha256": "6edf7c712823350805fdb24ca7aac789de5230560d159121ec8577bcf8a8d2e3",
+    "sha256": "ebea40a96499d0a9e6bab0d79347a9d790d88609690670ecf880ecd0e8a691a1",
+    "bytes": 4538739,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:semanticskymatte:47": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "cfaa7205a1a910ccc3a689cd2e476e119fda02acedfdbbd526ddee0e3755dcac"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticnosematte:49": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticskinmattev2:51": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticnonfaceskinmatte:53": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticlipsmatte:55": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticteethmattev2:57": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticpersonmatte:59": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticglassesmattev2:61": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticeyebrowsmatte:63": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semantictattoomatte:65": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semantichandsmatte:67": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticearsmatte:69": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "tag:apple.com,2026:photo:aux:semanticfaceskinmatte:71": [
+        [
+          576,
+          768
+        ],
+        "L",
+        "ecdd54e7af52d8ca757fa4f6b58884c0d8b5c487abeebdf23a4008a3b1b810bf"
+      ],
+      "urn:com:apple:photo:2020:aux:hdrgainmap:89": [
+        [
+          2142,
+          2856
+        ],
+        "L",
+        "c00c4c25feda6dab4dd8ae2e6f607759dfe1636b62b8a98eb890e774018d54b9"
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail:90": {
+        "planes": "0 768 1024 16\n1 384 512 16\n2 384 512 16",
+        "sha256": "5fb492a267cd69433b94d7946416bece21c4bdc03aa6c55d95abf9489baa54da"
+      },
+      "tag:apple.com,2023:photo:aux:styledeltamap:139": {
+        "planes": "0 3072 4096 16\n1 1536 2048 16\n2 1536 2048 16",
+        "sha256": "d813d35bcc0c9188e14418b32ad057d38c5711b30b6cce60fa287594e14cd7d5"
+      }
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.24352528",
+      "title": "Moving from Northern Virginia to New Jersey: 2027 Guide",
+      "authors": [
+        "Haul Bros Moving Co LLC"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_3974.HEIC",
+      "url": "https://zenodo.org/api/records/24352528/files/IMG_3974.HEIC/content",
+      "checksum": "md5:8dec77703a61951aeffb06c935b2ad01",
+      "sha256": "ebea40a96499d0a9e6bab0d79347a9d790d88609690670ecf880ecd0e8a691a1",
+      "bytes": 4538739
+    },
+    "project": "Zenodo/Northern-Virginia-24352528"
+  },
+  {
+    "path": "Zenodo/Oviedo-19495918/Samples/HEVC-10bit-420.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heix",
+    "primaryDecoded": true,
+    "width": 1608,
+    "height": 1064,
+    "bits": 10,
+    "chroma": 420,
+    "mode": "RGB;16",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 4,
+      "num_rows": 3,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 1608,
+      "image_height": 1064
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "88ada3d33e0c771f169a4347ca08c44fa841dcdda678f271e471be4a392f8fc1",
+    "sha256": "89e0c1983aa24989b47c67f47868ba8148494ed51c9ac141eb0ff0af9e516e4e",
+    "bytes": 925671,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.19495918",
+      "title": "Sudario de Oviedo",
+      "authors": [
+        "Peinado Rocamora, Pedro",
+        "Garcia Cortés, Silverio",
+        "Juan Manuel Miñarro López",
+        "Fernando, S,achez Las Heras"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "Captura de pantalla 2025-12-06 a las 19.41.25.heic",
+      "url": "https://zenodo.org/api/records/19495918/files/Captura%20de%20pantalla%202025-12-06%20a%20las%2019.41.25.heic/content",
+      "checksum": "md5:faa49d7b61a403a366f344fe452b4d27",
+      "sha256": "89e0c1983aa24989b47c67f47868ba8148494ed51c9ac141eb0ff0af9e516e4e",
+      "bytes": 925671
+    },
+    "project": "Zenodo/Oviedo-19495918"
+  },
+  {
+    "path": "Zenodo/Oviedo-19495918/Samples/HEVC-10bit-444.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heix",
+    "primaryDecoded": true,
+    "width": 1614,
+    "height": 1076,
+    "bits": 10,
+    "chroma": 444,
+    "mode": "RGB;16",
+    "orientation": null,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 4,
+      "num_rows": 3,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 1614,
+      "image_height": 1076
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "de2d2d5af03f7edec1f2a9807e743e28360938bbf326e3b410bc664385c846f8",
+    "sha256": "969e104d0bf461d21cce81da96e547f4be306d26357ec1ef5cde7833c54c1701",
+    "bytes": 618278,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.19495918",
+      "title": "Sudario de Oviedo",
+      "authors": [
+        "Peinado Rocamora, Pedro",
+        "Garcia Cortés, Silverio",
+        "Juan Manuel Miñarro López",
+        "Fernando, S,achez Las Heras"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "Captura de pantalla 2025-12-06 a las 19.43.10.heic",
+      "url": "https://zenodo.org/api/records/19495918/files/Captura%20de%20pantalla%202025-12-06%20a%20las%2019.43.10.heic/content",
+      "checksum": "md5:ca71890434d438cd96dfa832f0dd193c",
+      "sha256": "969e104d0bf461d21cce81da96e547f4be306d26357ec1ef5cde7833c54c1701",
+      "bytes": 618278
+    },
+    "project": "Zenodo/Oviedo-19495918"
+  },
+  {
+    "path": "Zenodo/Particles-21940871/Samples/iPhone-12-Pro-17.5.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 Pro",
+    "software": "17.5.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "0f8686d75c2e683212b80c6dfebaf62bdf6c670e480e1656a57d66f658f1092c",
+    "sha256": "78ad592f85c592bf873e0b1856e2a2bebbc34c28ffbd3132cf327460ea62eef6",
+    "bytes": 1398104,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "ef74aa15fb07127a29ec37e35b6382e59660ded7d22305552042f5021c40accd"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.21940871",
+      "title": "Anthropogenic particle contamination database",
+      "authors": [
+        "Jenson, Rhys"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "2024-07-17_AC.HEIC",
+      "url": "https://zenodo.org/api/records/21940871/files/2024-07-17_AC.HEIC/content",
+      "checksum": "md5:ad9234149ea9b67f9c363193847655c8",
+      "sha256": "7baa39e57ff13b9f971f9ae594a1343e2c6c0b79db1092a506b15129558dc453",
+      "bytes": 1398422
+    },
+    "project": "Zenodo/Particles-21940871"
+  },
+  {
+    "path": "Zenodo/Prosser-17114909/Samples/iPhone-16-18.2.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 5712,
+    "height": 4284,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 16",
+    "software": "18.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 9,
+      "num_rows": 5,
+      "tile_width": 640,
+      "tile_height": 896,
+      "image_width": 5712,
+      "image_height": 4284
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "depth",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "apple-styles",
+      "hdrgainmap",
+      "linearthumbnail",
+      "semanticskymatte",
+      "styledeltamap",
+      "portraiteffectsmatte",
+      "semanticskinmatte",
+      "semantichairmatte",
+      "semanticteethmatte",
+      "semanticglassesmatte"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        62
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail": [
+        63
+      ],
+      "urn:com:apple:photo:2020:aux:semanticskymatte": [
+        64
+      ],
+      "tag:apple.com,2023:photo:aux:styledeltamap": [
+        115
+      ],
+      "urn:com:apple:photo:2018:aux:portraiteffectsmatte": [
+        118
+      ],
+      "urn:com:apple:photo:2019:aux:semanticskinmatte": [
+        120
+      ],
+      "urn:com:apple:photo:2019:aux:semantichairmatte": [
+        122
+      ],
+      "urn:com:apple:photo:2019:aux:semanticteethmatte": [
+        124
+      ],
+      "urn:com:apple:photo:2020:aux:semanticglassesmatte": [
+        126
+      ]
+    },
+    "primaryPixelsSha256": "73e956fe0ef0eb1fdd1a33d586cf817c8697d584a47f0d88508838a995d03bf8",
+    "sha256": "8398d5007fd7fb34266aae7132cd641e6a2f61733a9c39360df9f485bee895ea",
+    "bytes": 6011670,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:62": [
+        [
+          2856,
+          2142
+        ],
+        "L",
+        "56950a3a02c59bab0dd9e000e970fb6411c017431c9b1dade063d4f99f7057fb"
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail:63": {
+        "planes": "0 1024 768 16\n1 512 384 16\n2 512 384 16",
+        "sha256": "b44c46e407c530b2722d3b3616e848a55edce2c186ad51fc22adb63f99906aa5"
+      },
+      "urn:com:apple:photo:2020:aux:semanticskymatte:64": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "f05fb06a8a18833db449f7e72cd7d4510fd5a27c244e4aa5e1f8bc80d9815678"
+      ],
+      "tag:apple.com,2023:photo:aux:styledeltamap:115": {
+        "planes": "0 4096 3072 16\n1 2048 1536 16\n2 2048 1536 16",
+        "sha256": "65b7f03ab3d8d9897d446fbd6d12bf134f63553552535de3cd3be9458c67fcb3"
+      },
+      "urn:com:apple:photo:2018:aux:portraiteffectsmatte:118": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "a549249e5f57b15333ae5eed0d11f3b1eb81c3f7112296d66c08e6be3439c604"
+      ],
+      "urn:com:apple:photo:2019:aux:semanticskinmatte:120": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "e15966453706c51119cab3e002028043b2f0bb1d42e1f64675841ba94f71f46a"
+      ],
+      "urn:com:apple:photo:2019:aux:semantichairmatte:122": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "185027b7213092cfc4169c585401aacd6123a7e2b00ab1c42623ce71195c8259"
+      ],
+      "urn:com:apple:photo:2019:aux:semanticteethmatte:124": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "22489e8baf1512a8bee47ab6de5f0ff71cec70af79e624f3f25d81e1d0460d49"
+      ],
+      "urn:com:apple:photo:2020:aux:semanticglassesmatte:126": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "5919702e28f6cafac3a0a598521d77cba145aeac006dbca92e4548e118847ff6"
+      ],
+      "depth0": [
+        [
+          768,
+          576
+        ],
+        "L",
+        "7d9325e0fcbd445b28b25386edde64d036ed7064880bb108ff6a4208e3d65578"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.17114909",
+      "title": "OSU_Prosser_Field_Trials_2025",
+      "authors": [
+        "Strohbehn, Luke"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_8705.HEIC",
+      "url": "https://zenodo.org/api/records/17114909/files/IMG_8705.HEIC/content",
+      "checksum": "md5:04bd38b7b9be6bd7ae59c919fde806c6",
+      "sha256": "176a0186c1f13fb93bb9cd4481cc5a419bb3b11bf75526832570eb90bfa045ab",
+      "bytes": 6011988
+    },
+    "project": "Zenodo/Prosser-17114909"
+  },
+  {
+    "path": "Zenodo/Pumice-17129401/Samples/iPhone-12-Pro-14.8.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 Pro",
+    "software": "14.8",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        52
+      ]
+    },
+    "primaryPixelsSha256": "a3924ac43793e0ed12e207be15d167ba8d6eac23b5b9fa1dd68dde286120d4b1",
+    "sha256": "107cf957bc08e9f0198f31e464ebca1297477efe50e0ad52d5fc5082e71c63aa",
+    "bytes": 3787915,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:52": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "036bccf521f8038082db4548755a123684ada3428fa26c0cdf06b72e288ef459"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.17129401",
+      "title": "10. 軽石記録写真コレクション (2021年8月)",
+      "authors": [
+        "Ikeda, Yoshi",
+        "Minami, Yusuke",
+        "Ikeda, Ryosuke"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "軽石が水面から厚さ40cmほどの層になって滞留する（寺崎漁港　2021年10月22日　Photo by Yoshi Ikeda）.heif",
+      "url": "https://zenodo.org/api/records/17129401/files/%E8%BB%BD%E7%9F%B3%E3%81%8B%E3%82%99%E6%B0%B4%E9%9D%A2%E3%81%8B%E3%82%89%E5%8E%9A%E3%81%9540cm%E3%81%BB%E3%81%A8%E3%82%99%E3%81%AE%E5%B1%A4%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E6%BB%9E%E7%95%99%E3%81%99%E3%82%8B%EF%BC%88%E5%AF%BA%E5%B4%8E%E6%BC%81%E6%B8%AF%E3%80%802021%E5%B9%B410%E6%9C%8822%E6%97%A5%E3%80%80Photo%20by%20Yoshi%20Ikeda%EF%BC%89.heif/content",
+      "checksum": "md5:5cdd52f6a86acff2a2e60d06e206a632",
+      "sha256": "107cf957bc08e9f0198f31e464ebca1297477efe50e0ad52d5fc5082e71c63aa",
+      "bytes": 3787915
+    },
+    "project": "Zenodo/Pumice-17129401"
+  },
+  {
+    "path": "Zenodo/Resonance-22046636/Samples/iPhone-Air-26.5.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 5712,
+    "height": 4284,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone Air",
+    "software": "26.5",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 9,
+      "num_rows": 5,
+      "tile_width": 640,
+      "tile_height": 896,
+      "image_width": 5712,
+      "image_height": 4284
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "apple-styles",
+      "hdrgainmap",
+      "semanticskymatte",
+      "linearthumbnail",
+      "styledeltamap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        62
+      ],
+      "urn:com:apple:photo:2020:aux:semanticskymatte": [
+        63
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail": [
+        65
+      ],
+      "tag:apple.com,2023:photo:aux:styledeltamap": [
+        115
+      ]
+    },
+    "primaryPixelsSha256": "abaaf9d52c7e64405e1d4588670eb47f0e2af8751919f5ccc577348b5fabe3a7",
+    "sha256": "d4c8b18d4a2aa38e68323dad78441d0d11802762c43280e3faf2a58e9d5c74f6",
+    "bytes": 3246544,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:62": [
+        [
+          2856,
+          2142
+        ],
+        "L",
+        "59ea84add4c2222676ca64f47d32705352aee76b960b0a786ac1a6c52352549e"
+      ],
+      "urn:com:apple:photo:2020:aux:semanticskymatte:63": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "e7b61a9f58d8189ae64c002ebd076746737f36b217f9aa1005d074e4e351db7a"
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail:65": {
+        "planes": "0 1024 768 16\n1 512 384 16\n2 512 384 16",
+        "sha256": "a8879cc7f8289d1c519acddf2bd95c7eaa29df2ffa02672077b6990fbe96e992"
+      },
+      "tag:apple.com,2023:photo:aux:styledeltamap:115": {
+        "planes": "0 4096 3072 16\n1 2048 1536 16\n2 2048 1536 16",
+        "sha256": "0caf6f966156a9ea1007c709e5746fba0eb894e93e4c5580bb6696145570dbe2"
+      }
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.22046636",
+      "title": "The Logos Resonates: Decoding Universal Coherence The Resonant Unified Field Theory (RUFT) as a Unified Interpretive Framework for Phase-Locked Coherence in Complex Systems",
+      "authors": [
+        "Belsky, Adam"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20260525_160410339_iOS.heic",
+      "url": "https://zenodo.org/api/records/22046636/files/20260525_160410339_iOS.heic/content",
+      "checksum": "md5:b35e329e1461e198d21d98bc7c58b5d8",
+      "sha256": "d4c8b18d4a2aa38e68323dad78441d0d11802762c43280e3faf2a58e9d5c74f6",
+      "bytes": 3246544
+    },
+    "project": "Zenodo/Resonance-22046636"
+  },
+  {
+    "path": "Zenodo/Ricehusk-19590418/Samples/SM-A127F.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 6000,
+    "height": 8000,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "samsung",
+    "model": "SM-A127F",
+    "software": "A127FXXSDDXJ1",
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": {
+      "num_columns": 12,
+      "num_rows": 16,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 6000,
+      "image_height": 8000
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "a897b1b9682ae679b9751bc80d98e52605b6f0949e4c6c3644dcc73164552910",
+    "sha256": "4217573ccb6c1707e841adef20d21bc68c286a30124266bc1c3b575e73cd1187",
+    "bytes": 18021631,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.19590418",
+      "title": "Ricehusk biochar",
+      "authors": [
+        "Danquah, William"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20260407_141731.heic",
+      "url": "https://zenodo.org/api/records/19590418/files/20260407_141731.heic/content",
+      "checksum": "md5:2a937d882f8def236bcd532275bb3df4",
+      "sha256": "4217573ccb6c1707e841adef20d21bc68c286a30124266bc1c3b575e73cd1187",
+      "bytes": 18021631
+    },
+    "project": "Zenodo/Ricehusk-19590418"
+  },
+  {
+    "path": "Zenodo/Siafi-24745505/Samples/iPhone-16e-27.2.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 16e",
+    "software": "27.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "brand-tmap",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "1385e63fb709c8db0c3acbed185881bfebb40f52637afb430303d1dd5967573b",
+    "sha256": "f75c5f33b1b287150ce6fce988ddba1077c29b1168f044bbc17aa581467901cf",
+    "bytes": 1572823,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "1d13b7309d0f592f05b59c3c126e826a51320cd42c920813b98d541348a10a46"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.24745505",
+      "title": "The Making of Siafi and the Joey Hard Earned",
+      "authors": [
+        "Kanakaole, Kaipo"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_2985.HEIC",
+      "url": "https://zenodo.org/api/records/24745505/files/IMG_2985.HEIC/content",
+      "checksum": "md5:55b50496b056fc85469366ccd886b150",
+      "sha256": "f75c5f33b1b287150ce6fce988ddba1077c29b1168f044bbc17aa581467901cf",
+      "bytes": 1572823
+    },
+    "project": "Zenodo/Siafi-24745505"
+  },
+  {
+    "path": "Zenodo/Silk-24133372/Samples/iPhone-14-26.6.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1744,
+    "height": 1433,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14",
+    "software": "26.6",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 4,
+      "num_rows": 3,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 1744,
+      "image_height": 1433
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        16
+      ]
+    },
+    "primaryPixelsSha256": "23618064ed62a4c5c90559286176da0a57ffb030309f781fa6e1b6b7a7c6f94e",
+    "sha256": "4ed06977040d47ed28cb8e2c713b717352b76beda339e309ef7f01616892c557",
+    "bytes": 415600,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:16": [
+        [
+          872,
+          717
+        ],
+        "L",
+        "a2e6130303a5c06b0743e2ebfd71047c05912f376a2140d01b254b0a139c106d"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.24133372",
+      "title": "Silk manufacture and application using laboratory sericulture of the Bombyx mori Escarlata strain",
+      "authors": [
+        "Brady, Daniel Joseph",
+        "Wing Si Lai, Franziska",
+        "Kirubakaran, Srinithi",
+        "Urban, Maximilian",
+        "Fischer, Manuel",
+        "Steiniger, Frank",
+        "Thamm, Jana",
+        "Seib, Philipp"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "Silk nanoparticle suspensions Siblings #1 and #2.HEIC",
+      "url": "https://zenodo.org/api/records/24133372/files/Silk%20nanoparticle%20suspensions%20Siblings%20%231%20and%20%232.HEIC/content",
+      "checksum": "md5:173d270cdf9ac3f6315117fc73b13ac1",
+      "sha256": "8058b562e1e0471574c96950f064578e80b68d1bdcb83d9637c25364a2837b08",
+      "bytes": 415918
+    },
+    "project": "Zenodo/Silk-24133372"
+  },
+  {
+    "path": "Zenodo/Skopou-20793576/Samples/iPhone-14-26.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 14",
+    "software": "26.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "e68879e75e2af64fe1872802605eab1fa45b4484efbb42bfdbd8ebd7f0663062",
+    "sha256": "704272a0bacf8e92d606dae0bfb94da7b7778d57b9e6fc1a6ca57495f72360f1",
+    "bytes": 2465824,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "7170ca34037dd54dcc3eac0cae1060e0f8ce13a23418ab5518716f8b699f10e0"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.20793576",
+      "title": "ΤΟ ΣΩΜΑ ΤΟΥ ΣΚΟΠΟΥ",
+      "authors": [
+        "Blair, Anthony Jordan"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_9755 3.heic",
+      "url": "https://zenodo.org/api/records/20793576/files/IMG_9755%203.heic/content",
+      "checksum": "md5:c711938d6f5a11d0079232f52f41dc43",
+      "sha256": "c6520c412bc023a6360dfc91700daa47c6cc13997d4fc65f513f11fb71d6a8e9",
+      "bytes": 2466142
+    },
+    "project": "Zenodo/Skopou-20793576"
+  },
+  {
+    "path": "Zenodo/Stem-Cell-15834887/Samples/iPhone-SE-2nd-generation-14.4.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [],
+    "make": "Apple",
+    "model": "iPhone SE (2nd generation)",
+    "software": "14.4",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "xmp",
+      "icc"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "ac2e248cf22e978823b7c259dbba69ad520af8476eb344f8b29bad94608517a2",
+    "sha256": "2276e1bcb90ebb6ac78a54035353cfb29b2c1db7ff91296678d0271f4cf862c6",
+    "bytes": 2533503,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.15834887",
+      "title": "Source data File for Injury-Induced Intestinal Stem Cell Renewal Requires Capillary Morphogenesis Gene 2",
+      "authors": [
+        "bracq, lucie"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "Fig2E_Macro images day3_02.heic",
+      "url": "https://zenodo.org/api/records/15834887/files/Fig2E_Macro%20images%20day3_02.heic/content",
+      "checksum": "md5:a04d2dea6ec21f806187646e0cb520da",
+      "sha256": "7de23991e4dc97b4ff85740cc74a89f48e1a3ba3efbe2fe2b7b7ca9c8f61d069",
+      "bytes": 2533765
+    },
+    "project": "Zenodo/Stem-Cell-15834887"
+  },
+  {
+    "path": "Zenodo/Temple-19468980/Samples/Galaxy-A16-5G.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3060,
+    "height": 4080,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "samsung",
+    "model": "Galaxy A16 5G",
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3060,
+      "image_height": 4080
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "exif",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "21e49c362f82fce234e93e3ddbdea4c66b7061dde44455f1b38197e7ad85d159",
+    "sha256": "e3536c2bf78d7a73d1286a3e49c7c06f7b51b8303fffebd17312ad1a2c21fa6e",
+    "bytes": 672459,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.19468980",
+      "title": "Motifs and Freize reliefs of the Kulavilakkaman temple in Kalamangalam, Erode",
+      "authors": [
+        "Murugesan, Libish"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20260321_113922.heic",
+      "url": "https://zenodo.org/api/records/19468980/files/20260321_113922.heic/content",
+      "checksum": "md5:a40c05d285d2680a310053d62657b375",
+      "sha256": "e3536c2bf78d7a73d1286a3e49c7c06f7b51b8303fffebd17312ad1a2c21fa6e",
+      "bytes": 672459
+    },
+    "project": "Zenodo/Temple-19468980"
+  },
+  {
+    "path": "heic.best/Samples/crop-odd-height.heic",
+    "profiles": [
+      "full",
+      "cc0"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 320,
+    "height": 427,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [
+      "crop: left=0 top=0 right=0 bottom=1"
+    ],
+    "make": "SONY",
+    "model": "DSLR-A550",
+    "software": "GIMP 2.8.14",
+    "iphoneMetadata": false,
+    "icc": "sRGB IEC61966-2.1",
+    "nclx": null,
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "xmp",
+      "icc",
+      "clap"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "9304c64143f62b633f28bbcedeb6e77dfbebfed97074da0b93b77f9dd45f15b6",
+    "sha256": "55af20f9ecd8a110cc6c028c1765bbb451b0aec722578ea89a75a15f7c1b6428",
+    "bytes": 95592,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "HEIC.Best",
+      "dataset": "https://heic.best/heic-samples",
+      "title": "HEIC.Best samples",
+      "authors": [
+        "HEIC.Best"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "still-tiny.heic",
+      "url": "https://heic.best/samples/heic/still-tiny.heic",
+      "checksum": "sha256:55af20f9ecd8a110cc6c028c1765bbb451b0aec722578ea89a75a15f7c1b6428",
+      "sha256": "55af20f9ecd8a110cc6c028c1765bbb451b0aec722578ea89a75a15f7c1b6428",
+      "bytes": 95592
+    },
+    "project": "heic.best"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/alpha-transparency.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1200,
+    "height": 1200,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGBA",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "alpha",
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "f9d5d1b0ac231265fbb0d84f7a43d68810a3d6e1880238f08e2808c0ba8255e0",
+    "sha256": "5a2a4552c6aaa8787b396f5ba4c2a4fa762fb23cd320fbada007cd04ec4f007d",
+    "bytes": 87769,
+    "gpsRemoved": false,
+    "extra": {},
+    "alphaRange": [
+      0,
+      255
+    ],
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "alpha-transparency.heic",
+      "url": "https://heic.fyi/samples/alpha-transparency.heic",
+      "checksum": "sha256:5a2a4552c6aaa8787b396f5ba4c2a4fa762fb23cd320fbada007cd04ec4f007d",
+      "sha256": "5a2a4552c6aaa8787b396f5ba4c2a4fa762fb23cd320fbada007cd04ec4f007d",
+      "bytes": 87769
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/basic-8bit-srgb.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1600,
+    "height": 1200,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "700fda32142ff7c9801082d153836cd232376a840efb0a38e400099c37616cc0",
+    "sha256": "3fe7d32e5568f8bfd6b5d3290e61ac9b964d08464d388fa064f69cddddfee82c",
+    "bytes": 183061,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "basic-8bit-srgb.heic",
+      "url": "https://heic.fyi/samples/basic-8bit-srgb.heic",
+      "checksum": "sha256:3fe7d32e5568f8bfd6b5d3290e61ac9b964d08464d388fa064f69cddddfee82c",
+      "sha256": "3fe7d32e5568f8bfd6b5d3290e61ac9b964d08464d388fa064f69cddddfee82c",
+      "bytes": 183061
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/camera-style-10bit-422.hif",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heix",
+    "primaryDecoded": true,
+    "width": 1600,
+    "height": 1200,
+    "bits": 10,
+    "chroma": 422,
+    "mode": "RGB;16",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "bcf6f69d7d5c882c71b9d9a4afc12199368a6e8f31aa7163b80c494f966278dc",
+    "sha256": "18c2c514e66294eacb44ad752c8bf26352c054b8b9f58b42bcf6585c08ee18de",
+    "bytes": 166349,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "camera-style-10bit-422.hif",
+      "url": "https://heic.fyi/samples/camera-style-10bit-422.hif",
+      "checksum": "sha256:18c2c514e66294eacb44ad752c8bf26352c054b8b9f58b42bcf6585c08ee18de",
+      "sha256": "18c2c514e66294eacb44ad752c8bf26352c054b8b9f58b42bcf6585c08ee18de",
+      "bytes": 166349
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/chroma-420.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1280,
+    "height": 960,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "5a0ca16f5b6bd71cd23af73d788492d92245ebf3465f8d3182b73e96654efb46",
+    "sha256": "ff0c0bf2bbfb58279d45e508bca7c5f95ff627647b219cd3fe07895c3bb476ff",
+    "bytes": 123029,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "chroma-420.heic",
+      "url": "https://heic.fyi/samples/chroma-420.heic",
+      "checksum": "sha256:ff0c0bf2bbfb58279d45e508bca7c5f95ff627647b219cd3fe07895c3bb476ff",
+      "sha256": "ff0c0bf2bbfb58279d45e508bca7c5f95ff627647b219cd3fe07895c3bb476ff",
+      "bytes": 123029
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/chroma-444.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heix",
+    "primaryDecoded": true,
+    "width": 1280,
+    "height": 960,
+    "bits": 8,
+    "chroma": 444,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "5cb8a79b94b7a91c4adabd9e488f5d4140716d2c674865c22c7fdaf11ebcb33f",
+    "sha256": "bd38025c4aa97e4594d2910ce184f5c09b4a2173fbeb1b501e41f826844e60c3",
+    "bytes": 161974,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "chroma-444.heic",
+      "url": "https://heic.fyi/samples/chroma-444.heic",
+      "checksum": "sha256:bd38025c4aa97e4594d2910ce184f5c09b4a2173fbeb1b501e41f826844e60c3",
+      "sha256": "bd38025c4aa97e4594d2910ce184f5c09b4a2173fbeb1b501e41f826844e60c3",
+      "bytes": 161974
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/depth-map.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1200,
+    "height": 900,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "depth",
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "545347da1b5056abc0af0facdf019bc83bf0daf8b85eb9df5a50b497248194dd",
+    "sha256": "e7a8fd35b95ca10f29b6a88af7c1d1d6a3fa859fb97bdf6fb253ee16e6717e7b",
+    "bytes": 73923,
+    "gpsRemoved": false,
+    "extra": {
+      "depth0": [
+        [
+          1200,
+          900
+        ],
+        "L",
+        "f9ff00b7ada85e571e862b02df1f5ddef72ce8f3eab853006b6a641bae33624c"
+      ]
+    },
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "depth-map.heic",
+      "url": "https://heic.fyi/samples/depth-map.heic",
+      "checksum": "sha256:e7a8fd35b95ca10f29b6a88af7c1d1d6a3fa859fb97bdf6fb253ee16e6717e7b",
+      "sha256": "e7a8fd35b95ca10f29b6a88af7c1d1d6a3fa859fb97bdf6fb253ee16e6717e7b",
+      "bytes": 73923
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/display-p3-10bit.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heix",
+    "primaryDecoded": true,
+    "width": 1600,
+    "height": 1200,
+    "bits": 10,
+    "chroma": 420,
+    "mode": "RGB;16",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": "Display P3 (heic.fyi sample, CC0)",
+    "nclx": null,
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "icc"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "c7e22ec0b5e8e52ad1932480e4d52f676254c45128d1b0f616b00219654beaa5",
+    "sha256": "ad1a2e753f04071074c2c7cac8ac0b28d1c31b4dcc40ab3cb8894aad47b7e3a1",
+    "bytes": 165698,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "display-p3-10bit.heic",
+      "url": "https://heic.fyi/samples/display-p3-10bit.heic",
+      "checksum": "sha256:ad1a2e753f04071074c2c7cac8ac0b28d1c31b4dcc40ab3cb8894aad47b7e3a1",
+      "sha256": "ad1a2e753f04071074c2c7cac8ac0b28d1c31b4dcc40ab3cb8894aad47b7e3a1",
+      "bytes": 165698
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/exif-gps-date.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1600,
+    "height": 1200,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": "heic.fyi",
+    "model": "Sample generator",
+    "software": "heic.fyi scripts/samples/generate.py",
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "xmp",
+      "nclx",
+      "synthetic-gps"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "9b8e295c5ded601e7527bc1d8482bf33333d9dbc88c1dc68b8444f72e949149f",
+    "sha256": "01fd9fa28d09885d8482d01a5b36d88dc89fde3b7cfeaca50b70f8314d2c63d1",
+    "bytes": 191464,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "exif-gps-date.heic",
+      "url": "https://heic.fyi/samples/exif-gps-date.heic",
+      "checksum": "sha256:01fd9fa28d09885d8482d01a5b36d88dc89fde3b7cfeaca50b70f8314d2c63d1",
+      "sha256": "01fd9fa28d09885d8482d01a5b36d88dc89fde3b7cfeaca50b70f8314d2c63d1",
+      "bytes": 191464
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/generic-mif1-brand.heif",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "mif1",
+    "primaryDecoded": true,
+    "width": 1600,
+    "height": 1200,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "e3b6f1770c9d52aa2e670c837d3ff187f232583f861c42c737ed3e79e9c39560",
+    "sha256": "1c3cb942025bce0d3d45c7d98ecb94846c9da760700d5c025d3e80852027dede",
+    "bytes": 183754,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "generic-mif1-brand.heif",
+      "url": "https://heic.fyi/samples/generic-mif1-brand.heif",
+      "checksum": "sha256:1c3cb942025bce0d3d45c7d98ecb94846c9da760700d5c025d3e80852027dede",
+      "sha256": "1c3cb942025bce0d3d45c7d98ecb94846c9da760700d5c025d3e80852027dede",
+      "bytes": 183754
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/greyscale-monochrome.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heix",
+    "primaryDecoded": true,
+    "width": 1600,
+    "height": 1200,
+    "bits": 8,
+    "chroma": 400,
+    "mode": "L",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "e35bd101f4c3d5bd242a11e8db0cd86630e09322b684c5642f09ec10ed318bab",
+    "sha256": "20e7d65bdf5335af4e4ba1091861fb60cf985723cfe019b74ba9504925ada67b",
+    "bytes": 179729,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "greyscale-monochrome.heic",
+      "url": "https://heic.fyi/samples/greyscale-monochrome.heic",
+      "checksum": "sha256:20e7d65bdf5335af4e4ba1091861fb60cf985723cfe019b74ba9504925ada67b",
+      "sha256": "20e7d65bdf5335af4e4ba1091861fb60cf985723cfe019b74ba9504925ada67b",
+      "bytes": 179729
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/grid-12mp-512px-tiles.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "731197d4acf898287f2e4be7ac04517fecbb7f5e7bd0112d6daf1b6cb6189be6",
+    "sha256": "ed14b6e639fc61ce19b933163579ea23f226aa2f0a78cb757753628bcee0e55e",
+    "bytes": 802404,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "grid-12mp-512px-tiles.heic",
+      "url": "https://heic.fyi/samples/grid-12mp-512px-tiles.heic",
+      "checksum": "sha256:ed14b6e639fc61ce19b933163579ea23f226aa2f0a78cb757753628bcee0e55e",
+      "sha256": "ed14b6e639fc61ce19b933163579ea23f226aa2f0a78cb757753628bcee0e55e",
+      "bytes": 802404
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/hdr-pq-10bit-bt2020.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heix",
+    "primaryDecoded": true,
+    "width": 1600,
+    "height": 1200,
+    "bits": 10,
+    "chroma": 420,
+    "mode": "RGB;16",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 9,
+      "transfer_characteristics": 16,
+      "matrix_coefficients": 9,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.7080000042915344,
+      "color_primary_red_y": 0.2919999957084656,
+      "color_primary_green_x": 0.17000000178813934,
+      "color_primary_green_y": 0.796999990940094,
+      "color_primary_blue_x": 0.13099999725818634,
+      "color_primary_blue_y": 0.04600000008940697,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "nclx",
+      "PQ-BT2020"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "bee011e646f699e03d8ef834af6a98b74dc618a5130f81df17c605ad78e1ee8c",
+    "sha256": "eb3a889d4833996f087951b4f680546ea51e8af71dedf2f078a71224408e6154",
+    "bytes": 76897,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "hdr-pq-10bit-bt2020.heic",
+      "url": "https://heic.fyi/samples/hdr-pq-10bit-bt2020.heic",
+      "checksum": "sha256:eb3a889d4833996f087951b4f680546ea51e8af71dedf2f078a71224408e6154",
+      "sha256": "eb3a889d4833996f087951b4f680546ea51e8af71dedf2f078a71224408e6154",
+      "bytes": 76897
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/multi-image-burst.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1280,
+    "height": 960,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 4,
+    "primaryIndex": 2,
+    "frames": null,
+    "features": [
+      "multi-image",
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "cc8990a357ce8cb379b348a919de60c0768176be9daab9108c8801a9a57b9f84",
+    "sha256": "a3f76e9b8552b1deca83b7196bfa637e2742894b7ff2a17deddcef24f010d813",
+    "bytes": 173838,
+    "gpsRemoved": false,
+    "extra": {
+      "image0": [
+        [
+          1280,
+          960
+        ],
+        "RGB",
+        "f32dc341a2f8b5a2ad52a345aae930cd1648450ac09268da68bff611e18706b7"
+      ],
+      "image1": [
+        [
+          1280,
+          960
+        ],
+        "RGB",
+        "e5c525b2137b2dfa4d04d48b213fe2a376e162ca8272d4ceb990df668d692802"
+      ],
+      "image3": [
+        [
+          1280,
+          960
+        ],
+        "RGB",
+        "f2fdedcbcc6d506ba9b95d5a32e8e013aa7d4b3a9b6e9611739e618f177fac06"
+      ]
+    },
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "multi-image-burst.heic",
+      "url": "https://heic.fyi/samples/multi-image-burst.heic",
+      "checksum": "sha256:a3f76e9b8552b1deca83b7196bfa637e2742894b7ff2a17deddcef24f010d813",
+      "sha256": "a3f76e9b8552b1deca83b7196bfa637e2742894b7ff2a17deddcef24f010d813",
+      "bytes": 173838
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/orientation-1.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1200,
+    "height": 800,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "475207c4d50af2eed85b6143136e05c82a960573aeeff6695dfc7307251aec91",
+    "sha256": "e0bfbe92834aefccf7292888b202de6e6821e96183c921b051f4d2e7ae70d332",
+    "bytes": 56752,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "orientation-1.heic",
+      "url": "https://heic.fyi/samples/orientation-1.heic",
+      "checksum": "sha256:e0bfbe92834aefccf7292888b202de6e6821e96183c921b051f4d2e7ae70d332",
+      "sha256": "e0bfbe92834aefccf7292888b202de6e6821e96183c921b051f4d2e7ae70d332",
+      "bytes": 56752
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/orientation-2.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1200,
+    "height": 800,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 2,
+    "transforms": [
+      "mirror: horizontal"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "nclx",
+      "imir"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "96f9d0ec301a526c87d89ec5f4d28327fdc3a56424ab6dd990f051b9d4f1bf59",
+    "sha256": "3a316089f67cb43b6f92667b964c3ebff2542c72db1f1d0328f400fa5db48111",
+    "bytes": 60381,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "orientation-2.heic",
+      "url": "https://heic.fyi/samples/orientation-2.heic",
+      "checksum": "sha256:3a316089f67cb43b6f92667b964c3ebff2542c72db1f1d0328f400fa5db48111",
+      "sha256": "3a316089f67cb43b6f92667b964c3ebff2542c72db1f1d0328f400fa5db48111",
+      "bytes": 60381
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/orientation-3.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1200,
+    "height": 800,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 3,
+    "transforms": [
+      "angle (ccw): 180"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "nclx",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "bfa7cb4a145ecb9ce1a230f0e92c4daa0e614cb5d8e2e6a7963f210459605992",
+    "sha256": "09e326752dbc8bce85c9c65a03de22aec67c4490b1258cce1357385c9b4bdd7d",
+    "bytes": 60723,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "orientation-3.heic",
+      "url": "https://heic.fyi/samples/orientation-3.heic",
+      "checksum": "sha256:09e326752dbc8bce85c9c65a03de22aec67c4490b1258cce1357385c9b4bdd7d",
+      "sha256": "09e326752dbc8bce85c9c65a03de22aec67c4490b1258cce1357385c9b4bdd7d",
+      "bytes": 60723
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/orientation-4.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1200,
+    "height": 800,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 4,
+    "transforms": [
+      "mirror: vertical"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "nclx",
+      "imir"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "8f10aa41527444bc5b4e819055b79f4b175bf2986cc35a8e6b47809ddcb70167",
+    "sha256": "39b4d1de9d59db599c4b8728900d1d43fd4b66250ab21c71374425e1d94c875b",
+    "bytes": 58460,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "orientation-4.heic",
+      "url": "https://heic.fyi/samples/orientation-4.heic",
+      "checksum": "sha256:39b4d1de9d59db599c4b8728900d1d43fd4b66250ab21c71374425e1d94c875b",
+      "sha256": "39b4d1de9d59db599c4b8728900d1d43fd4b66250ab21c71374425e1d94c875b",
+      "bytes": 58460
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/orientation-5.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1200,
+    "height": 800,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 5,
+    "transforms": [
+      "angle (ccw): 270",
+      "  mirror: horizontal"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "nclx",
+      "irot",
+      "imir"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "ae7cc2d311dde117e71ccd4ac23575562dc3cdc9ef640b8a290ce276d8f54c30",
+    "sha256": "51f891e23f8942ae765452043d5aff209e1e0c08a4a9ea46785789f53f6df8c0",
+    "bytes": 66255,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "orientation-5.heic",
+      "url": "https://heic.fyi/samples/orientation-5.heic",
+      "checksum": "sha256:51f891e23f8942ae765452043d5aff209e1e0c08a4a9ea46785789f53f6df8c0",
+      "sha256": "51f891e23f8942ae765452043d5aff209e1e0c08a4a9ea46785789f53f6df8c0",
+      "bytes": 66255
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/orientation-6.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1200,
+    "height": 800,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "nclx",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "5f793860ed41cdfdf912904b1a1ac3dd1c628afa31ae8b1fa3f05e81e786319c",
+    "sha256": "80b615ae433d7ec53e9aaaeee081ecd11c0d9931350da13d6ce4e2b363d12c12",
+    "bytes": 64356,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "orientation-6.heic",
+      "url": "https://heic.fyi/samples/orientation-6.heic",
+      "checksum": "sha256:80b615ae433d7ec53e9aaaeee081ecd11c0d9931350da13d6ce4e2b363d12c12",
+      "sha256": "80b615ae433d7ec53e9aaaeee081ecd11c0d9931350da13d6ce4e2b363d12c12",
+      "bytes": 64356
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/orientation-7.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1200,
+    "height": 800,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 7,
+    "transforms": [
+      "angle (ccw): 270",
+      "  mirror: vertical"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "nclx",
+      "irot",
+      "imir"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "ae561d240af3c630214e6dbf7043baca835f535b6ebf83f8f59830cd763f3658",
+    "sha256": "9a37bc72a54e6b2c39fd5a4e4e3d87d40eb636e91c03095bb1225c327eda1b50",
+    "bytes": 67018,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "orientation-7.heic",
+      "url": "https://heic.fyi/samples/orientation-7.heic",
+      "checksum": "sha256:9a37bc72a54e6b2c39fd5a4e4e3d87d40eb636e91c03095bb1225c327eda1b50",
+      "sha256": "9a37bc72a54e6b2c39fd5a4e4e3d87d40eb636e91c03095bb1225c327eda1b50",
+      "bytes": 67018
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/orientation-8.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1200,
+    "height": 800,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 8,
+    "transforms": [
+      "angle (ccw): 90"
+    ],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "exif",
+      "nclx",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "df204f6f6b2adc96108610587ed6fc9661e395b0cf69d3b10dc2b318300e4b39",
+    "sha256": "3bf743e5ce553ea01a8d6b2747e06abfeb05d19c6e492d62840a19f7c4afc634",
+    "bytes": 65033,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "orientation-8.heic",
+      "url": "https://heic.fyi/samples/orientation-8.heic",
+      "checksum": "sha256:3bf743e5ce553ea01a8d6b2747e06abfeb05d19c6e492d62840a19f7c4afc634",
+      "sha256": "3bf743e5ce553ea01a8d6b2747e06abfeb05d19c6e492d62840a19f7c4afc634",
+      "bytes": 65033
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Core/thumbnail-embedded.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1600,
+    "height": 1200,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "thumbnail",
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "6e2e604aa1e192fbdf1283e9209899061f56579221bb7a1e25c99cedcbf0c370",
+    "sha256": "f38af8720a2991f476bbd3af4e84ff0eefa0b4f676d177063e80f3729a4fac08",
+    "bytes": 210737,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "thumbnail-embedded.heic",
+      "url": "https://heic.fyi/samples/thumbnail-embedded.heic",
+      "checksum": "sha256:f38af8720a2991f476bbd3af4e84ff0eefa0b4f676d177063e80f3729a4fac08",
+      "sha256": "f38af8720a2991f476bbd3af4e84ff0eefa0b4f676d177063e80f3729a4fac08",
+      "bytes": 210737
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Detection/heic-with-jpg-extension.jpg",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 1600,
+    "height": 1200,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "3bd5b1ba4a39665e05042aa42d34f3bd954ecc36f28a4e985ca185d6f81201cb",
+    "sha256": "4d9de558632740b6ba93b5d8624f0c4cf08a541276b310bbb4c28c67d9a49443",
+    "bytes": 187263,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "heic-with-jpg-extension.jpg",
+      "url": "https://heic.fyi/samples/heic-with-jpg-extension.jpg",
+      "checksum": "sha256:4d9de558632740b6ba93b5d8624f0c4cf08a541276b310bbb4c28c67d9a49443",
+      "sha256": "4d9de558632740b6ba93b5d8624f0c4cf08a541276b310bbb4c28c67d9a49443",
+      "bytes": 187263
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Detection/image-sequence.heics",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "sequence",
+    "brand": "msf1",
+    "primaryDecoded": true,
+    "width": 640,
+    "height": 480,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": 24,
+    "features": [
+      "nclx",
+      "sequence"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "9c8bb0f21341f4a2e4732b26c1f58e29a48a8e710b409c01a0a8abeef7b74ebb",
+    "sha256": "2473a42f107257b59afd961e7281f5ea65004219691aaf922d414f168a99a53a",
+    "bytes": 70512,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "image-sequence.heics",
+      "url": "https://heic.fyi/samples/image-sequence.heics",
+      "checksum": "sha256:2473a42f107257b59afd961e7281f5ea65004219691aaf922d414f168a99a53a",
+      "sha256": "2473a42f107257b59afd961e7281f5ea65004219691aaf922d414f168a99a53a",
+      "bytes": 70512
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Large/large-48mp-grid.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 8064,
+    "height": 6048,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": {
+      "num_columns": 16,
+      "num_rows": 12,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 8064,
+      "image_height": 6048
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "nclx"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "a55cebbfaea58ec49da011bb42151022532658c6630c1cdbdd274cbbc26f068e",
+    "sha256": "bf62ab0056e848f7a9fbec4254299d6be1da92a95569a781d3fa0e9e1875ab30",
+    "bytes": 6172972,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "large-48mp-grid.heic",
+      "url": "https://heic.fyi/samples/large-48mp-grid.heic",
+      "checksum": "sha256:bf62ab0056e848f7a9fbec4254299d6be1da92a95569a781d3fa0e9e1875ab30",
+      "sha256": "bf62ab0056e848f7a9fbec4254299d6be1da92a95569a781d3fa0e9e1875ab30",
+      "bytes": 6172972
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Negative/av1-image.avif",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "avif",
+    "brand": "avif",
+    "primaryDecoded": false,
+    "width": null,
+    "height": null,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "avif"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": null,
+    "sha256": "486bea7cb76e7138fdfb38817b3c5c40b0b449b20dc6cdefd3a142917e365cd9",
+    "bytes": 51318,
+    "gpsRemoved": false,
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "av1-image.avif",
+      "url": "https://heic.fyi/samples/av1-image.avif",
+      "checksum": "sha256:486bea7cb76e7138fdfb38817b3c5c40b0b449b20dc6cdefd3a142917e365cd9",
+      "sha256": "486bea7cb76e7138fdfb38817b3c5c40b0b449b20dc6cdefd3a142917e365cd9",
+      "bytes": 51318
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Negative/broken-ftyp.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "invalid",
+    "brand": null,
+    "primaryDecoded": false,
+    "width": null,
+    "height": null,
+    "bits": null,
+    "chroma": null,
+    "mode": null,
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": null,
+    "topLevelImages": null,
+    "primaryIndex": null,
+    "frames": null,
+    "features": [
+      "invalid"
+    ],
+    "aux": null,
+    "primaryPixelsSha256": null,
+    "sha256": "142c0331e97c23ea0e094e9cac529dcba098968ab447a690179d0664790909a9",
+    "bytes": 183061,
+    "gpsRemoved": false,
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "broken-ftyp.heic",
+      "url": "https://heic.fyi/samples/broken-ftyp.heic",
+      "checksum": "sha256:142c0331e97c23ea0e094e9cac529dcba098968ab447a690179d0664790909a9",
+      "sha256": "142c0331e97c23ea0e094e9cac529dcba098968ab447a690179d0664790909a9",
+      "bytes": 183061
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Negative/broken-truncated.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "invalid",
+    "brand": "heic",
+    "primaryDecoded": false,
+    "width": null,
+    "height": null,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": {
+      "color_primaries": 1,
+      "transfer_characteristics": 13,
+      "matrix_coefficients": 6,
+      "full_range_flag": 1,
+      "color_primary_red_x": 0.6399999856948853,
+      "color_primary_red_y": 0.33000001311302185,
+      "color_primary_green_x": 0.30000001192092896,
+      "color_primary_green_y": 0.6000000238418579,
+      "color_primary_blue_x": 0.15000000596046448,
+      "color_primary_blue_y": 0.05999999865889549,
+      "color_primary_white_x": 0.3127000033855438,
+      "color_primary_white_y": 0.32899999618530273
+    },
+    "tiling": null,
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "invalid"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": null,
+    "sha256": "7c95d6452f3dadf6da09a5dce3e05f81d26b6043fee00026fbd67a5158d555e0",
+    "bytes": 109836,
+    "gpsRemoved": false,
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "broken-truncated.heic",
+      "url": "https://heic.fyi/samples/broken-truncated.heic",
+      "checksum": "sha256:7c95d6452f3dadf6da09a5dce3e05f81d26b6043fee00026fbd67a5158d555e0",
+      "sha256": "7c95d6452f3dadf6da09a5dce3e05f81d26b6043fee00026fbd67a5158d555e0",
+      "bytes": 109836
+    },
+    "project": "heic.fyi"
+  },
+  {
+    "path": "heic.fyi/Samples/Negative/jpeg-with-heic-extension.heic",
+    "profiles": [
+      "full",
+      "singleSource",
+      "cc0",
+      "starter"
+    ],
+    "kind": "jpeg",
+    "brand": null,
+    "primaryDecoded": false,
+    "width": null,
+    "height": null,
+    "bits": null,
+    "chroma": null,
+    "mode": null,
+    "orientation": null,
+    "transforms": [],
+    "make": null,
+    "model": null,
+    "software": null,
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": null,
+    "topLevelImages": null,
+    "primaryIndex": null,
+    "frames": null,
+    "features": [
+      "jpeg"
+    ],
+    "aux": null,
+    "primaryPixelsSha256": null,
+    "sha256": "cf9375ad0c0724d26f2aa3b0b8bf50856f344d20fb8db65efb0819967f304229",
+    "bytes": 238147,
+    "gpsRemoved": false,
+    "source": {
+      "platform": "heic.fyi",
+      "dataset": "https://heic.fyi/heic-sample-files",
+      "title": "heic.fyi team samples",
+      "authors": [
+        "heic.fyi team"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "jpeg-with-heic-extension.heic",
+      "url": "https://heic.fyi/samples/jpeg-with-heic-extension.heic",
+      "checksum": "sha256:cf9375ad0c0724d26f2aa3b0b8bf50856f344d20fb8db65efb0819967f304229",
+      "sha256": "cf9375ad0c0724d26f2aa3b0b8bf50856f344d20fb8db65efb0819967f304229",
+      "bytes": 238147
+    },
+    "project": "heic.fyi"
+  }
+]

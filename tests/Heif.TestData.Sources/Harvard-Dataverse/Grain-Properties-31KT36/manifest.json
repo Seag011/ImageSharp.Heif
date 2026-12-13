@@ -1,0 +1,67 @@
+[
+  {
+    "path": "Samples/iPhone-X-15.2.1.heic",
+    "profiles": [
+      "full",
+      "cc0",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4032,
+    "height": 3024,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone X",
+    "software": "15.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 4032,
+      "image_height": 3024
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "a454f624e0d206fb45ae811e3755166d2b3fe54c55b8bd7e3b8061aa8885340e",
+    "sha256": "52549f7d92d7fdd6d24ba1398ec2f2131b297786e742a52d7546b673741aaa05",
+    "bytes": 1438475,
+    "gpsRemoved": true,
+    "extra": {},
+    "source": {
+      "platform": "Harvard Dataverse",
+      "dataset": "https://doi.org/10.7910/DVN/31KT36",
+      "title": "Grain properties",
+      "authors": [
+        "Deal, Eric"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalName": "michaels_gravel.HEIC",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/6576491",
+      "checksum": "md5:8ee35bae743671593ad97963697f8c9d",
+      "sha256": "8690d681324cf3b2fab5e404aaf4d875a060943a0b4aa741dbed6b7fb692aef4",
+      "bytes": 1438761
+    }
+  }
+]

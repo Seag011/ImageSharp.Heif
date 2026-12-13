@@ -1,0 +1,68 @@
+[
+  {
+    "path": "Samples/SM-A536E.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 4624,
+    "height": 3468,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [],
+    "make": "samsung",
+    "model": "SM-A536E",
+    "software": "A536EXXSMGZE1",
+    "iphoneMetadata": false,
+    "icc": null,
+    "nclx": null,
+    "tiling": {
+      "num_columns": 8,
+      "num_rows": 6,
+      "tile_width": 592,
+      "tile_height": 592,
+      "image_width": 4624,
+      "image_height": 3468
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif"
+    ],
+    "aux": {},
+    "primaryPixelsSha256": "41448ed83decc3cc12ec0009f1b3ba872f1a7ab16818c231bf2f319a0e79e52a",
+    "sha256": "d89966747c91a59d367a6efad0ec1b07b45f589a96143b77fd6150cf3497ec7b",
+    "bytes": 2177295,
+    "gpsRemoved": false,
+    "extra": {},
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.22234772",
+      "title": "Material usado em Educação em saúde sobre controle e combate à Leishmaniose",
+      "authors": [
+        "Raquel Ribeiro de Moraes",
+        "Camily da Conceição Bernardo"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20260825_091001.heic",
+      "url": "https://zenodo.org/api/records/22234772/files/20260825_091001.heic/content",
+      "checksum": "md5:f2dc5e39091b297f2cbc2d01b823e21e",
+      "sha256": "d89966747c91a59d367a6efad0ec1b07b45f589a96143b77fd6150cf3497ec7b",
+      "bytes": 2177295,
+      "contributors": [
+        "Maritza Consuelo Ortiz Sanches (ProjectLeader)",
+        "Miriam Marinho Chrizostimo (ProjectLeader)",
+        "Ana Laura Biral Cortes (ProjectLeader)",
+        "Lohayne de Araújo Martinusso (RelatedPerson)"
+      ]
+    }
+  }
+]

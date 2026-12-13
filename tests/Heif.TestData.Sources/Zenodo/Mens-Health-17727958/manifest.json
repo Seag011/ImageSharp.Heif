@@ -1,0 +1,86 @@
+[
+  {
+    "path": "Samples/iPhone-13-18.6.2.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 13",
+    "software": "18.6.2",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        63
+      ]
+    },
+    "primaryPixelsSha256": "f9a8b5a7e6d4bf7013f0419571b5ecd094cbdc327536148f7c4b2bf20edb2aa1",
+    "sha256": "e2aced8b8d63c0e1b31df1a98728d69d2399ea3688e1cffc01aad316292ef697",
+    "bytes": 2996165,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:63": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "991a3d26a500b06fb04bb2c176dec79fa37d8ae65d6313e3834e14b685c775dc"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.17727958",
+      "title": "Saúde do Homem: Prevenção do Câncer de Próstata",
+      "authors": [
+        "Malheiro Barcellos, Sylvia",
+        "Soares da Silva Costa, Cecília",
+        "de Araújo Martinusso, Lohayne",
+        "Pacheco Rocha, Maria Eduarda",
+        "Machado da Silva, Mariah",
+        "Ortiz Sanchez, Maritza Consuelo",
+        "Marinho, Míriam"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_7865.HEIC",
+      "url": "https://zenodo.org/api/records/17727958/files/IMG_7865.HEIC/content",
+      "checksum": "md5:a6c7e3479eb754a5b68beef644774b66",
+      "sha256": "6cbf75ba6440fcaf25b7dc62a01e6ceb7ef3fdd66cfa4cca7641802c1ce32e32",
+      "bytes": 2996483
+    }
+  }
+]

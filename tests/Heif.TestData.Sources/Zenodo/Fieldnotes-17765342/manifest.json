@@ -1,0 +1,80 @@
+[
+  {
+    "path": "Samples/iPhone-13-Pro-Max-17.2.1.heic",
+    "profiles": [
+      "full"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 13 Pro Max",
+    "software": "17.2.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "89c32e8d13e0826e81b51571cc0ba365072797d26bc8052d590e4aa11fa84b11",
+    "sha256": "37e3fd3de652a6f2f0454b51f6586ff2ee3eb9e3f9a912f40ef963ec1e3ade94",
+    "bytes": 2516778,
+    "gpsRemoved": true,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "5d7f5cbfb5d54d4722efa5a9febc7c2279068b3abc10cdebdb6fe493360043f5"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.17765342",
+      "title": "A collection of fieldnotes on Rma/Qiang by Jonathan Evans",
+      "authors": [
+        "Sims, Nathaniel A.",
+        "Evans, Jonathan"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_4064.HEIC",
+      "url": "https://zenodo.org/api/records/17765342/files/IMG_4064.HEIC/content",
+      "checksum": "md5:aa8d8636e18f7d4fa7cf9f1d19d6e644",
+      "sha256": "d6676ed181f47be5b2323eb35b30b6247b4040bd8927bc7e148382b7839ef018",
+      "bytes": 2517096
+    }
+  }
+]

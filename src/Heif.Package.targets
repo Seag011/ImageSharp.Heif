@@ -1,0 +1,34 @@
+<Project>
+  <PropertyGroup>
+    <Title>ImageSharp.Heif</Title>
+    <Description>Read and write HEIF and HEIC photos, image collections and timed sequences with SixLabors.ImageSharp $(HeifImageSharpMajor).x and libheif on Windows x64 and Linux x64. Set HeifNativeDirectory or HeifAutoInstall=true once in the project referencing the package. Dependent applications inherit the settings through ProjectReference. Native codecs are distributed separately.</Description>
+    <PackageTags>imagesharp;heif;heic;heics;hevc;libheif;image;encoder;decoder</PackageTags>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <AssemblyVersion>$(HeifImageSharpMajor).0.0.0</AssemblyVersion>
+    <FileVersion>$(HeifImageSharpTarget).$(HeifBuildNumber)</FileVersion>
+    <InformationalVersion>$(Version)+build.$(HeifBuildNumber)</InformationalVersion>
+  </PropertyGroup>
+
+  <Target Name="ValidateHeifVersions" BeforeTargets="PrepareForBuild;GenerateNuspec">
+    <Error Condition="!$([System.Text.RegularExpressions.Regex]::IsMatch('$(HeifImageSharpTarget)', '^$(HeifImageSharpMajor)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$'))" Text="Expected ImageSharp $(HeifImageSharpMajor).Y.Z, got '$(HeifImageSharpTarget)'." />
+    <Error Condition="!$([System.Text.RegularExpressions.Regex]::IsMatch('$(HeifBuildNumber)', '^(0|[1-9][0-9]{0,4})$')) or '$(HeifBuildNumber)' &gt; '65534'" Text="HeifBuildNumber must be an integer from 0 to 65534." />
+    <Error Condition="'$(HeifPackageRevision)' != '' and !$([System.Text.RegularExpressions.Regex]::IsMatch('$(HeifPackageRevision)', '^[1-9][0-9]*$'))" Text="Set HeifPackageRevision to a positive integer or leave it empty." />
+  </Target>
+
+  <!-- Keep audit warnings visible when checking the compatibility floor. -->
+  <PropertyGroup>
+    <WarningsNotAsErrors>$(WarningsNotAsErrors);NU1902;NU1903</WarningsNotAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../ImageSharp.Heif.Tools/ImageSharp.Heif.Tools.csproj" ReferenceOutputAssembly="false" PrivateAssets="all" SkipGetTargetFrameworkProperties="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../README.nuget.md" Pack="true" PackagePath="$(PackageReadmeFile)" />
+    <None Include="../ImageSharp.Heif.targets" Pack="true" PackagePath="buildTransitive/$(PackageId).targets" />
+    <None Include="../ImageSharp.Heif.Tools/bin/$(Configuration)/net8.0/ImageSharp.Heif.Tools.dll;../ImageSharp.Heif.Tools/bin/$(Configuration)/net8.0/ImageSharp.Heif.Tools.deps.json;../ImageSharp.Heif.Tools/bin/$(Configuration)/net8.0/ImageSharp.Heif.Tools.runtimeconfig.json" Pack="true" PackagePath="tools/heif/" Visible="false" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,109 @@
+[
+  {
+    "path": "Samples/iPhone-Air-26.5.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 5712,
+    "height": 4284,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 1,
+    "transforms": [
+      "angle (ccw): 0"
+    ],
+    "make": "Apple",
+    "model": "iPhone Air",
+    "software": "26.5",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 9,
+      "num_rows": 5,
+      "tile_width": 640,
+      "tile_height": 896,
+      "image_width": 5712,
+      "image_height": 4284
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "apple-styles",
+      "hdrgainmap",
+      "semanticskymatte",
+      "linearthumbnail",
+      "styledeltamap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        62
+      ],
+      "urn:com:apple:photo:2020:aux:semanticskymatte": [
+        63
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail": [
+        65
+      ],
+      "tag:apple.com,2023:photo:aux:styledeltamap": [
+        115
+      ]
+    },
+    "primaryPixelsSha256": "abaaf9d52c7e64405e1d4588670eb47f0e2af8751919f5ccc577348b5fabe3a7",
+    "sha256": "d4c8b18d4a2aa38e68323dad78441d0d11802762c43280e3faf2a58e9d5c74f6",
+    "bytes": 3246544,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:62": [
+        [
+          2856,
+          2142
+        ],
+        "L",
+        "59ea84add4c2222676ca64f47d32705352aee76b960b0a786ac1a6c52352549e"
+      ],
+      "urn:com:apple:photo:2020:aux:semanticskymatte:63": [
+        [
+          2016,
+          1512
+        ],
+        "L",
+        "e7b61a9f58d8189ae64c002ebd076746737f36b217f9aa1005d074e4e351db7a"
+      ],
+      "tag:apple.com,2023:photo:aux:linearthumbnail:65": {
+        "planes": "0 1024 768 16\n1 512 384 16\n2 512 384 16",
+        "sha256": "a8879cc7f8289d1c519acddf2bd95c7eaa29df2ffa02672077b6990fbe96e992"
+      },
+      "tag:apple.com,2023:photo:aux:styledeltamap:115": {
+        "planes": "0 4096 3072 16\n1 2048 1536 16\n2 2048 1536 16",
+        "sha256": "0caf6f966156a9ea1007c709e5746fba0eb894e93e4c5580bb6696145570dbe2"
+      }
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.22046636",
+      "title": "The Logos Resonates: Decoding Universal Coherence The Resonant Unified Field Theory (RUFT) as a Unified Interpretive Framework for Phase-Locked Coherence in Complex Systems",
+      "authors": [
+        "Belsky, Adam"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "20260525_160410339_iOS.heic",
+      "url": "https://zenodo.org/api/records/22046636/files/20260525_160410339_iOS.heic/content",
+      "checksum": "md5:b35e329e1461e198d21d98bc7c58b5d8",
+      "sha256": "d4c8b18d4a2aa38e68323dad78441d0d11802762c43280e3faf2a58e9d5c74f6",
+      "bytes": 3246544
+    }
+  }
+]

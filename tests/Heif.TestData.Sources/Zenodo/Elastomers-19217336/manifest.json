@@ -1,0 +1,82 @@
+[
+  {
+    "path": "Samples/iPhone-12-mini-17.5.1.heic",
+    "profiles": [
+      "full",
+      "iphone"
+    ],
+    "kind": "hevc",
+    "brand": "heic",
+    "primaryDecoded": true,
+    "width": 3024,
+    "height": 4032,
+    "bits": 8,
+    "chroma": 420,
+    "mode": "RGB",
+    "orientation": 6,
+    "transforms": [
+      "angle (ccw): 270"
+    ],
+    "make": "Apple",
+    "model": "iPhone 12 mini",
+    "software": "17.5.1",
+    "iphoneMetadata": true,
+    "icc": "Display P3",
+    "nclx": null,
+    "tiling": {
+      "num_columns": 6,
+      "num_rows": 8,
+      "tile_width": 512,
+      "tile_height": 512,
+      "image_width": 3024,
+      "image_height": 4032
+    },
+    "topLevelImages": 1,
+    "primaryIndex": 0,
+    "frames": null,
+    "features": [
+      "grid",
+      "thumbnail",
+      "exif",
+      "icc",
+      "irot",
+      "hdrgainmap"
+    ],
+    "aux": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap": [
+        51
+      ]
+    },
+    "primaryPixelsSha256": "12d6f0bb551be26f792e7c3352c5f19065e7dca261c86b1f653877660b9f75da",
+    "sha256": "c4f93630c73b0eeb9e6e6f87b10b16fa74b9a04798de304c693c8d7a3f683be1",
+    "bytes": 709408,
+    "gpsRemoved": false,
+    "extra": {
+      "urn:com:apple:photo:2020:aux:hdrgainmap:51": [
+        [
+          1512,
+          2016
+        ],
+        "L",
+        "ea0b5fd42c13b8f5da9d0a6fdbdb4bf01209d9b300dbc89c51b14345c7b5f90e"
+      ]
+    },
+    "source": {
+      "platform": "Zenodo",
+      "dataset": "https://doi.org/10.5281/zenodo.19217336",
+      "title": "Dataset for \"Elastomers Combining Damping Efficiency With Rapid Recovery\"",
+      "authors": [
+        "Amstad, Esther",
+        "Molleyres, Alain",
+        "Baur, Eva"
+      ],
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalName": "IMG_filledhoneycomb_comp_xaxis.HEIC",
+      "url": "https://zenodo.org/api/records/19217336/files/IMG_filledhoneycomb_comp_xaxis.HEIC/content",
+      "checksum": "md5:5b4d58706653dca257694743f4c65b6c",
+      "sha256": "c4f93630c73b0eeb9e6e6f87b10b16fa74b9a04798de304c693c8d7a3f683be1",
+      "bytes": 709408
+    }
+  }
+]
