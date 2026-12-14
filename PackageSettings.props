@@ -10,7 +10,7 @@
     <HeifImageSharp4Target>4.1.4</HeifImageSharp4Target>
     <HeifBuildNumber>1</HeifBuildNumber>
     <!-- Set the revision to 2 for X.Y.Z.2. Leave it empty for X.Y.Z. -->
-    <HeifPackageRevision></HeifPackageRevision>
+    <HeifPackageRevision>1</HeifPackageRevision>
     <HeifPackageSuffix></HeifPackageSuffix>
     <HeifToolsVersion>1.0.0</HeifToolsVersion>
   </PropertyGroup>
