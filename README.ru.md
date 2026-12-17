@@ -1,5 +1,7 @@
 # ImageSharp.Heif
 
+[![Последняя стабильная версия на NuGet](https://img.shields.io/nuget/v/Seag011.ImageSharp.Heif?logo=nuget&logoColor=white&label=NuGet&labelColor=24292f&color=0969da)](https://www.nuget.org/packages/Seag011.ImageSharp.Heif)
+
 [English](README.md) · **Русский** · [Установка и сборка](docs/ru/readme.build.md) · [API](docs/ru/readme.src.md) · [Тесты](docs/ru/readme.test.md) · [GitHub](https://github.com/Seag011/ImageSharp.Heif)
 
 Библиотека добавляет в ImageSharp чтение и запись фотографий HEIC, коллекций HEIF и анимаций HEICS с кодеком HEVC. Поддерживаются Windows x64 и Linux x64.

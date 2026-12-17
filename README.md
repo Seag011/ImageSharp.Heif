@@ -1,5 +1,7 @@
 # ImageSharp.Heif
 
+[![Latest stable version on NuGet](https://img.shields.io/nuget/v/Seag011.ImageSharp.Heif?logo=nuget&logoColor=white&label=NuGet&labelColor=24292f&color=0969da)](https://www.nuget.org/packages/Seag011.ImageSharp.Heif)
+
 **English** · [Русский](README.ru.md) · [Installation and build](docs/en/readme.build.md) · [API](docs/en/readme.src.md) · [Tests](docs/en/readme.test.md) · [GitHub](https://github.com/Seag011/ImageSharp.Heif)
 
 Read and write HEIC photos, HEIF image collections and HEICS animations with ImageSharp and HEVC. Supported platforms are Windows x64 and Linux x64.
